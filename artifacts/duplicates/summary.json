@@ -1,0 +1,13 @@
+{
+  "documents": 350,
+  "pages": 541,
+  "pairs_checked": 61075,
+  "counts": {
+    "exact": 0,
+    "near_candidate": 137,
+    "partial_candidate": 39
+  },
+  "blocks": 286,
+  "multi_document_blocks": 19,
+  "largest_block": 17
+}
