@@ -1,0 +1,15 @@
+{
+  "dev_documents": 200,
+  "chosen_fields": [
+    {"name": "invoice_number", "dataset_label": "invoice_number", "dev_count": 191, "reason": "One of the four most frequently labeled fields."},
+    {"name": "invoice_date", "dataset_label": "invoice_date", "dev_count": 195, "reason": "One of the four most frequently labeled fields."},
+    {"name": "total_amount", "dataset_label": "total_amount", "dev_count": 132, "reason": "One of the top four by label frequency. Tests repeated and competing amounts with amount_due."},
+    {"name": "amount_due", "dataset_label": "amount_due", "dev_count": 82, "reason": "One of the top four by label frequency. Tests repeated and competing amounts with total_amount."},
+    {"name": "purchase_order_number", "dataset_label": "purchase_order", "dev_count": 46, "reason": "Adds a second identifier with fewer labels, so its metrics will be noisier."}
+  ],
+  "not_chosen": [
+    {"dataset_label": "total_tax_amount", "dev_count": 43, "reason": "Excluded to limit scope."},
+    {"dataset_label": "due_date", "dev_count": 31, "reason": "Too sparse to measure."}
+  ],
+  "notes": "\"Unlabeled\" means unknown, not absent."
+}

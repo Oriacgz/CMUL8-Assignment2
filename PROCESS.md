@@ -43,6 +43,7 @@
 - Linked the [selection rationale](data/split_rationale.md) and expanded manifest from README.md. Kept data/split.json as the runtime source. Scan quality was not measured. No IDs moved.
 
 ## Day 02 (Wed 23 Dec)
+## phase 1
 - Start Time: 10:55:20 AM
 - Plan to revise the split before extraction and verify pair and quality coverage.
 
@@ -59,3 +60,17 @@
 - Ran `uv run python scripts/validate_split.py` and saved the [validation output](artifacts/analysis/split_validation.json). Both the commit and manifest hash matched.
 
 Split frozen at 2026-12-23T11:16:34+05:30. First extraction experiment not started.
+
+## Phase 2
+- Start Time 6:07 PM 
+- Plan: 
+
+
+## Development annotation review
+- 2026-12-23T18:08:18+05:30 First extraction experiment started (opening dev annotations).
+- Ran the committed v2 loader with `python scripts/validate_split.py --partition dev` and used inline Python to count Fields[].value.label occurrences and distinct documents across the 200 returned IDs. One document has two invoice date labels. No test annotations accessed. Awaiting field selection.
+
+## Field selection
+- 2026-12-23T18:14:59+05:30 Selected five fields based on DEV label counts out of 200 documents. The four most frequently labeled were `invoice_number` (191), `invoice_date` (195), `total_amount` (132) and `amount_due` (82). The amount fields test repeated and competing amounts.
+- Added `purchase_order_number` (46, dataset label `purchase_order`) as a second identifier. Fewer labels make its metrics noisier.
+- Excluded `total_tax_amount` (43) to limit scope and `due_date` (31) because it was too sparse to measure. "Unlabeled" means unknown, not absent.
