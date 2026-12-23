@@ -25,3 +25,19 @@ From the repository root, run `python scripts/validate_split.py --preview` for p
 | Not chosen | `due_date` | 31 | Too sparse to measure. |
 
 "Unlabeled" means unknown, not absent.
+
+## DEV references and scoring
+
+The annotation directory is the `annotation/` folder in a clone of [salesforce/inv-cdip](https://github.com/salesforce/inv-cdip). With that clone at `$HOME/Documents/inv-cdip` and the PDFs under `data/raw/`, run the first command below from this project root to regenerate `data/references/dev.jsonl` using only the frozen DEV IDs. Scoring uses saved JSONL files and requires no OCR or original annotations.
+
+```powershell
+uv run python -m invoice.references --annotations "$HOME/Documents/inv-cdip/annotation"
+uv run python -m invoice.score --proposals artifacts/dev/baseline/proposals.jsonl --extractions artifacts/dev/baseline/extractions.jsonl --output reports/dev/baseline
+uv run python -m unittest discover -s tests -v
+```
+
+The scoring command assumes predictions have been saved at those paths. Omit `--extractions` to evaluate proposal occurrences for both metrics. [DEV references](data/references/dev.jsonl) preserve all 647 labels and mark 354 document-field combinations unknown.
+
+[Scoring rules and input formats](DATA_CONTRACTS.md#scoring-saved-predictions) cover one-to-one matching, unknown exclusions and page-1 coverage. Value scores use exact normalized values. Joint scores also require the correct page and box IoU ≥ 0.50. Unmatched predictions count as false positives and unmatched references as false negatives. Results include per-field precision, recall, F1 and counts, plus ambiguous date, unparseable and multipage breakdowns. The output directory contains `results.json` and `disagreements.jsonl`.
+
+Use `all` for primary results and `excluding_known_bad_references.all` for the secondary view with 645 references. Both use the same predictions. The scorer accepts only the DEV reference path and does not enable test evaluation.

@@ -59,6 +59,8 @@ def normalize_amount(value: str | None) -> Result:
     if suffix := re.search(r"[A-Za-z]+$", text):
         flags.append("trailing_letters")
         text = text[:suffix.start()]
+    if text.count(".") > 1:
+        flags.append("multiple_periods")
     whole, dot, fraction = text.rpartition(".")
     if not dot:
         whole, fraction = text, ""
