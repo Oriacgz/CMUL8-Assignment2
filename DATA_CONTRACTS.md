@@ -20,7 +20,7 @@ For `total_amount` and `amount_due`, remove whitespace, a leading dollar sign an
 
 | DEV input | Output | Flags |
 |---|---|---|
-| `$15.769.00` | `15769.00` | none |
+| `$15.769.00` | `15769.00` | `multiple_periods` |
 | `48.1` | `48.10` | none |
 | `5,788.50CR` | `5788.50` | `trailing_letters` |
 | `1,66667` | `166667` | `unparseable` |
@@ -45,3 +45,34 @@ Both annotations share the same invoice-date key. Keep both raw records. Coordin
 |---|---:|---|---|---|
 | `2/26/98` | 1 | `[968, 355, 1077, 399]` | `1998-02-26` | none |
 | `12315` | 1 | `[1248, 365, 1339, 401]` | `12315` | `unparseable` |
+
+## DEV reference conversion
+
+Run [the converter](src/invoice/references.py) from the repository root using the README command. Both conversion and scoring call the committed v2 loader in a separate process with `--partition dev`. Conversion opens only the returned IDs, reads the matching PDF page counts and writes [dev.jsonl](data/references/dev.jsonl). Source annotations stay unchanged.
+
+Each UTF-8 line is one PDF with `id`, `page_count`, `references` and `unknown`. A reference occurrence includes the canonical `field`, verbatim `raw_text`, `normalized_value`, `flags`, one-based `page`, `box`, `image_width` and `image_height`. The original dimensions are height, width, channels. The reference box uses pixel edges [x1, y1, x2, y2] from the top left. The dataset label purchase_order maps to purchase_order_number. Each of the five fields is either represented by one or more occurrences or listed in `unknown`. The 200 DEV PDFs contain 647 occurrences in 646 labeled document-field combinations and 354 unknown combinations.
+
+## Scoring saved predictions
+
+The [scorer](src/invoice/score.py) reads the converted references and saved UTF-8 JSONL predictions. Both prediction files use the same DEV document IDs. IDs outside the frozen partition fail validation. Missing documents and null or blank predictions contribute no predictions.
+
+- `--proposals` contains one occurrence per line with `id`, `field`, string `value`, `page`, `box`, `image_width` and `image_height`. Use the proposal's page-image pixel coordinates with the same origin and axis order as the references. Additional metadata such as a proposal ID is preserved in disagreements.
+- Optional `--extractions` supplies one record per PDF with `id` and a `fields` object containing all five canonical keys, each a string or null. When supplied, this file alone determines value scores. Joint scoring always uses proposals. Without this file both metrics evaluate proposal occurrences. Check `value_source` before comparing runs.
+- Predictions go through the same normalizer as references. Compare normalized strings exactly. Two-decimal strings implement exact amount equality. An unparseable value can match only by exact cleaned text. No guessing or tolerance applies.
+- For each labeled document-field combination, find a maximum-cardinality one-to-one matching independently for each metric. Value matching requires equality only. Joint matching also requires the correct page and intersection over union (IoU) of at least 0.50. Scale x by reference width divided by prediction width and y by the corresponding height ratio. The implementation cross-multiplies to avoid rounding. IoU is intersection area divided by union area, using continuous pixel edges without adding one. A missing box cannot earn joint credit.
+- A matched pair is correct (TP). Each unmatched prediction is incorrect (FP), including extra duplicate predictions. Each unmatched reference is missed (FN). A wrong prediction against one reference yields one FP and one FN. Both hmfk0009 date references count separately. A single selected date can match at most one, even if it is the valid date. The other counts as missed. The two unparseable references remain in the main metrics.
+- Exclude all predictions for unknown document-field combinations from both metrics. Report excluded combinations and ignored predictions separately. For labeled fields, later-page predictions can match a value but cannot match a page-1 box. Treat joint scores on multipage documents with care given the reference coverage.
+- Precision = TP / (TP + FP), recall = TP / (TP + FN), F1 = 2TP / (2TP + FP + FN). A zero denominator returns zero. Micro metrics pool counts across fields before division.
+
+`results.json` stores split provenance, per-field and micro metrics for `value` and `joint`, unknown counts, and counts of flagged references matched by each metric. The `ambiguous` and `unparseable` breakdowns include entire document-field combinations containing those flags, so both dates in hmfk0009 appear in its date breakdown. Use `reference_flags` for the exact flagged occurrences. The `multipage` breakdown includes all labeled fields on PDFs with multiple pages. Breakdowns may overlap.
+
+`disagreements.jsonl` contains one line per document with at least one disagreement. Each issue identifies the field and metric and lists missed references and incorrect predictions. A perfect run produces an empty file.
+
+### Secondary view excluding known-bad references
+
+The primary results and disagreements retain all 647 occurrences. The separate `excluding_known_bad_references` object lists the excluded occurrences and recomputes the metrics using the same predictions against 645 references. Exclusion requires an exact document ID, field and raw text match.
+
+- Removing `hmfk0009` / `invoice_date` / `12315` leaves the valid date labeled. A prediction of `12315` is therefore a false positive in this view.
+- Removing `fjvp0060` / `amount_due` / `1,66667` leaves that field unknown. Its predictions are ignored in this view.
+
+The source annotations and saved DEV references remain unchanged. The shared `split` object identifies the partition, manifest SHA-256 and Git commit that froze the manifest.

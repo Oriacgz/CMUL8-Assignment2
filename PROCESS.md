@@ -85,3 +85,10 @@ Split frozen at 2026-12-23T11:16:34+05:30. First extraction experiment not start
 - 42 of 200 DEV documents have multiple pages. Reference image dimensions indicate page 1 only.
 - `uv run python -m unittest discover -s tests -v` ran 7 tests in 0.001s. All 7 passed, with 0 failures and 0 errors.
 - Next steps are the reference converter, scorer and OCR baseline.
+
+### Day 2 | DEV references and scoring
+
+- 2026-12-23T18:58:03+05:30 Added the multiple_periods flag and verified the existing inclusive 1970–2010 range test.
+- Ran `uv run python -m invoice.references --annotations "$HOME/Documents/inv-cdip/annotation"` via the frozen DEV loader. Converted 200 PDFs with 647 labeled occurrences, 354 unknown document-field combinations and 42 multipage PDFs. No OCR or source annotation edits.
+- Scored each reference at most once and retained both hmfk0009 dates. Ran `uv run python -m unittest discover -s tests -v` with 17 passing tests. Checked `python -m invoice.score` through a uv-run fixture harness on the full DEV reference file. Perfect proposal F1 was 1.0 and empty proposal F1 was 0 for both metrics. These fixtures measure scorer behavior only.
+- Verified the scorer refused the test reference path before opening a file. Confirmed the perfect fixture split metadata against the frozen tag. Added the secondary view excluding two specific references and reran the suite with uv run. All 19 tests passed. The unchanged perfect fixture matched all 645 retained references with one extra prediction in the secondary view.

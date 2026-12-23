@@ -22,7 +22,7 @@ class NormalizationTests(unittest.TestCase):
             ("fspb0030", "invoice_date", "Novemer 28, 1983", "1983-11-28", []),
             ("pkjv0131", "invoice_date", "October 27. 1977", "1977-10-27", []),
             ("fqcm0034", "total_amount", "10.00T", "10.00", ["trailing_letters"]),
-            ("tfyx0118", "total_amount", "$15.769.00", "15769.00", []),
+            ("tfyx0118", "total_amount", "$15.769.00", "15769.00", ["multiple_periods"]),
             ("xmjb0108", "total_amount", "$3, 825.50", "3825.50", []),
             ("fjvp0060", "amount_due", "1,66667", "166667", ["unparseable"]),
             ("ptkv0039", "amount_due", "1, 458.27", "1458.27", []),
