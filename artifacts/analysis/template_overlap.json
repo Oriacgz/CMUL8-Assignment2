@@ -1,0 +1,340 @@
+{
+  "sources": [
+    "data/split_manifest.json",
+    "artifacts/duplicates/proposed_groups.json"
+  ],
+  "method": "Candidate groups are numbered in file order after excluding singletons. Layout families are the subset of groups with at least five members, verified against features.layout_family. Counts refer to PDFs. Do not add the two sets of counts.",
+  "summary": {
+    "candidate_groups": {
+      "groups": 19,
+      "groups_in_both": 14,
+      "dev": 47,
+      "test": 36,
+      "total": 83
+    },
+    "layout_families": {
+      "groups": 5,
+      "groups_in_both": 5,
+      "dev": 32,
+      "test": 23,
+      "total": 55
+    }
+  },
+  "candidate_groups": [
+    {
+      "candidate_group": 1,
+      "first_id": "fflb0108",
+      "member_ids": [
+        "fflb0108",
+        "fmjb0108",
+        "hjbl0010",
+        "hnjb0108",
+        "pjbl0010",
+        "xmjb0108"
+      ],
+      "dev": 3,
+      "test": 3,
+      "total": 6,
+      "both_splits": true
+    },
+    {
+      "candidate_group": 2,
+      "first_id": "fflw0037",
+      "member_ids": [
+        "fflw0037",
+        "qgkw0037"
+      ],
+      "dev": 0,
+      "test": 2,
+      "total": 2,
+      "both_splits": false
+    },
+    {
+      "candidate_group": 3,
+      "first_id": "fklk0189",
+      "member_ids": [
+        "fklk0189",
+        "fqxk0189",
+        "hgkk0189",
+        "hzgk0189",
+        "jhlk0189",
+        "jhnk0189",
+        "kthk0189",
+        "lsnk0189",
+        "pyfm0189"
+      ],
+      "dev": 5,
+      "test": 4,
+      "total": 9,
+      "both_splits": true
+    },
+    {
+      "candidate_group": 4,
+      "first_id": "fqwm0045",
+      "member_ids": [
+        "fqwm0045",
+        "ggbh0038",
+        "glfm0045",
+        "gywm0045",
+        "jlbh0038",
+        "ljbf0145",
+        "llbh0038",
+        "mjbf0145",
+        "mqfm0045",
+        "ntdm0045",
+        "ntwm0045",
+        "qggm0045",
+        "qpgm0045",
+        "rxbh0038",
+        "trvf0145",
+        "yrvf0145",
+        "zxbh0038"
+      ],
+      "dev": 10,
+      "test": 7,
+      "total": 17,
+      "both_splits": true
+    },
+    {
+      "candidate_group": 5,
+      "first_id": "frkk0024",
+      "member_ids": [
+        "frkk0024",
+        "lfdl0024"
+      ],
+      "dev": 1,
+      "test": 1,
+      "total": 2,
+      "both_splits": true
+    },
+    {
+      "candidate_group": 6,
+      "first_id": "fspb0030",
+      "member_ids": [
+        "fspb0030",
+        "pjvc0030"
+      ],
+      "dev": 2,
+      "test": 0,
+      "total": 2,
+      "both_splits": false
+    },
+    {
+      "candidate_group": 7,
+      "first_id": "fzdw0051",
+      "member_ids": [
+        "fzdw0051",
+        "gxgm0045",
+        "gxlh0027",
+        "jygm0045",
+        "kggw0051",
+        "klcm0044",
+        "lhvm0029",
+        "lzfw0051",
+        "nmhm0045",
+        "npdw0051",
+        "phfm0045",
+        "pjld0148",
+        "srfw0051",
+        "symf0145",
+        "tydw0051"
+      ],
+      "dev": 9,
+      "test": 6,
+      "total": 15,
+      "both_splits": true
+    },
+    {
+      "candidate_group": 8,
+      "first_id": "ghfk0010",
+      "member_ids": [
+        "ghfk0010",
+        "htwk0010"
+      ],
+      "dev": 1,
+      "test": 1,
+      "total": 2,
+      "both_splits": true
+    },
+    {
+      "candidate_group": 9,
+      "first_id": "gnfk0009",
+      "member_ids": [
+        "gnfk0009",
+        "hmfk0009"
+      ],
+      "dev": 1,
+      "test": 1,
+      "total": 2,
+      "both_splits": true
+    },
+    {
+      "candidate_group": 10,
+      "first_id": "gqgl0036",
+      "member_ids": [
+        "gqgl0036",
+        "zpgl0036"
+      ],
+      "dev": 1,
+      "test": 1,
+      "total": 2,
+      "both_splits": true
+    },
+    {
+      "candidate_group": 11,
+      "first_id": "gspv0105",
+      "member_ids": [
+        "gspv0105",
+        "lhxp0073",
+        "lrfb0105",
+        "mtvb0105",
+        "rnfb0105",
+        "rpbd0105",
+        "ysvb0105",
+        "zfvb0105"
+      ],
+      "dev": 5,
+      "test": 3,
+      "total": 8,
+      "both_splits": true
+    },
+    {
+      "candidate_group": 12,
+      "first_id": "hjfp0094",
+      "member_ids": [
+        "hjfp0094",
+        "xkfp0094"
+      ],
+      "dev": 1,
+      "test": 1,
+      "total": 2,
+      "both_splits": true
+    },
+    {
+      "candidate_group": 13,
+      "first_id": "kfkh0042",
+      "member_ids": [
+        "kfkh0042",
+        "nzjh0042"
+      ],
+      "dev": 1,
+      "test": 1,
+      "total": 2,
+      "both_splits": true
+    },
+    {
+      "candidate_group": 14,
+      "first_id": "msnp0115",
+      "member_ids": [
+        "msnp0115",
+        "zfnp0115"
+      ],
+      "dev": 1,
+      "test": 1,
+      "total": 2,
+      "both_splits": true
+    },
+    {
+      "candidate_group": 15,
+      "first_id": "nkxd0060",
+      "member_ids": [
+        "nkxd0060",
+        "skxd0060"
+      ],
+      "dev": 1,
+      "test": 1,
+      "total": 2,
+      "both_splits": true
+    },
+    {
+      "candidate_group": 16,
+      "first_id": "nlbw0181",
+      "member_ids": [
+        "nlbw0181",
+        "rxbw0181"
+      ],
+      "dev": 0,
+      "test": 2,
+      "total": 2,
+      "both_splits": false
+    },
+    {
+      "candidate_group": 17,
+      "first_id": "pmgh0144",
+      "member_ids": [
+        "pmgh0144",
+        "tphh0144"
+      ],
+      "dev": 2,
+      "test": 0,
+      "total": 2,
+      "both_splits": false
+    },
+    {
+      "candidate_group": 18,
+      "first_id": "sfyx0118",
+      "member_ids": [
+        "sfyx0118",
+        "tfyx0118"
+      ],
+      "dev": 1,
+      "test": 1,
+      "total": 2,
+      "both_splits": true
+    },
+    {
+      "candidate_group": 19,
+      "first_id": "tngn0205",
+      "member_ids": [
+        "tngn0205",
+        "xfcv0206"
+      ],
+      "dev": 2,
+      "test": 0,
+      "total": 2,
+      "both_splits": false
+    }
+  ],
+  "layout_families": [
+    {
+      "layout_family": "fflb0108",
+      "candidate_group": 1,
+      "dev": 3,
+      "test": 3,
+      "total": 6,
+      "both_splits": true
+    },
+    {
+      "layout_family": "fklk0189",
+      "candidate_group": 3,
+      "dev": 5,
+      "test": 4,
+      "total": 9,
+      "both_splits": true
+    },
+    {
+      "layout_family": "fqwm0045",
+      "candidate_group": 4,
+      "dev": 10,
+      "test": 7,
+      "total": 17,
+      "both_splits": true
+    },
+    {
+      "layout_family": "fzdw0051",
+      "candidate_group": 7,
+      "dev": 9,
+      "test": 6,
+      "total": 15,
+      "both_splits": true
+    },
+    {
+      "layout_family": "gspv0105",
+      "candidate_group": 11,
+      "dev": 5,
+      "test": 3,
+      "total": 8,
+      "both_splits": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+[project]
+name = "cmul8-assignment2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Oriacgz", email = "papoorva25@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "imagehash>=5.0.3",
+    "jsonschema>=4.26.0",
+    "numpy>=2.4.6",
+    "pandas>=3.1.2",
+    "pillow>=13.0.0",
+    "pymupdf>=2.3",
+    "pytesseract>=0.3.13",
+    "requests>=2.34.2",
+    "scikit-learn>=1.9.1",
+    "tqdm>=4.70.2",
+]
+
+[project.scripts]
+cmul8-assignment2 = "cmul8_assignment2:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
