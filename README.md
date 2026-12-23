@@ -1,5 +1,12 @@
 # CMUL8-Assignment2
 
+## System dependencies
+
+Use Python 3.11, uv, Git and Tesseract OCR with English language data.
+The DEV benchmark uses Tesseract `5.5.6.20261219` with Leptonica `1.87.0`.
+Install Tesseract separately and put its executable on PATH. Check with
+`uv run tesseract --version` and `uv run tesseract --list-langs`.
+
 ## Invoice split v2
 
 The [v2 manifest](data/split_manifest_v2.json) assigns 200 development PDFs (308 pages) and 150 test PDFs (233 pages). The [selection rationale](data/split_rationale.md) records both manifest hashes, the revision before extraction, seed 20261224 and coverage.
@@ -41,3 +48,9 @@ The scoring command assumes predictions have been saved at those paths. Omit `--
 [Scoring rules and input formats](DATA_CONTRACTS.md#scoring-saved-predictions) cover one-to-one matching, unknown exclusions and page-1 coverage. Value scores use exact normalized values. Joint scores also require the correct page and box IoU ≥ 0.50. Unmatched predictions count as false positives and unmatched references as false negatives. Results include per-field precision, recall, F1 and counts, plus ambiguous date, unparseable and multipage breakdowns. The output directory contains `results.json` and `disagreements.jsonl`.
 
 Use `all` for primary results and `excluding_known_bad_references.all` for the secondary view with 645 references. Both use the same predictions. The scorer accepts only the DEV reference path and does not enable test evaluation.
+
+## Preserved DEV baseline
+
+[OCR run](artifacts/dev/ocr/run.json) · [Extraction run](artifacts/dev/baseline/run.json) · [Selected values](artifacts/dev/baseline/extractions.jsonl) · [All candidates](artifacts/dev/baseline/proposals.jsonl) · [Results](reports/dev/baseline/results.json) · [Disagreements](reports/dev/baseline/disagreements.jsonl)
+
+To reproduce in a separate checkout with the original PDFs available, run `uv run python -m invoice.ocr --all-dev` then `uv run python -m invoice.baseline`. These commands write to the fixed DEV output paths. The OCR command without the flag processes only the five benchmark PDFs. Use the scoring command above to evaluate saved outputs. See [baseline rules](DATA_CONTRACTS.md#preserved-dev-baseline-baseline-v1) for selection and page precedence.

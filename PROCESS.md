@@ -96,3 +96,16 @@ Split frozen at 2026-12-23T11:16:34+05:30. First extraction experiment not start
 - Ran `uv run python -m invoice.references --annotations "$HOME/Documents/inv-cdip/annotation"` via the frozen DEV loader. Converted 200 PDFs with 647 labeled occurrences, 354 unknown document-field combinations and 42 multipage PDFs. No OCR or source annotation edits.
 - Scored each reference at most once and retained both hmfk0009 dates. Ran `uv run python -m unittest discover -s tests -v` with 17 passing tests. Checked `python -m invoice.score` through a uv-run fixture harness on the full DEV reference file. Perfect proposal F1 was 1.0 and empty proposal F1 was 0 for both metrics. These fixtures measure scorer behavior only.
 - Verified the scorer refused the test reference path before opening a file. Confirmed the perfect fixture split metadata against the frozen tag. Added the secondary view excluding two specific references and reran the suite with uv run. All 19 tests passed. The unchanged perfect fixture matched all 645 retained references with one extra prediction in the secondary view.
+
+### DEV OCR benchmark
+
+- 2026-12-23T23:24:06+05:30 Ran `uv run tesseract --version` and `uv run python -m invoice.ocr` on main using the frozen DEV loader. Tesseract 5.5.6.20261219, 200 DPI, English, PSM 3, CPU only, one OpenMP thread.
+- Started 2026-12-23T23:23:35+05:30. Four random DEV IDs (seed 7) plus one four-page DEV packet. Completed 5/5 PDFs and 8/8 pages in 6.8771 seconds with 0 failures. Verified 1021 word boxes and confidence values using explicit UTF-8 after the Windows default decoder failed. Estimated 265 seconds for 308 pages. Full run pending approval.
+
+### DEV baseline-v1
+
+- 2026-12-23T23:35:59+05:30 Recorded results on main. The CPU-only run started 2026-12-23T23:31:28+05:30 with `uv run python -m invoice.ocr --all-dev`. Completed 200/200 PDFs, 308 pages, 61,898 words and zero failures in 157.5985 seconds. Verified page sequences, boxes and confidences.
+- Implemented keyword anchors and nearest compatible right/below candidates, preferring page 1 for the final value. Ran `uv run python -m unittest discover -s tests -v` with 21 passing tests.
+- At 2026-12-23T23:35:18+05:30 ran `uv run python -m invoice.baseline`. Extraction took 0.3238 seconds. Verified 200 complete PDF records and 1,159 unique proposals. No failures.
+- Ran `uv run python -m invoice.score --proposals artifacts/dev/baseline/proposals.jsonl --extractions artifacts/dev/baseline/extractions.jsonl --output reports/dev/baseline` once. All 200 documents scored. Of 647 reference occurrences, 331 matched the selected values and 245 matched joint proposals. Micro F1 was 0.5890 for values and 0.3161 for joint matches. The scorer excluded 354 unknown document-field combinations. See [per-field results](reports/dev/baseline/results.json).
+- Kept this run unchanged after scoring. No tuning or rerun.

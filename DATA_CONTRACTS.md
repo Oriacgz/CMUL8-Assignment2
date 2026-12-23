@@ -76,3 +76,13 @@ The primary results and disagreements retain all 647 occurrences. The separate `
 - Removing `fjvp0060` / `amount_due` / `1,66667` leaves that field unknown. Its predictions are ignored in this view.
 
 The source annotations and saved DEV references remain unchanged. The shared `split` object identifies the partition, manifest SHA-256 and Git commit that froze the manifest.
+
+## Preserved DEV baseline (baseline-v1)
+
+Tesseract reads grayscale pages at 200 DPI with English data, PSM 3 and one CPU thread. Each OCR record stores one-based page numbers, pixel dimensions and words with raw text, confidence, Tesseract block/paragraph/line IDs and top-left-origin pixel boxes. OCR failures are logged with document and page where available. An incomplete document gets an error entry, a null extraction and no proposals.
+
+The [baseline](src/invoice/baseline.py) finds the longest matching keyword phrase at each position in an OCR line. It considers date spans up to three words, numeric amounts with a dollar sign, comma or period, and single-token identifiers containing a digit. A compatible value must lie to the right with vertical overlap or below within three text heights and a horizontal margin of 5% of page width.
+
+Every distinct candidate occurrence is retained in proposals.jsonl. If multiple anchors point to the same field, text and box on a page, keep the nearest anchor. Repeated values in different boxes or pages stay separate. Distance in pixels uses the right edge and vertical midpoint for rightward matches, or the bottom edge and left alignment for downward matches. Each proposal records its unique ID, rule version, anchor, distance and geometry.
+
+For each field prefer any candidate on page 1 because that is the only page covered by references. Among these candidates, or across all later pages if page 1 has none, select the smallest distance. Break ties by earlier page, top, left, then proposal ID. Frequency and OCR confidence do not affect selection. Save the selected text or null in extractions.jsonl. Score the single selection for value and all retained occurrences for joint performance.

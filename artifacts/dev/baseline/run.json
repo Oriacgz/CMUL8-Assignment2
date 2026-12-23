@@ -1,0 +1,16 @@
+{
+  "rule_version": "baseline-v1",
+  "split": {
+    "manifest_sha256": "b32f838d63f9b1d2304616afabe761c064ef02561e62364948f0a5983cebbcf6",
+    "manifest_commit": "b22a82df1f9a360f19d63612f59dcc8f8ce28f58",
+    "partition": "dev"
+  },
+  "started": "2026-12-23T23:35:18+05:30",
+  "cpu_only": true,
+  "attempted": 200,
+  "completed": 200,
+  "failed": 0,
+  "pages": 308,
+  "proposals": 1159,
+  "elapsed_seconds": 0.3238
+}
