@@ -2,7 +2,7 @@
 import unittest
 from decimal import Decimal
 
-from src.invoice.normalize import normalize
+from invoice.normalize import normalize
 
 
 class NormalizationTests(unittest.TestCase):
