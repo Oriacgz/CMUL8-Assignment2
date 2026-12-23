@@ -1,0 +1,3524 @@
+{
+  "dpi": 150,
+  "median_brightness": 244.5561958796128,
+  "tertiles": {
+    "laplacian_variance": [
+      2008.3996395954084,
+      2764.390021595373
+    ],
+    "contrast": [
+      42.24316063836958,
+      51.9587555895365
+    ],
+    "brightness": [
+      242.14703044348667,
+      246.05911122980294
+    ],
+    "quality": [
+      164.55555555555557,
+      211.22222222222223
+    ]
+  },
+  "documents": {
+    "ffcy0002": {
+      "laplacian_variance": 7802.200595767195,
+      "laplacian_variance_bucket": "high",
+      "contrast": 46.6474479988481,
+      "contrast_bucket": "medium",
+      "brightness": 246.01563333333334,
+      "brightness_bucket": "medium",
+      "quality": 257.0,
+      "quality_bucket": "high"
+    },
+    "fflb0108": {
+      "laplacian_variance": 2631.66460753621,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 47.55118967710024,
+      "contrast_bucket": "medium",
+      "brightness": 243.71117371378998,
+      "brightness_bucket": "medium",
+      "quality": 234.0,
+      "quality_bucket": "high"
+    },
+    "fflw0037": {
+      "laplacian_variance": 3712.1605971422287,
+      "laplacian_variance_bucket": "high",
+      "contrast": 61.971327706508454,
+      "contrast_bucket": "high",
+      "brightness": 236.4372560865905,
+      "brightness_bucket": "low",
+      "quality": 217.0,
+      "quality_bucket": "high"
+    },
+    "ffpm0094": {
+      "laplacian_variance": 2452.3208634924913,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 43.47261988468645,
+      "contrast_bucket": "medium",
+      "brightness": 245.86115463014437,
+      "brightness_bucket": "medium",
+      "quality": 198.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "ffyb0108": {
+      "laplacian_variance": 4266.965415660833,
+      "laplacian_variance_bucket": "high",
+      "contrast": 78.08568057840304,
+      "contrast_bucket": "high",
+      "brightness": 224.35064310500906,
+      "brightness_bucket": "low",
+      "quality": 221.0,
+      "quality_bucket": "high"
+    },
+    "fgwd0023": {
+      "laplacian_variance": 6063.668731178903,
+      "laplacian_variance_bucket": "high",
+      "contrast": 53.15987614980647,
+      "contrast_bucket": "high",
+      "brightness": 239.37397936071648,
+      "brightness_bucket": "low",
+      "quality": 220.66666666666666,
+      "quality_bucket": "high"
+    },
+    "fhfy0085": {
+      "laplacian_variance": 2137.1662305404407,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 38.027530398267494,
+      "contrast_bucket": "low",
+      "brightness": 247.99869349310902,
+      "brightness_bucket": "high",
+      "quality": 118.66666666666667,
+      "quality_bucket": "low"
+    },
+    "fhhh0144": {
+      "laplacian_variance": 6059.408924867725,
+      "laplacian_variance_bucket": "high",
+      "contrast": 42.137903382980134,
+      "contrast_bucket": "low",
+      "brightness": 247.69315555555556,
+      "brightness_bucket": "high",
+      "quality": 204.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "fhkc0141": {
+      "laplacian_variance": 15352.984271957672,
+      "laplacian_variance_bucket": "high",
+      "contrast": 74.93021944521281,
+      "contrast_bucket": "high",
+      "brightness": 230.4948433862434,
+      "brightness_bucket": "low",
+      "quality": 235.33333333333334,
+      "quality_bucket": "high"
+    },
+    "fjmp0115": {
+      "laplacian_variance": 2102.9698971518987,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 38.82431435060114,
+      "contrast_bucket": "low",
+      "brightness": 247.29737417118747,
+      "brightness_bucket": "high",
+      "quality": 133.33333333333334,
+      "quality_bucket": "low"
+    },
+    "fjvp0060": {
+      "laplacian_variance": 2850.211753321017,
+      "laplacian_variance_bucket": "high",
+      "contrast": 43.91288382055606,
+      "contrast_bucket": "medium",
+      "brightness": 245.472159049432,
+      "brightness_bucket": "medium",
+      "quality": 222.66666666666666,
+      "quality_bucket": "high"
+    },
+    "fklk0189": {
+      "laplacian_variance": 3310.2051163540796,
+      "laplacian_variance_bucket": "high",
+      "contrast": 39.049196826493365,
+      "contrast_bucket": "low",
+      "brightness": 245.80483831877837,
+      "brightness_bucket": "medium",
+      "quality": 207.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "fkwb0046": {
+      "laplacian_variance": 2288.665604976493,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 55.43479462256915,
+      "contrast_bucket": "high",
+      "brightness": 240.4806700820949,
+      "brightness_bucket": "low",
+      "quality": 192.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "fmcw0012": {
+      "laplacian_variance": 2376.322238340855,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 45.195895950265566,
+      "contrast_bucket": "medium",
+      "brightness": 245.21823534796349,
+      "brightness_bucket": "medium",
+      "quality": 219.0,
+      "quality_bucket": "high"
+    },
+    "fmjb0108": {
+      "laplacian_variance": 2179.812826267351,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 36.19355093557478,
+      "contrast_bucket": "low",
+      "brightness": 248.11466317139408,
+      "brightness_bucket": "high",
+      "quality": 116.0,
+      "quality_bucket": "low"
+    },
+    "fmly0054": {
+      "laplacian_variance": 2591.0411873015873,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 55.15810465202122,
+      "contrast_bucket": "high",
+      "brightness": 240.21408518518518,
+      "brightness_bucket": "low",
+      "quality": 202.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "fmnp0115": {
+      "laplacian_variance": 1940.709449810606,
+      "laplacian_variance_bucket": "low",
+      "contrast": 38.75870779840271,
+      "contrast_bucket": "low",
+      "brightness": 247.4516590909091,
+      "brightness_bucket": "high",
+      "quality": 116.33333333333333,
+      "quality_bucket": "low"
+    },
+    "fpym0047": {
+      "laplacian_variance": 3664.3239343974933,
+      "laplacian_variance_bucket": "high",
+      "contrast": 54.33869301069825,
+      "contrast_bucket": "high",
+      "brightness": 240.66225248419644,
+      "brightness_bucket": "low",
+      "quality": 232.33333333333334,
+      "quality_bucket": "high"
+    },
+    "fqcm0034": {
+      "laplacian_variance": 1510.538860689769,
+      "laplacian_variance_bucket": "low",
+      "contrast": 46.403725772985915,
+      "contrast_bucket": "medium",
+      "brightness": 245.30908589557683,
+      "brightness_bucket": "medium",
+      "quality": 171.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "fqwm0045": {
+      "laplacian_variance": 1476.276328690601,
+      "laplacian_variance_bucket": "low",
+      "contrast": 51.9723356577896,
+      "contrast_bucket": "high",
+      "brightness": 242.95176937916708,
+      "brightness_bucket": "medium",
+      "quality": 173.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "fqxk0189": {
+      "laplacian_variance": 3593.2527047289846,
+      "laplacian_variance_bucket": "high",
+      "contrast": 42.41589242179433,
+      "contrast_bucket": "medium",
+      "brightness": 244.42343717018628,
+      "brightness_bucket": "medium",
+      "quality": 251.66666666666666,
+      "quality_bucket": "high"
+    },
+    "frkk0024": {
+      "laplacian_variance": 1530.5505239550748,
+      "laplacian_variance_bucket": "low",
+      "contrast": 32.62901677562509,
+      "contrast_bucket": "low",
+      "brightness": 249.80503368993323,
+      "brightness_bucket": "high",
+      "quality": 45.0,
+      "quality_bucket": "low"
+    },
+    "frvp0060": {
+      "laplacian_variance": 3190.693749543752,
+      "laplacian_variance_bucket": "high",
+      "contrast": 44.15927027357908,
+      "contrast_bucket": "medium",
+      "brightness": 245.15421601163501,
+      "brightness_bucket": "medium",
+      "quality": 240.66666666666666,
+      "quality_bucket": "high"
+    },
+    "fsgb0114": {
+      "laplacian_variance": 1578.8106947815534,
+      "laplacian_variance_bucket": "low",
+      "contrast": 30.887355888620107,
+      "contrast_bucket": "low",
+      "brightness": 249.97623255461164,
+      "brightness_bucket": "high",
+      "quality": 42.333333333333336,
+      "quality_bucket": "low"
+    },
+    "fspb0030": {
+      "laplacian_variance": 1328.7336614368292,
+      "laplacian_variance_bucket": "low",
+      "contrast": 50.4629669964291,
+      "contrast_bucket": "medium",
+      "brightness": 243.7049574456372,
+      "brightness_bucket": "medium",
+      "quality": 173.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "fsyl0189": {
+      "laplacian_variance": 2990.5349312529115,
+      "laplacian_variance_bucket": "high",
+      "contrast": 39.89930100727121,
+      "contrast_bucket": "low",
+      "brightness": 245.8599309473486,
+      "brightness_bucket": "medium",
+      "quality": 200.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "fsyx0071": {
+      "laplacian_variance": 5465.713517479677,
+      "laplacian_variance_bucket": "high",
+      "contrast": 68.74854590153235,
+      "contrast_bucket": "high",
+      "brightness": 231.14845512111393,
+      "brightness_bucket": "low",
+      "quality": 225.66666666666666,
+      "quality_bucket": "high"
+    },
+    "ftkk0067": {
+      "laplacian_variance": 1775.1250933553456,
+      "laplacian_variance_bucket": "low",
+      "contrast": 42.574763481703066,
+      "contrast_bucket": "medium",
+      "brightness": 246.5064852718489,
+      "brightness_bucket": "high",
+      "quality": 142.33333333333334,
+      "quality_bucket": "low"
+    },
+    "fxnb0017": {
+      "laplacian_variance": 1962.7531063193,
+      "laplacian_variance_bucket": "low",
+      "contrast": 44.96312283838867,
+      "contrast_bucket": "medium",
+      "brightness": 245.50486494177392,
+      "brightness_bucket": "medium",
+      "quality": 181.0,
+      "quality_bucket": "medium"
+    },
+    "fxpy0060": {
+      "laplacian_variance": 2764.1546844261757,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 40.64612502817113,
+      "contrast_bucket": "low",
+      "brightness": 246.5970146879077,
+      "brightness_bucket": "high",
+      "quality": 186.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "fxxp0137": {
+      "laplacian_variance": 5567.508848677248,
+      "laplacian_variance_bucket": "high",
+      "contrast": 46.99104844262128,
+      "contrast_bucket": "medium",
+      "brightness": 245.88137195767194,
+      "brightness_bucket": "medium",
+      "quality": 257.0,
+      "quality_bucket": "high"
+    },
+    "fybn0018": {
+      "laplacian_variance": 3512.3019278681218,
+      "laplacian_variance_bucket": "high",
+      "contrast": 37.391677631472604,
+      "contrast_bucket": "low",
+      "brightness": 247.54330191194848,
+      "brightness_bucket": "high",
+      "quality": 173.0,
+      "quality_bucket": "medium"
+    },
+    "fydc0210": {
+      "laplacian_variance": 2292.1839024250744,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 46.96106148155833,
+      "contrast_bucket": "medium",
+      "brightness": 244.21812418973536,
+      "brightness_bucket": "medium",
+      "quality": 229.66666666666666,
+      "quality_bucket": "high"
+    },
+    "fzdw0051": {
+      "laplacian_variance": 2009.060195049928,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 53.00615770948879,
+      "contrast_bucket": "high",
+      "brightness": 242.16354131628174,
+      "brightness_bucket": "medium",
+      "quality": 192.0,
+      "quality_bucket": "medium"
+    },
+    "fzkj0025": {
+      "laplacian_variance": 2667.7028470282016,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 30.866245953749804,
+      "contrast_bucket": "low",
+      "brightness": 249.7703134576657,
+      "brightness_bucket": "high",
+      "quality": 104.66666666666667,
+      "quality_bucket": "low"
+    },
+    "fzng0129": {
+      "laplacian_variance": 2249.883733689205,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 46.666430971370836,
+      "contrast_bucket": "medium",
+      "brightness": 244.34710807755042,
+      "brightness_bucket": "medium",
+      "quality": 226.66666666666666,
+      "quality_bucket": "high"
+    },
+    "gfnk0010": {
+      "laplacian_variance": 5008.712331703007,
+      "laplacian_variance_bucket": "high",
+      "contrast": 54.080095414991206,
+      "contrast_bucket": "high",
+      "brightness": 240.02477590037603,
+      "brightness_bucket": "low",
+      "quality": 231.33333333333334,
+      "quality_bucket": "high"
+    },
+    "ggbh0038": {
+      "laplacian_variance": 1744.008323302411,
+      "laplacian_variance_bucket": "low",
+      "contrast": 45.9052658254671,
+      "contrast_bucket": "medium",
+      "brightness": 244.96920026088546,
+      "brightness_bucket": "medium",
+      "quality": 187.0,
+      "quality_bucket": "medium"
+    },
+    "ggmb0036": {
+      "laplacian_variance": 5699.208658690928,
+      "laplacian_variance_bucket": "high",
+      "contrast": 48.80526650171218,
+      "contrast_bucket": "medium",
+      "brightness": 241.98209488502042,
+      "brightness_bucket": "low",
+      "quality": 244.0,
+      "quality_bucket": "high"
+    },
+    "ggyv0040": {
+      "laplacian_variance": 3117.5780809135545,
+      "laplacian_variance_bucket": "high",
+      "contrast": 56.52428115359665,
+      "contrast_bucket": "high",
+      "brightness": 239.83237801130093,
+      "brightness_bucket": "low",
+      "quality": 214.66666666666666,
+      "quality_bucket": "high"
+    },
+    "ghfk0010": {
+      "laplacian_variance": 1881.493853989432,
+      "laplacian_variance_bucket": "low",
+      "contrast": 37.96223198308793,
+      "contrast_bucket": "low",
+      "brightness": 248.04288075410528,
+      "brightness_bucket": "high",
+      "quality": 98.33333333333333,
+      "quality_bucket": "low"
+    },
+    "ghwm0010": {
+      "laplacian_variance": 1692.5142152816384,
+      "laplacian_variance_bucket": "low",
+      "contrast": 27.488791141624024,
+      "contrast_bucket": "low",
+      "brightness": 251.01888585659495,
+      "brightness_bucket": "high",
+      "quality": 35.666666666666664,
+      "quality_bucket": "low"
+    },
+    "ghyx0215": {
+      "laplacian_variance": 2145.945055718475,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 33.598971677397756,
+      "contrast_bucket": "low",
+      "brightness": 248.92148387096773,
+      "brightness_bucket": "high",
+      "quality": 96.66666666666667,
+      "quality_bucket": "low"
+    },
+    "gjfj0071": {
+      "laplacian_variance": 3275.361399275299,
+      "laplacian_variance_bucket": "high",
+      "contrast": 52.81875850234121,
+      "contrast_bucket": "high",
+      "brightness": 241.76831628098992,
+      "brightness_bucket": "low",
+      "quality": 235.0,
+      "quality_bucket": "high"
+    },
+    "glfm0045": {
+      "laplacian_variance": 1376.388537416042,
+      "laplacian_variance_bucket": "low",
+      "contrast": 47.675866303457624,
+      "contrast_bucket": "medium",
+      "brightness": 244.8622949155938,
+      "brightness_bucket": "medium",
+      "quality": 180.0,
+      "quality_bucket": "medium"
+    },
+    "glyg0129": {
+      "laplacian_variance": 1239.693036322571,
+      "laplacian_variance_bucket": "low",
+      "contrast": 36.54649646798493,
+      "contrast_bucket": "low",
+      "brightness": 248.50749824126186,
+      "brightness_bucket": "high",
+      "quality": 62.0,
+      "quality_bucket": "low"
+    },
+    "gmdy0036": {
+      "laplacian_variance": 1282.7157858028518,
+      "laplacian_variance_bucket": "low",
+      "contrast": 33.71276513202381,
+      "contrast_bucket": "low",
+      "brightness": 249.43448562958017,
+      "brightness_bucket": "high",
+      "quality": 44.0,
+      "quality_bucket": "low"
+    },
+    "gmfh0118": {
+      "laplacian_variance": 3612.018084471692,
+      "laplacian_variance_bucket": "high",
+      "contrast": 40.57003766474696,
+      "contrast_bucket": "low",
+      "brightness": 245.7809532381501,
+      "brightness_bucket": "medium",
+      "quality": 220.66666666666666,
+      "quality_bucket": "high"
+    },
+    "gmlv0002": {
+      "laplacian_variance": 1411.6018080728484,
+      "laplacian_variance_bucket": "low",
+      "contrast": 29.37759972265815,
+      "contrast_bucket": "low",
+      "brightness": 250.74894134409502,
+      "brightness_bucket": "high",
+      "quality": 26.0,
+      "quality_bucket": "low"
+    },
+    "gnfb0105": {
+      "laplacian_variance": 4610.24869549193,
+      "laplacian_variance_bucket": "high",
+      "contrast": 105.23527076463962,
+      "contrast_bucket": "high",
+      "brightness": 193.17193998292987,
+      "brightness_bucket": "low",
+      "quality": 222.66666666666666,
+      "quality_bucket": "high"
+    },
+    "gnfk0009": {
+      "laplacian_variance": 1643.8121940444635,
+      "laplacian_variance_bucket": "low",
+      "contrast": 43.912672336291315,
+      "contrast_bucket": "medium",
+      "brightness": 246.17266538513584,
+      "brightness_bucket": "high",
+      "quality": 146.0,
+      "quality_bucket": "low"
+    },
+    "gnjh0042": {
+      "laplacian_variance": 2827.282893025724,
+      "laplacian_variance_bucket": "high",
+      "contrast": 54.206250214425246,
+      "contrast_bucket": "high",
+      "brightness": 241.14490412699416,
+      "brightness_bucket": "low",
+      "quality": 219.66666666666666,
+      "quality_bucket": "high"
+    },
+    "gqgl0036": {
+      "laplacian_variance": 3054.7431862052495,
+      "laplacian_variance_bucket": "high",
+      "contrast": 54.09483890939022,
+      "contrast_bucket": "high",
+      "brightness": 240.5169384688862,
+      "brightness_bucket": "low",
+      "quality": 214.66666666666666,
+      "quality_bucket": "high"
+    },
+    "gqpk0010": {
+      "laplacian_variance": 2107.3469215665355,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 39.90844119178813,
+      "contrast_bucket": "low",
+      "brightness": 247.2304491912947,
+      "brightness_bucket": "high",
+      "quality": 141.66666666666666,
+      "quality_bucket": "low"
+    },
+    "grdb0022": {
+      "laplacian_variance": 2626.615196488128,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 41.05433181232624,
+      "contrast_bucket": "low",
+      "brightness": 246.6822579618088,
+      "brightness_bucket": "high",
+      "quality": 182.0,
+      "quality_bucket": "medium"
+    },
+    "grlf0045": {
+      "laplacian_variance": 3081.5855910503637,
+      "laplacian_variance_bucket": "high",
+      "contrast": 56.92092295224767,
+      "contrast_bucket": "high",
+      "brightness": 239.7291011072261,
+      "brightness_bucket": "low",
+      "quality": 214.66666666666666,
+      "quality_bucket": "high"
+    },
+    "grxj0110": {
+      "laplacian_variance": 5942.873005620097,
+      "laplacian_variance_bucket": "high",
+      "contrast": 50.46105458105265,
+      "contrast_bucket": "medium",
+      "brightness": 239.95419338412793,
+      "brightness_bucket": "low",
+      "quality": 216.66666666666666,
+      "quality_bucket": "high"
+    },
+    "grxp0028": {
+      "laplacian_variance": 1937.8197503893546,
+      "laplacian_variance_bucket": "low",
+      "contrast": 60.91649300025525,
+      "contrast_bucket": "high",
+      "brightness": 237.793627542999,
+      "brightness_bucket": "low",
+      "quality": 149.66666666666666,
+      "quality_bucket": "low"
+    },
+    "gspv0105": {
+      "laplacian_variance": 2512.729336574655,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 47.29457814697372,
+      "contrast_bucket": "medium",
+      "brightness": 243.97416091593476,
+      "brightness_bucket": "medium",
+      "quality": 236.33333333333334,
+      "quality_bucket": "high"
+    },
+    "gtmk0035": {
+      "laplacian_variance": 2429.9928345614812,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 77.09297429419219,
+      "contrast_bucket": "high",
+      "brightness": 226.62782285235244,
+      "brightness_bucket": "low",
+      "quality": 182.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "gxbd0006": {
+      "laplacian_variance": 2007.5938184046931,
+      "laplacian_variance_bucket": "low",
+      "contrast": 28.808293796026994,
+      "contrast_bucket": "low",
+      "brightness": 250.5808797191776,
+      "brightness_bucket": "high",
+      "quality": 57.0,
+      "quality_bucket": "low"
+    },
+    "gxgm0045": {
+      "laplacian_variance": 2138.8399087405014,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 58.24701200299129,
+      "contrast_bucket": "high",
+      "brightness": 239.54694939391462,
+      "brightness_bucket": "low",
+      "quality": 175.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "gxlh0027": {
+      "laplacian_variance": 1927.0162508592955,
+      "laplacian_variance_bucket": "low",
+      "contrast": 57.24720763181956,
+      "contrast_bucket": "high",
+      "brightness": 240.14851438310365,
+      "brightness_bucket": "low",
+      "quality": 166.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "gywm0045": {
+      "laplacian_variance": 1449.6173393494864,
+      "laplacian_variance_bucket": "low",
+      "contrast": 49.488010999925436,
+      "contrast_bucket": "medium",
+      "brightness": 244.06346263396586,
+      "brightness_bucket": "medium",
+      "quality": 187.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "hfhv0061": {
+      "laplacian_variance": 4525.940225437951,
+      "laplacian_variance_bucket": "high",
+      "contrast": 52.229818312902154,
+      "contrast_bucket": "high",
+      "brightness": 240.91683138386782,
+      "brightness_bucket": "low",
+      "quality": 232.0,
+      "quality_bucket": "high"
+    },
+    "hgcf0145": {
+      "laplacian_variance": 2065.926766578431,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 52.112382073636745,
+      "contrast_bucket": "high",
+      "brightness": 242.2134920245375,
+      "brightness_bucket": "medium",
+      "quality": 191.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "hgkk0189": {
+      "laplacian_variance": 3294.6839808965415,
+      "laplacian_variance_bucket": "high",
+      "contrast": 39.163498164410946,
+      "contrast_bucket": "low",
+      "brightness": 245.73972592684348,
+      "brightness_bucket": "medium",
+      "quality": 209.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "hhcl0146": {
+      "laplacian_variance": 1920.8677862397165,
+      "laplacian_variance_bucket": "low",
+      "contrast": 40.93980645825835,
+      "contrast_bucket": "low",
+      "brightness": 246.73350574427292,
+      "brightness_bucket": "high",
+      "quality": 136.66666666666666,
+      "quality_bucket": "low"
+    },
+    "hjbl0010": {
+      "laplacian_variance": 2178.676255828275,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 66.60635032792051,
+      "contrast_bucket": "high",
+      "brightness": 234.6282140911822,
+      "brightness_bucket": "low",
+      "quality": 169.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "hjfp0094": {
+      "laplacian_variance": 2120.26939217481,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 29.351715523239452,
+      "contrast_bucket": "low",
+      "brightness": 250.4302460088835,
+      "brightness_bucket": "high",
+      "quality": 66.33333333333333,
+      "quality_bucket": "low"
+    },
+    "hjpv0105": {
+      "laplacian_variance": 2848.4944138257574,
+      "laplacian_variance_bucket": "high",
+      "contrast": 53.727694915058564,
+      "contrast_bucket": "high",
+      "brightness": 240.7651183712121,
+      "brightness_bucket": "low",
+      "quality": 211.0,
+      "quality_bucket": "medium"
+    },
+    "hkcx0047": {
+      "laplacian_variance": 2902.21743782243,
+      "laplacian_variance_bucket": "high",
+      "contrast": 38.91848843005757,
+      "contrast_bucket": "low",
+      "brightness": 246.82811239135236,
+      "brightness_bucket": "high",
+      "quality": 177.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "hlff0097": {
+      "laplacian_variance": 2526.023651851852,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 39.619579517092944,
+      "contrast_bucket": "low",
+      "brightness": 246.83346560846562,
+      "brightness_bucket": "high",
+      "quality": 168.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "hmfk0009": {
+      "laplacian_variance": 1418.1676317947004,
+      "laplacian_variance_bucket": "low",
+      "contrast": 39.051675828979384,
+      "contrast_bucket": "low",
+      "brightness": 247.98159590387723,
+      "brightness_bucket": "high",
+      "quality": 84.33333333333333,
+      "quality_bucket": "low"
+    },
+    "hmxd0060": {
+      "laplacian_variance": 1235.3581513489028,
+      "laplacian_variance_bucket": "low",
+      "contrast": 41.19088676468182,
+      "contrast_bucket": "low",
+      "brightness": 247.2988578359529,
+      "brightness_bucket": "high",
+      "quality": 100.33333333333333,
+      "quality_bucket": "low"
+    },
+    "hngg0037": {
+      "laplacian_variance": 1688.8539521928735,
+      "laplacian_variance_bucket": "low",
+      "contrast": 42.05370270559342,
+      "contrast_bucket": "low",
+      "brightness": 246.82144875906744,
+      "brightness_bucket": "high",
+      "quality": 129.66666666666666,
+      "quality_bucket": "low"
+    },
+    "hnjb0108": {
+      "laplacian_variance": 2238.502574969861,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 62.17990376936856,
+      "contrast_bucket": "high",
+      "brightness": 236.7944926348704,
+      "brightness_bucket": "low",
+      "quality": 172.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "hpfh0022": {
+      "laplacian_variance": 2999.0021770104513,
+      "laplacian_variance_bucket": "high",
+      "contrast": 44.056049583688804,
+      "contrast_bucket": "medium",
+      "brightness": 245.27482518247885,
+      "brightness_bucket": "medium",
+      "quality": 232.0,
+      "quality_bucket": "high"
+    },
+    "hpnj0035": {
+      "laplacian_variance": 2083.7260919677838,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 53.47917835589632,
+      "contrast_bucket": "high",
+      "brightness": 241.40289110017207,
+      "brightness_bucket": "low",
+      "quality": 183.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "hppv0002": {
+      "laplacian_variance": 1696.6402838471397,
+      "laplacian_variance_bucket": "low",
+      "contrast": 35.82827805207872,
+      "contrast_bucket": "low",
+      "brightness": 248.82242141668857,
+      "brightness_bucket": "high",
+      "quality": 75.33333333333333,
+      "quality_bucket": "low"
+    },
+    "hqnv0040": {
+      "laplacian_variance": 1920.5262527874877,
+      "laplacian_variance_bucket": "low",
+      "contrast": 48.26896032702445,
+      "contrast_bucket": "medium",
+      "brightness": 244.30395921431034,
+      "brightness_bucket": "medium",
+      "quality": 206.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "hqpg0039": {
+      "laplacian_variance": 2196.0658610514483,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 44.130586588916714,
+      "contrast_bucket": "medium",
+      "brightness": 245.3404058855411,
+      "brightness_bucket": "medium",
+      "quality": 198.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "hqvf0145": {
+      "laplacian_variance": 1939.7874405478997,
+      "laplacian_variance_bucket": "low",
+      "contrast": 51.81639734016465,
+      "contrast_bucket": "medium",
+      "brightness": 242.289817659977,
+      "brightness_bucket": "medium",
+      "quality": 182.0,
+      "quality_bucket": "medium"
+    },
+    "hryb0108": {
+      "laplacian_variance": 1933.8887962613294,
+      "laplacian_variance_bucket": "low",
+      "contrast": 42.874216651940124,
+      "contrast_bucket": "medium",
+      "brightness": 246.007865842145,
+      "brightness_bucket": "medium",
+      "quality": 158.66666666666666,
+      "quality_bucket": "low"
+    },
+    "hsxf0026": {
+      "laplacian_variance": 3307.90067262343,
+      "laplacian_variance_bucket": "high",
+      "contrast": 52.31794800953997,
+      "contrast_bucket": "high",
+      "brightness": 241.16295397106526,
+      "brightness_bucket": "low",
+      "quality": 223.0,
+      "quality_bucket": "high"
+    },
+    "htkp0045": {
+      "laplacian_variance": 2626.475665067741,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 44.25922122081957,
+      "contrast_bucket": "medium",
+      "brightness": 245.01620945690752,
+      "brightness_bucket": "medium",
+      "quality": 229.0,
+      "quality_bucket": "high"
+    },
+    "htvh0025": {
+      "laplacian_variance": 3572.842268229975,
+      "laplacian_variance_bucket": "high",
+      "contrast": 49.46368670429358,
+      "contrast_bucket": "medium",
+      "brightness": 242.74085217820442,
+      "brightness_bucket": "medium",
+      "quality": 246.33333333333334,
+      "quality_bucket": "high"
+    },
+    "htwk0010": {
+      "laplacian_variance": 1975.9966757073948,
+      "laplacian_variance_bucket": "low",
+      "contrast": 39.262794060988114,
+      "contrast_bucket": "low",
+      "brightness": 247.56439553466643,
+      "brightness_bucket": "high",
+      "quality": 120.66666666666667,
+      "quality_bucket": "low"
+    },
+    "hzdg0147": {
+      "laplacian_variance": 14841.496397883599,
+      "laplacian_variance_bucket": "high",
+      "contrast": 54.60144135674013,
+      "contrast_bucket": "high",
+      "brightness": 242.56671957671958,
+      "brightness_bucket": "medium",
+      "quality": 284.6666666666667,
+      "quality_bucket": "high"
+    },
+    "hzgk0189": {
+      "laplacian_variance": 3434.9074453811295,
+      "laplacian_variance_bucket": "high",
+      "contrast": 42.42001965452921,
+      "contrast_bucket": "medium",
+      "brightness": 244.47710953068096,
+      "brightness_bucket": "medium",
+      "quality": 249.0,
+      "quality_bucket": "high"
+    },
+    "hzpn0004": {
+      "laplacian_variance": 1794.1057392283751,
+      "laplacian_variance_bucket": "low",
+      "contrast": 35.7566233228187,
+      "contrast_bucket": "low",
+      "brightness": 248.7979365164649,
+      "brightness_bucket": "high",
+      "quality": 78.0,
+      "quality_bucket": "low"
+    },
+    "hzpx0071": {
+      "laplacian_variance": 7175.55766131523,
+      "laplacian_variance_bucket": "high",
+      "contrast": 71.2298128423461,
+      "contrast_bucket": "high",
+      "brightness": 228.37444805699215,
+      "brightness_bucket": "low",
+      "quality": 229.0,
+      "quality_bucket": "high"
+    },
+    "jfyb0108": {
+      "laplacian_variance": 2195.3890436633515,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 45.18652209372401,
+      "contrast_bucket": "medium",
+      "brightness": 244.95706233047017,
+      "brightness_bucket": "medium",
+      "quality": 214.0,
+      "quality_bucket": "high"
+    },
+    "jhlk0189": {
+      "laplacian_variance": 3270.308213060761,
+      "laplacian_variance_bucket": "high",
+      "contrast": 39.04379240608675,
+      "contrast_bucket": "low",
+      "brightness": 245.77718250993755,
+      "brightness_bucket": "medium",
+      "quality": 206.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "jhnk0189": {
+      "laplacian_variance": 2893.6964525911053,
+      "laplacian_variance_bucket": "high",
+      "contrast": 34.424494662168186,
+      "contrast_bucket": "low",
+      "brightness": 247.50753211316425,
+      "brightness_bucket": "high",
+      "quality": 153.0,
+      "quality_bucket": "low"
+    },
+    "jhpj0035": {
+      "laplacian_variance": 3174.8893132174053,
+      "laplacian_variance_bucket": "high",
+      "contrast": 51.06471385185765,
+      "contrast_bucket": "medium",
+      "brightness": 241.7710975271692,
+      "brightness_bucket": "low",
+      "quality": 225.33333333333334,
+      "quality_bucket": "high"
+    },
+    "jjlh0144": {
+      "laplacian_variance": 8895.525595767196,
+      "laplacian_variance_bucket": "high",
+      "contrast": 53.92082989014265,
+      "contrast_bucket": "high",
+      "brightness": 242.89128095238095,
+      "brightness_bucket": "medium",
+      "quality": 284.0,
+      "quality_bucket": "high"
+    },
+    "jjly0035": {
+      "laplacian_variance": 12887.712914209073,
+      "laplacian_variance_bucket": "high",
+      "contrast": 74.29061417581859,
+      "contrast_bucket": "high",
+      "brightness": 223.21032527799667,
+      "brightness_bucket": "low",
+      "quality": 231.33333333333334,
+      "quality_bucket": "high"
+    },
+    "jjxv0061": {
+      "laplacian_variance": 2147.625756903616,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 47.39389490887347,
+      "contrast_bucket": "medium",
+      "brightness": 244.53808617330122,
+      "brightness_bucket": "medium",
+      "quality": 227.33333333333334,
+      "quality_bucket": "high"
+    },
+    "jkkv0031": {
+      "laplacian_variance": 1941.2906040308524,
+      "laplacian_variance_bucket": "low",
+      "contrast": 39.956836952949146,
+      "contrast_bucket": "low",
+      "brightness": 247.31468696022478,
+      "brightness_bucket": "high",
+      "quality": 127.0,
+      "quality_bucket": "low"
+    },
+    "jlbh0038": {
+      "laplacian_variance": 1644.568478226514,
+      "laplacian_variance_bucket": "low",
+      "contrast": 46.874928239620836,
+      "contrast_bucket": "medium",
+      "brightness": 244.61162961367964,
+      "brightness_bucket": "medium",
+      "quality": 193.0,
+      "quality_bucket": "medium"
+    },
+    "jlld0035": {
+      "laplacian_variance": 1584.583214916792,
+      "laplacian_variance_bucket": "low",
+      "contrast": 49.499842628775575,
+      "contrast_bucket": "medium",
+      "brightness": 243.9565746235198,
+      "brightness_bucket": "medium",
+      "quality": 191.0,
+      "quality_bucket": "medium"
+    },
+    "jnbn0018": {
+      "laplacian_variance": 2331.7069980737238,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 29.297693165936465,
+      "contrast_bucket": "low",
+      "brightness": 250.30417502447645,
+      "brightness_bucket": "high",
+      "quality": 81.66666666666667,
+      "quality_bucket": "low"
+    },
+    "jnkn0094": {
+      "laplacian_variance": 2065.719583003431,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 39.14878238503482,
+      "contrast_bucket": "low",
+      "brightness": 247.56229819803124,
+      "brightness_bucket": "high",
+      "quality": 126.0,
+      "quality_bucket": "low"
+    },
+    "jpkf0130": {
+      "laplacian_variance": 1933.7073992443325,
+      "laplacian_variance_bucket": "low",
+      "contrast": 29.946729692082915,
+      "contrast_bucket": "low",
+      "brightness": 250.04121290538413,
+      "brightness_bucket": "high",
+      "quality": 55.666666666666664,
+      "quality_bucket": "low"
+    },
+    "jygm0045": {
+      "laplacian_variance": 2143.19745214137,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 57.46623087768665,
+      "contrast_bucket": "high",
+      "brightness": 239.91811952589362,
+      "brightness_bucket": "low",
+      "quality": 180.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "jykj0071": {
+      "laplacian_variance": 1707.3226660227722,
+      "laplacian_variance_bucket": "low",
+      "contrast": 34.36093024200021,
+      "contrast_bucket": "low",
+      "brightness": 249.1734486166563,
+      "brightness_bucket": "high",
+      "quality": 67.66666666666667,
+      "quality_bucket": "low"
+    },
+    "kfkh0042": {
+      "laplacian_variance": 3668.317515241175,
+      "laplacian_variance_bucket": "high",
+      "contrast": 61.92730200984257,
+      "contrast_bucket": "high",
+      "brightness": 236.58003111512596,
+      "brightness_bucket": "low",
+      "quality": 216.0,
+      "quality_bucket": "high"
+    },
+    "kggw0051": {
+      "laplacian_variance": 1740.6602792922938,
+      "laplacian_variance_bucket": "low",
+      "contrast": 53.94317035721364,
+      "contrast_bucket": "high",
+      "brightness": 241.84875654348602,
+      "brightness_bucket": "low",
+      "quality": 174.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "kghh0144": {
+      "laplacian_variance": 6034.367566137566,
+      "laplacian_variance_bucket": "high",
+      "contrast": 38.98321998442225,
+      "contrast_bucket": "low",
+      "brightness": 248.7512021164021,
+      "brightness_bucket": "high",
+      "quality": 175.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "kgpj0035": {
+      "laplacian_variance": 2316.2331359478558,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 46.30894661869549,
+      "contrast_bucket": "medium",
+      "brightness": 244.39567549254915,
+      "brightness_bucket": "medium",
+      "quality": 231.33333333333334,
+      "quality_bucket": "high"
+    },
+    "kjkv0031": {
+      "laplacian_variance": 2586.8497832939324,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 44.21068235536642,
+      "contrast_bucket": "medium",
+      "brightness": 245.48697723889805,
+      "brightness_bucket": "medium",
+      "quality": 215.33333333333334,
+      "quality_bucket": "high"
+    },
+    "klcm0044": {
+      "laplacian_variance": 2380.763416102937,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 59.8373603704046,
+      "contrast_bucket": "high",
+      "brightness": 237.88241815043057,
+      "brightness_bucket": "low",
+      "quality": 178.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "kllh0042": {
+      "laplacian_variance": 3196.1185669586166,
+      "laplacian_variance_bucket": "high",
+      "contrast": 57.54254860756469,
+      "contrast_bucket": "high",
+      "brightness": 239.27754125045277,
+      "brightness_bucket": "low",
+      "quality": 211.0,
+      "quality_bucket": "medium"
+    },
+    "knfk0009": {
+      "laplacian_variance": 1442.9220067101273,
+      "laplacian_variance_bucket": "low",
+      "contrast": 34.09491072652475,
+      "contrast_bucket": "low",
+      "brightness": 249.4498904529933,
+      "brightness_bucket": "high",
+      "quality": 51.666666666666664,
+      "quality_bucket": "low"
+    },
+    "krbj0062": {
+      "laplacian_variance": 2478.908796272899,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 40.53756316259649,
+      "contrast_bucket": "low",
+      "brightness": 246.91862736289633,
+      "brightness_bucket": "high",
+      "quality": 170.0,
+      "quality_bucket": "medium"
+    },
+    "ksgh0004": {
+      "laplacian_variance": 1941.9821749806974,
+      "laplacian_variance_bucket": "low",
+      "contrast": 27.838256243406256,
+      "contrast_bucket": "low",
+      "brightness": 250.8251715340959,
+      "brightness_bucket": "high",
+      "quality": 50.666666666666664,
+      "quality_bucket": "low"
+    },
+    "ktdb0046": {
+      "laplacian_variance": 2193.4762099742984,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 36.078533804568515,
+      "contrast_bucket": "low",
+      "brightness": 248.13429864070727,
+      "brightness_bucket": "high",
+      "quality": 115.0,
+      "quality_bucket": "low"
+    },
+    "kthk0189": {
+      "laplacian_variance": 3429.7438995058383,
+      "laplacian_variance_bucket": "high",
+      "contrast": 42.17068792903615,
+      "contrast_bucket": "low",
+      "brightness": 244.5743055859244,
+      "brightness_bucket": "medium",
+      "quality": 247.66666666666666,
+      "quality_bucket": "high"
+    },
+    "kykj0062": {
+      "laplacian_variance": 1593.087601474219,
+      "laplacian_variance_bucket": "low",
+      "contrast": 37.00141711472192,
+      "contrast_bucket": "low",
+      "brightness": 248.52553537769842,
+      "brightness_bucket": "high",
+      "quality": 77.33333333333333,
+      "quality_bucket": "low"
+    },
+    "lfdl0024": {
+      "laplacian_variance": 1438.6944076302823,
+      "laplacian_variance_bucket": "low",
+      "contrast": 33.97844820440712,
+      "contrast_bucket": "low",
+      "brightness": 249.4765807205228,
+      "brightness_bucket": "high",
+      "quality": 50.666666666666664,
+      "quality_bucket": "low"
+    },
+    "lhvm0029": {
+      "laplacian_variance": 2102.923099498448,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 60.93749454231898,
+      "contrast_bucket": "high",
+      "brightness": 238.07945461079655,
+      "brightness_bucket": "low",
+      "quality": 164.33333333333334,
+      "quality_bucket": "low"
+    },
+    "lhvx0047": {
+      "laplacian_variance": 2201.172595700263,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 48.29411967167113,
+      "contrast_bucket": "medium",
+      "brightness": 243.7126738864243,
+      "brightness_bucket": "medium",
+      "quality": 215.33333333333334,
+      "quality_bucket": "high"
+    },
+    "lhxp0073": {
+      "laplacian_variance": 2213.3624873420445,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 45.32858634356116,
+      "contrast_bucket": "medium",
+      "brightness": 245.30811662726558,
+      "brightness_bucket": "medium",
+      "quality": 208.0,
+      "quality_bucket": "medium"
+    },
+    "ljbf0145": {
+      "laplacian_variance": 2158.973955421522,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 55.39991759302432,
+      "contrast_bucket": "high",
+      "brightness": 240.39037868205003,
+      "brightness_bucket": "low",
+      "quality": 183.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "lknk0038": {
+      "laplacian_variance": 3346.734712172951,
+      "laplacian_variance_bucket": "high",
+      "contrast": 73.711844268446,
+      "contrast_bucket": "high",
+      "brightness": 229.2314138230214,
+      "brightness_bucket": "low",
+      "quality": 210.0,
+      "quality_bucket": "medium"
+    },
+    "lkxd0060": {
+      "laplacian_variance": 2464.302349653439,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 38.358479757551834,
+      "contrast_bucket": "low",
+      "brightness": 247.62025385166842,
+      "brightness_bucket": "high",
+      "quality": 145.33333333333334,
+      "quality_bucket": "low"
+    },
+    "llbh0038": {
+      "laplacian_variance": 1711.5534675364065,
+      "laplacian_variance_bucket": "low",
+      "contrast": 47.90310219101679,
+      "contrast_bucket": "medium",
+      "brightness": 244.11225129889826,
+      "brightness_bucket": "medium",
+      "quality": 192.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "lnmx0042": {
+      "laplacian_variance": 2290.393241627855,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 56.135772725524745,
+      "contrast_bucket": "high",
+      "brightness": 240.4822489864038,
+      "brightness_bucket": "low",
+      "quality": 195.0,
+      "quality_bucket": "medium"
+    },
+    "lpkh0169": {
+      "laplacian_variance": 2544.210566327002,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 38.473206793489524,
+      "contrast_bucket": "low",
+      "brightness": 246.64818264684615,
+      "brightness_bucket": "high",
+      "quality": 167.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "lqbv0206": {
+      "laplacian_variance": 1529.9970694465678,
+      "laplacian_variance_bucket": "low",
+      "contrast": 32.233501367085395,
+      "contrast_bucket": "low",
+      "brightness": 249.80583387478978,
+      "brightness_bucket": "high",
+      "quality": 43.666666666666664,
+      "quality_bucket": "low"
+    },
+    "lqlh0050": {
+      "laplacian_variance": 1904.251959243469,
+      "laplacian_variance_bucket": "low",
+      "contrast": 50.5938227788574,
+      "contrast_bucket": "medium",
+      "brightness": 243.3093722331464,
+      "brightness_bucket": "medium",
+      "quality": 192.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "lrfb0105": {
+      "laplacian_variance": 5299.952454940957,
+      "laplacian_variance_bucket": "high",
+      "contrast": 72.5430132530443,
+      "contrast_bucket": "high",
+      "brightness": 227.5612904948726,
+      "brightness_bucket": "low",
+      "quality": 223.66666666666666,
+      "quality_bucket": "high"
+    },
+    "lsnk0189": {
+      "laplacian_variance": 2892.695401165413,
+      "laplacian_variance_bucket": "high",
+      "contrast": 35.010704419110404,
+      "contrast_bucket": "low",
+      "brightness": 247.34939200207444,
+      "brightness_bucket": "high",
+      "quality": 156.33333333333334,
+      "quality_bucket": "low"
+    },
+    "lswj0034": {
+      "laplacian_variance": 2299.7084061244614,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 52.366119907008326,
+      "contrast_bucket": "high",
+      "brightness": 242.29918641449748,
+      "brightness_bucket": "medium",
+      "quality": 211.33333333333334,
+      "quality_bucket": "high"
+    },
+    "lybl0010": {
+      "laplacian_variance": 3102.108830339411,
+      "laplacian_variance_bucket": "high",
+      "contrast": 50.89450964589673,
+      "contrast_bucket": "medium",
+      "brightness": 242.3554410022293,
+      "brightness_bucket": "medium",
+      "quality": 233.66666666666666,
+      "quality_bucket": "high"
+    },
+    "lzch0064": {
+      "laplacian_variance": 3794.17422306827,
+      "laplacian_variance_bucket": "high",
+      "contrast": 55.40450031682499,
+      "contrast_bucket": "high",
+      "brightness": 239.8411269838596,
+      "brightness_bucket": "low",
+      "quality": 228.0,
+      "quality_bucket": "high"
+    },
+    "lzfw0051": {
+      "laplacian_variance": 2037.6610055434855,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 59.51493416069859,
+      "contrast_bucket": "high",
+      "brightness": 238.87129130501262,
+      "brightness_bucket": "low",
+      "quality": 162.33333333333334,
+      "quality_bucket": "low"
+    },
+    "lzph0118": {
+      "laplacian_variance": 3721.6176217407974,
+      "laplacian_variance_bucket": "high",
+      "contrast": 52.56050486346929,
+      "contrast_bucket": "high",
+      "brightness": 239.99649875383435,
+      "brightness_bucket": "low",
+      "quality": 217.0,
+      "quality_bucket": "high"
+    },
+    "mfmj0110": {
+      "laplacian_variance": 2524.8194818037973,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 48.889564171234184,
+      "contrast_bucket": "medium",
+      "brightness": 243.2197502260398,
+      "brightness_bucket": "medium",
+      "quality": 223.66666666666666,
+      "quality_bucket": "high"
+    },
+    "mfvh0129": {
+      "laplacian_variance": 1849.6077694352905,
+      "laplacian_variance_bucket": "low",
+      "contrast": 43.80002987320307,
+      "contrast_bucket": "medium",
+      "brightness": 245.58947442330737,
+      "brightness_bucket": "medium",
+      "quality": 165.0,
+      "quality_bucket": "medium"
+    },
+    "mhbp0055": {
+      "laplacian_variance": 2170.7933407456076,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 39.89055954826914,
+      "contrast_bucket": "low",
+      "brightness": 247.2400257183448,
+      "brightness_bucket": "high",
+      "quality": 145.33333333333334,
+      "quality_bucket": "low"
+    },
+    "mhpg0129": {
+      "laplacian_variance": 1587.3873171641792,
+      "laplacian_variance_bucket": "low",
+      "contrast": 38.89025905061846,
+      "contrast_bucket": "low",
+      "brightness": 247.51700652985073,
+      "brightness_bucket": "high",
+      "quality": 98.0,
+      "quality_bucket": "low"
+    },
+    "mhvm0091": {
+      "laplacian_variance": 1532.7082121143683,
+      "laplacian_variance_bucket": "low",
+      "contrast": 33.29919163407989,
+      "contrast_bucket": "low",
+      "brightness": 249.67867866182036,
+      "brightness_bucket": "high",
+      "quality": 49.666666666666664,
+      "quality_bucket": "low"
+    },
+    "mjbf0145": {
+      "laplacian_variance": 1981.8975830658421,
+      "laplacian_variance_bucket": "low",
+      "contrast": 54.2770945923088,
+      "contrast_bucket": "high",
+      "brightness": 241.09047069224658,
+      "brightness_bucket": "low",
+      "quality": 176.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "mjbw0129": {
+      "laplacian_variance": 3577.643442307692,
+      "laplacian_variance_bucket": "high",
+      "contrast": 79.95731903053994,
+      "contrast_bucket": "high",
+      "brightness": 223.49552932692308,
+      "brightness_bucket": "low",
+      "quality": 214.33333333333334,
+      "quality_bucket": "high"
+    },
+    "mjfm0044": {
+      "laplacian_variance": 1676.0081759238815,
+      "laplacian_variance_bucket": "low",
+      "contrast": 38.93071457165821,
+      "contrast_bucket": "low",
+      "brightness": 247.5487504265612,
+      "brightness_bucket": "high",
+      "quality": 102.66666666666667,
+      "quality_bucket": "low"
+    },
+    "mjgy0047": {
+      "laplacian_variance": 1297.4052546969062,
+      "laplacian_variance_bucket": "low",
+      "contrast": 43.34698848313406,
+      "contrast_bucket": "medium",
+      "brightness": 246.55288794689884,
+      "brightness_bucket": "high",
+      "quality": 123.66666666666667,
+      "quality_bucket": "low"
+    },
+    "mjjk0042": {
+      "laplacian_variance": 2035.9466800894297,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 53.27857018656916,
+      "contrast_bucket": "high",
+      "brightness": 242.05850974425013,
+      "brightness_bucket": "low",
+      "quality": 192.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "mjpy0094": {
+      "laplacian_variance": 1652.3043459136095,
+      "laplacian_variance_bucket": "low",
+      "contrast": 36.77776366538445,
+      "contrast_bucket": "low",
+      "brightness": 248.4701772956056,
+      "brightness_bucket": "high",
+      "quality": 80.33333333333333,
+      "quality_bucket": "low"
+    },
+    "mkhn0043": {
+      "laplacian_variance": 2109.1881173834486,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 27.4942804175319,
+      "contrast_bucket": "low",
+      "brightness": 250.85816000827822,
+      "brightness_bucket": "high",
+      "quality": 62.333333333333336,
+      "quality_bucket": "low"
+    },
+    "mkjb0045": {
+      "laplacian_variance": 2305.3698882380318,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 54.37925323989165,
+      "contrast_bucket": "high",
+      "brightness": 241.35243573429227,
+      "brightness_bucket": "low",
+      "quality": 204.0,
+      "quality_bucket": "medium"
+    },
+    "mlbd0006": {
+      "laplacian_variance": 2654.089417619855,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 82.00599813898769,
+      "contrast_bucket": "high",
+      "brightness": 223.06343925862248,
+      "brightness_bucket": "low",
+      "quality": 192.0,
+      "quality_bucket": "medium"
+    },
+    "mlfm0033": {
+      "laplacian_variance": 2391.1379725147453,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 36.16659558174271,
+      "contrast_bucket": "low",
+      "brightness": 248.40620049987663,
+      "brightness_bucket": "high",
+      "quality": 124.0,
+      "quality_bucket": "low"
+    },
+    "mmvy0082": {
+      "laplacian_variance": 4417.245072990309,
+      "laplacian_variance_bucket": "high",
+      "contrast": 46.099916790691445,
+      "contrast_bucket": "medium",
+      "brightness": 243.8824686616166,
+      "brightness_bucket": "medium",
+      "quality": 265.0,
+      "quality_bucket": "high"
+    },
+    "mmxh0029": {
+      "laplacian_variance": 2002.5151904356985,
+      "laplacian_variance_bucket": "low",
+      "contrast": 61.07821976963826,
+      "contrast_bucket": "high",
+      "brightness": 238.04114515248816,
+      "brightness_bucket": "low",
+      "quality": 157.33333333333334,
+      "quality_bucket": "low"
+    },
+    "mnvc0030": {
+      "laplacian_variance": 1425.9730495839785,
+      "laplacian_variance_bucket": "low",
+      "contrast": 47.53027186482996,
+      "contrast_bucket": "medium",
+      "brightness": 244.89908225511908,
+      "brightness_bucket": "medium",
+      "quality": 181.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "mpfm0044": {
+      "laplacian_variance": 1551.0785093441998,
+      "laplacian_variance_bucket": "low",
+      "contrast": 54.003077184685054,
+      "contrast_bucket": "high",
+      "brightness": 241.63029237007447,
+      "brightness_bucket": "low",
+      "quality": 162.33333333333334,
+      "quality_bucket": "low"
+    },
+    "mpmb0100": {
+      "laplacian_variance": 4306.164709479137,
+      "laplacian_variance_bucket": "high",
+      "contrast": 55.77014309806704,
+      "contrast_bucket": "high",
+      "brightness": 239.05924405432557,
+      "brightness_bucket": "low",
+      "quality": 220.33333333333334,
+      "quality_bucket": "high"
+    },
+    "mqfm0045": {
+      "laplacian_variance": 1431.7982055764394,
+      "laplacian_variance_bucket": "low",
+      "contrast": 49.35937334139712,
+      "contrast_bucket": "medium",
+      "brightness": 244.1337892751797,
+      "brightness_bucket": "medium",
+      "quality": 187.0,
+      "quality_bucket": "medium"
+    },
+    "mqnk0010": {
+      "laplacian_variance": 3955.3109632943138,
+      "laplacian_variance_bucket": "high",
+      "contrast": 42.64539600598898,
+      "contrast_bucket": "medium",
+      "brightness": 244.680040859403,
+      "brightness_bucket": "medium",
+      "quality": 258.0,
+      "quality_bucket": "high"
+    },
+    "mqxp0045": {
+      "laplacian_variance": 2797.5547123419888,
+      "laplacian_variance_bucket": "high",
+      "contrast": 59.42993031640828,
+      "contrast_bucket": "high",
+      "brightness": 237.8623455177005,
+      "brightness_bucket": "low",
+      "quality": 192.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "mshn0038": {
+      "laplacian_variance": 2763.2266797207694,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 37.6564687100719,
+      "contrast_bucket": "low",
+      "brightness": 247.77325759565713,
+      "brightness_bucket": "high",
+      "quality": 151.33333333333334,
+      "quality_bucket": "low"
+    },
+    "msnp0115": {
+      "laplacian_variance": 4796.451708896397,
+      "laplacian_variance_bucket": "high",
+      "contrast": 98.27526225279236,
+      "contrast_bucket": "high",
+      "brightness": 203.09851914414415,
+      "brightness_bucket": "low",
+      "quality": 223.0,
+      "quality_bucket": "high"
+    },
+    "mtvb0105": {
+      "laplacian_variance": 2151.3070364363307,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 54.92657931386664,
+      "contrast_bucket": "high",
+      "brightness": 240.77608347163547,
+      "brightness_bucket": "low",
+      "quality": 187.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "mydf0071": {
+      "laplacian_variance": 2615.2642974323676,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 45.93218631523694,
+      "contrast_bucket": "medium",
+      "brightness": 244.9485890522703,
+      "brightness_bucket": "medium",
+      "quality": 238.66666666666666,
+      "quality_bucket": "high"
+    },
+    "mydg0033": {
+      "laplacian_variance": 1814.5142560355325,
+      "laplacian_variance_bucket": "low",
+      "contrast": 31.464786646260535,
+      "contrast_bucket": "low",
+      "brightness": 250.01607584911366,
+      "brightness_bucket": "high",
+      "quality": 52.333333333333336,
+      "quality_bucket": "low"
+    },
+    "myjj0062": {
+      "laplacian_variance": 2504.7198647072805,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 41.874634991498795,
+      "contrast_bucket": "low",
+      "brightness": 246.46290259785232,
+      "brightness_bucket": "high",
+      "quality": 183.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "mykk0143": {
+      "laplacian_variance": 3733.8857469982977,
+      "laplacian_variance_bucket": "high",
+      "contrast": 40.95440405591668,
+      "contrast_bucket": "low",
+      "brightness": 245.66606082666058,
+      "brightness_bucket": "medium",
+      "quality": 227.33333333333334,
+      "quality_bucket": "high"
+    },
+    "mzkd0148": {
+      "laplacian_variance": 8783.866928798143,
+      "laplacian_variance_bucket": "high",
+      "contrast": 64.12604866309478,
+      "contrast_bucket": "high",
+      "brightness": 230.90172882419822,
+      "brightness_bucket": "low",
+      "quality": 229.33333333333334,
+      "quality_bucket": "high"
+    },
+    "mzpy0060": {
+      "laplacian_variance": 1835.1744214776256,
+      "laplacian_variance_bucket": "low",
+      "contrast": 48.25132031594773,
+      "contrast_bucket": "medium",
+      "brightness": 244.39432268474064,
+      "brightness_bucket": "medium",
+      "quality": 203.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "nfvl0010": {
+      "laplacian_variance": 2598.0672195923626,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 49.791241065102255,
+      "contrast_bucket": "medium",
+      "brightness": 243.15219354645492,
+      "brightness_bucket": "medium",
+      "quality": 229.33333333333334,
+      "quality_bucket": "high"
+    },
+    "nfwb0046": {
+      "laplacian_variance": 2062.8762405294983,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 52.99763218746167,
+      "contrast_bucket": "high",
+      "brightness": 241.77802824352608,
+      "brightness_bucket": "low",
+      "quality": 187.0,
+      "quality_bucket": "medium"
+    },
+    "nfyb0108": {
+      "laplacian_variance": 2244.83507289783,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 43.30663053254809,
+      "contrast_bucket": "medium",
+      "brightness": 245.64716131705848,
+      "brightness_bucket": "medium",
+      "quality": 190.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "nggg0027": {
+      "laplacian_variance": 2249.791462108134,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 56.80435701677467,
+      "contrast_bucket": "high",
+      "brightness": 239.83376233316022,
+      "brightness_bucket": "low",
+      "quality": 185.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "nhnd0145": {
+      "laplacian_variance": 2304.614415224112,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 50.55430960800269,
+      "contrast_bucket": "medium",
+      "brightness": 242.68460171036628,
+      "brightness_bucket": "medium",
+      "quality": 211.66666666666666,
+      "quality_bucket": "high"
+    },
+    "njkv0007": {
+      "laplacian_variance": 3677.842918945165,
+      "laplacian_variance_bucket": "high",
+      "contrast": 52.13864114272174,
+      "contrast_bucket": "high",
+      "brightness": 241.68647716327976,
+      "brightness_bucket": "low",
+      "quality": 239.66666666666666,
+      "quality_bucket": "high"
+    },
+    "njvl0044": {
+      "laplacian_variance": 3191.9093788238683,
+      "laplacian_variance_bucket": "high",
+      "contrast": 52.7353101791397,
+      "contrast_bucket": "high",
+      "brightness": 241.03616977374696,
+      "brightness_bucket": "low",
+      "quality": 218.66666666666666,
+      "quality_bucket": "high"
+    },
+    "nkfy0004": {
+      "laplacian_variance": 1947.2236430498842,
+      "laplacian_variance_bucket": "low",
+      "contrast": 39.63396047123305,
+      "contrast_bucket": "low",
+      "brightness": 247.50686832867683,
+      "brightness_bucket": "high",
+      "quality": 122.0,
+      "quality_bucket": "low"
+    },
+    "nkxd0060": {
+      "laplacian_variance": 1670.7206349473747,
+      "laplacian_variance_bucket": "low",
+      "contrast": 60.809729071812704,
+      "contrast_bucket": "high",
+      "brightness": 238.42716317672097,
+      "brightness_bucket": "low",
+      "quality": 140.33333333333334,
+      "quality_bucket": "low"
+    },
+    "nlbw0181": {
+      "laplacian_variance": 1933.0203297003718,
+      "laplacian_variance_bucket": "low",
+      "contrast": 62.33686603662802,
+      "contrast_bucket": "high",
+      "brightness": 236.60158425676167,
+      "brightness_bucket": "low",
+      "quality": 149.0,
+      "quality_bucket": "low"
+    },
+    "nljd0152": {
+      "laplacian_variance": 3754.1759199523162,
+      "laplacian_variance_bucket": "high",
+      "contrast": 50.48768849386977,
+      "contrast_bucket": "medium",
+      "brightness": 240.91166539137046,
+      "brightness_bucket": "low",
+      "quality": 221.66666666666666,
+      "quality_bucket": "high"
+    },
+    "nlyx0146": {
+      "laplacian_variance": 1023.0314230836389,
+      "laplacian_variance_bucket": "low",
+      "contrast": 33.08244618775414,
+      "contrast_bucket": "low",
+      "brightness": 249.80000480181596,
+      "brightness_bucket": "high",
+      "quality": 33.333333333333336,
+      "quality_bucket": "low"
+    },
+    "nmhm0045": {
+      "laplacian_variance": 2421.028034847136,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 60.38999013353961,
+      "contrast_bucket": "high",
+      "brightness": 238.14256501026898,
+      "brightness_bucket": "low",
+      "quality": 183.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "npdw0051": {
+      "laplacian_variance": 2079.7062951374023,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 55.91123153477505,
+      "contrast_bucket": "high",
+      "brightness": 240.724439686879,
+      "brightness_bucket": "low",
+      "quality": 183.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "npkk0143": {
+      "laplacian_variance": 3224.1706497811506,
+      "laplacian_variance_bucket": "high",
+      "contrast": 43.84558711766363,
+      "contrast_bucket": "medium",
+      "brightness": 244.8294059674244,
+      "brightness_bucket": "medium",
+      "quality": 246.0,
+      "quality_bucket": "high"
+    },
+    "npnk0035": {
+      "laplacian_variance": 3620.5031614842214,
+      "laplacian_variance_bucket": "high",
+      "contrast": 56.558616308242215,
+      "contrast_bucket": "high",
+      "brightness": 238.89122933764884,
+      "brightness_bucket": "low",
+      "quality": 215.66666666666666,
+      "quality_bucket": "high"
+    },
+    "npvf0145": {
+      "laplacian_variance": 1812.0970624689348,
+      "laplacian_variance_bucket": "low",
+      "contrast": 51.61299740775711,
+      "contrast_bucket": "medium",
+      "brightness": 242.46882113902433,
+      "brightness_bucket": "medium",
+      "quality": 176.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "nqhd0060": {
+      "laplacian_variance": 3154.9561459169786,
+      "laplacian_variance_bucket": "high",
+      "contrast": 46.91775821736988,
+      "contrast_bucket": "medium",
+      "brightness": 244.15484072033826,
+      "brightness_bucket": "medium",
+      "quality": 255.66666666666666,
+      "quality_bucket": "high"
+    },
+    "nqll0044": {
+      "laplacian_variance": 1843.2792420258145,
+      "laplacian_variance_bucket": "low",
+      "contrast": 125.57868405847353,
+      "contrast_bucket": "high",
+      "brightness": 137.82675291567136,
+      "brightness_bucket": "low",
+      "quality": 143.33333333333334,
+      "quality_bucket": "low"
+    },
+    "nqpl0094": {
+      "laplacian_variance": 4066.630168704106,
+      "laplacian_variance_bucket": "high",
+      "contrast": 55.292872958904994,
+      "contrast_bucket": "high",
+      "brightness": 239.67612480322845,
+      "brightness_bucket": "low",
+      "quality": 225.66666666666666,
+      "quality_bucket": "high"
+    },
+    "nrpv0117": {
+      "laplacian_variance": 3454.3307965573013,
+      "laplacian_variance_bucket": "high",
+      "contrast": 45.49111069619959,
+      "contrast_bucket": "medium",
+      "brightness": 243.9452581061306,
+      "brightness_bucket": "medium",
+      "quality": 253.66666666666666,
+      "quality_bucket": "high"
+    },
+    "nsgn0151": {
+      "laplacian_variance": 3543.9982958011724,
+      "laplacian_variance_bucket": "high",
+      "contrast": 44.386614334376425,
+      "contrast_bucket": "medium",
+      "brightness": 243.0920674707378,
+      "brightness_bucket": "medium",
+      "quality": 230.0,
+      "quality_bucket": "high"
+    },
+    "nsjj0087": {
+      "laplacian_variance": 2173.1399182661407,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 49.634871803964245,
+      "contrast_bucket": "medium",
+      "brightness": 243.26451593440467,
+      "brightness_bucket": "medium",
+      "quality": 210.0,
+      "quality_bucket": "medium"
+    },
+    "nsjj0110": {
+      "laplacian_variance": 1868.9875357896324,
+      "laplacian_variance_bucket": "low",
+      "contrast": 41.29979437087175,
+      "contrast_bucket": "low",
+      "brightness": 246.63007883137433,
+      "brightness_bucket": "high",
+      "quality": 139.0,
+      "quality_bucket": "low"
+    },
+    "nspc0030": {
+      "laplacian_variance": 1362.768203570843,
+      "laplacian_variance_bucket": "low",
+      "contrast": 42.22540868896218,
+      "contrast_bucket": "low",
+      "brightness": 246.91773099753044,
+      "brightness_bucket": "high",
+      "quality": 114.33333333333333,
+      "quality_bucket": "low"
+    },
+    "ntdm0045": {
+      "laplacian_variance": 1462.7403906863176,
+      "laplacian_variance_bucket": "low",
+      "contrast": 49.751342519575736,
+      "contrast_bucket": "medium",
+      "brightness": 243.91689905002346,
+      "brightness_bucket": "medium",
+      "quality": 186.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "ntdn0001": {
+      "laplacian_variance": 2349.361677253226,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 29.992517955603372,
+      "contrast_bucket": "low",
+      "brightness": 250.0949292969092,
+      "brightness_bucket": "high",
+      "quality": 85.66666666666667,
+      "quality_bucket": "low"
+    },
+    "ntjl0033": {
+      "laplacian_variance": 2411.6010956690625,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 35.822863773053825,
+      "contrast_bucket": "low",
+      "brightness": 248.49154020504494,
+      "brightness_bucket": "high",
+      "quality": 121.66666666666667,
+      "quality_bucket": "low"
+    },
+    "ntwm0045": {
+      "laplacian_variance": 1400.3144410075645,
+      "laplacian_variance_bucket": "low",
+      "contrast": 50.313192880888884,
+      "contrast_bucket": "medium",
+      "brightness": 243.72797456051637,
+      "brightness_bucket": "medium",
+      "quality": 176.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "ntxf0107": {
+      "laplacian_variance": 2003.156959280303,
+      "laplacian_variance_bucket": "low",
+      "contrast": 48.29823448208809,
+      "contrast_bucket": "medium",
+      "brightness": 243.75781439393938,
+      "brightness_bucket": "medium",
+      "quality": 202.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "nzjh0042": {
+      "laplacian_variance": 2448.584082409262,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 51.93159545303031,
+      "contrast_bucket": "medium",
+      "brightness": 242.4636363239639,
+      "brightness_bucket": "medium",
+      "quality": 218.0,
+      "quality_bucket": "high"
+    },
+    "nznk0010": {
+      "laplacian_variance": 6286.772480622331,
+      "laplacian_variance_bucket": "high",
+      "contrast": 65.50772805630328,
+      "contrast_bucket": "high",
+      "brightness": 232.9435852944975,
+      "brightness_bucket": "low",
+      "quality": 229.0,
+      "quality_bucket": "high"
+    },
+    "nzwj0042": {
+      "laplacian_variance": 8330.49738316647,
+      "laplacian_variance_bucket": "high",
+      "contrast": 66.35024879863875,
+      "contrast_bucket": "high",
+      "brightness": 231.24733198200434,
+      "brightness_bucket": "low",
+      "quality": 230.66666666666666,
+      "quality_bucket": "high"
+    },
+    "pfnm0085": {
+      "laplacian_variance": 6633.17635128938,
+      "laplacian_variance_bucket": "high",
+      "contrast": 58.86163981001625,
+      "contrast_bucket": "high",
+      "brightness": 236.67525676229624,
+      "brightness_bucket": "low",
+      "quality": 224.66666666666666,
+      "quality_bucket": "high"
+    },
+    "pgwj0091": {
+      "laplacian_variance": 1605.5318513131808,
+      "laplacian_variance_bucket": "low",
+      "contrast": 32.897663486624836,
+      "contrast_bucket": "low",
+      "brightness": 249.7757317076857,
+      "brightness_bucket": "high",
+      "quality": 49.333333333333336,
+      "quality_bucket": "low"
+    },
+    "phfm0045": {
+      "laplacian_variance": 2250.514955384111,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 60.75286530082527,
+      "contrast_bucket": "high",
+      "brightness": 238.1341656410522,
+      "brightness_bucket": "low",
+      "quality": 174.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "pjbl0010": {
+      "laplacian_variance": 2933.689244153943,
+      "laplacian_variance_bucket": "high",
+      "contrast": 52.278649824507106,
+      "contrast_bucket": "high",
+      "brightness": 241.91825160178118,
+      "brightness_bucket": "low",
+      "quality": 228.0,
+      "quality_bucket": "high"
+    },
+    "pjld0148": {
+      "laplacian_variance": 2371.299929140023,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 55.7526842504011,
+      "contrast_bucket": "high",
+      "brightness": 240.1322938631831,
+      "brightness_bucket": "low",
+      "quality": 193.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "pjpk0014": {
+      "laplacian_variance": 2344.7670817712187,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 45.01657748955816,
+      "contrast_bucket": "medium",
+      "brightness": 245.36907739729844,
+      "brightness_bucket": "medium",
+      "quality": 211.33333333333334,
+      "quality_bucket": "high"
+    },
+    "pjvc0030": {
+      "laplacian_variance": 1332.1964248359207,
+      "laplacian_variance_bucket": "low",
+      "contrast": 48.324879062088236,
+      "contrast_bucket": "medium",
+      "brightness": 244.6009941792202,
+      "brightness_bucket": "medium",
+      "quality": 185.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "pjvh0129": {
+      "laplacian_variance": 1206.5746110271903,
+      "laplacian_variance_bucket": "low",
+      "contrast": 33.6160291956949,
+      "contrast_bucket": "low",
+      "brightness": 249.4452681268882,
+      "brightness_bucket": "high",
+      "quality": 41.0,
+      "quality_bucket": "low"
+    },
+    "pjxf0107": {
+      "laplacian_variance": 2373.4835757575756,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 52.60128902293221,
+      "contrast_bucket": "high",
+      "brightness": 241.66341856060606,
+      "brightness_bucket": "low",
+      "quality": 204.0,
+      "quality_bucket": "medium"
+    },
+    "pkbf0145": {
+      "laplacian_variance": 2861.3827716624164,
+      "laplacian_variance_bucket": "high",
+      "contrast": 63.506365760680076,
+      "contrast_bucket": "high",
+      "brightness": 235.58337724618494,
+      "brightness_bucket": "low",
+      "quality": 197.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "pkhg0049": {
+      "laplacian_variance": 2145.7404880164927,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 31.71877283299892,
+      "contrast_bucket": "low",
+      "brightness": 249.78769521455692,
+      "brightness_bucket": "high",
+      "quality": 78.66666666666667,
+      "quality_bucket": "low"
+    },
+    "pkjv0131": {
+      "laplacian_variance": 3300.2883542551576,
+      "laplacian_variance_bucket": "high",
+      "contrast": 50.545844441987114,
+      "contrast_bucket": "medium",
+      "brightness": 241.82423249772452,
+      "brightness_bucket": "low",
+      "quality": 229.33333333333334,
+      "quality_bucket": "high"
+    },
+    "pkvh0048": {
+      "laplacian_variance": 1640.5504589319792,
+      "laplacian_variance_bucket": "low",
+      "contrast": 44.61725614396004,
+      "contrast_bucket": "medium",
+      "brightness": 245.92425000536997,
+      "brightness_bucket": "medium",
+      "quality": 153.66666666666666,
+      "quality_bucket": "low"
+    },
+    "pkwn0016": {
+      "laplacian_variance": 2099.317765294562,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 30.872613137292134,
+      "contrast_bucket": "low",
+      "brightness": 249.74768976586103,
+      "brightness_bucket": "high",
+      "quality": 74.66666666666667,
+      "quality_bucket": "low"
+    },
+    "plpm0019": {
+      "laplacian_variance": 2678.2374493556526,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 45.49059546164043,
+      "contrast_bucket": "medium",
+      "brightness": 244.93562745261917,
+      "brightness_bucket": "medium",
+      "quality": 240.33333333333334,
+      "quality_bucket": "high"
+    },
+    "pmgh0144": {
+      "laplacian_variance": 5588.039561904762,
+      "laplacian_variance_bucket": "high",
+      "contrast": 36.46627897485629,
+      "contrast_bucket": "low",
+      "brightness": 249.52994444444445,
+      "brightness_bucket": "high",
+      "quality": 154.0,
+      "quality_bucket": "low"
+    },
+    "pmvc0030": {
+      "laplacian_variance": 1378.700947459087,
+      "laplacian_variance_bucket": "low",
+      "contrast": 44.89508698372924,
+      "contrast_bucket": "medium",
+      "brightness": 245.96175626766924,
+      "brightness_bucket": "medium",
+      "quality": 142.33333333333334,
+      "quality_bucket": "low"
+    },
+    "pnnp0115": {
+      "laplacian_variance": 2625.4681735436893,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 50.795612110772765,
+      "contrast_bucket": "medium",
+      "brightness": 242.1576939851335,
+      "brightness_bucket": "medium",
+      "quality": 217.0,
+      "quality_bucket": "high"
+    },
+    "ppbj0022": {
+      "laplacian_variance": 2764.5076901799716,
+      "laplacian_variance_bucket": "high",
+      "contrast": 33.14375226179577,
+      "contrast_bucket": "low",
+      "brightness": 249.03177957669683,
+      "brightness_bucket": "high",
+      "quality": 123.66666666666667,
+      "quality_bucket": "low"
+    },
+    "ppfj0064": {
+      "laplacian_variance": 3437.0810109143863,
+      "laplacian_variance_bucket": "high",
+      "contrast": 48.19233599686319,
+      "contrast_bucket": "medium",
+      "brightness": 243.44469526381894,
+      "brightness_bucket": "medium",
+      "quality": 250.0,
+      "quality_bucket": "high"
+    },
+    "pplj0110": {
+      "laplacian_variance": 2064.9551112447384,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 110.14678573957448,
+      "contrast_bucket": "high",
+      "brightness": 188.332851961816,
+      "brightness_bucket": "low",
+      "quality": 158.66666666666666,
+      "quality_bucket": "low"
+    },
+    "ppnx0147": {
+      "laplacian_variance": 4039.999417430171,
+      "laplacian_variance_bucket": "high",
+      "contrast": 60.89081366790616,
+      "contrast_bucket": "high",
+      "brightness": 236.23108487227205,
+      "brightness_bucket": "low",
+      "quality": 216.66666666666666,
+      "quality_bucket": "high"
+    },
+    "ppvx0047": {
+      "laplacian_variance": 2538.95606319128,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 51.07346703806259,
+      "contrast_bucket": "medium",
+      "brightness": 242.180774133328,
+      "brightness_bucket": "medium",
+      "quality": 215.66666666666666,
+      "quality_bucket": "high"
+    },
+    "ppwh0080": {
+      "laplacian_variance": 2982.464391744573,
+      "laplacian_variance_bucket": "high",
+      "contrast": 74.63657562824406,
+      "contrast_bucket": "high",
+      "brightness": 229.17436659896973,
+      "brightness_bucket": "low",
+      "quality": 199.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "pqmf0145": {
+      "laplacian_variance": 2629.823207892029,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 48.65359422185814,
+      "contrast_bucket": "medium",
+      "brightness": 243.2365623676088,
+      "brightness_bucket": "medium",
+      "quality": 228.33333333333334,
+      "quality_bucket": "high"
+    },
+    "ptkv0039": {
+      "laplacian_variance": 3039.8568824573554,
+      "laplacian_variance_bucket": "high",
+      "contrast": 54.70054527905039,
+      "contrast_bucket": "high",
+      "brightness": 240.68586375974084,
+      "brightness_bucket": "low",
+      "quality": 219.33333333333334,
+      "quality_bucket": "high"
+    },
+    "pyfm0189": {
+      "laplacian_variance": 3250.223686356581,
+      "laplacian_variance_bucket": "high",
+      "contrast": 46.03266438085208,
+      "contrast_bucket": "medium",
+      "brightness": 243.3118703921917,
+      "brightness_bucket": "medium",
+      "quality": 236.33333333333334,
+      "quality_bucket": "high"
+    },
+    "pyhg0105": {
+      "laplacian_variance": 3058.0094405332534,
+      "laplacian_variance_bucket": "high",
+      "contrast": 58.80707013704331,
+      "contrast_bucket": "high",
+      "brightness": 237.91276260110845,
+      "brightness_bucket": "low",
+      "quality": 198.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "pyhj0042": {
+      "laplacian_variance": 1425.493347182336,
+      "laplacian_variance_bucket": "low",
+      "contrast": 40.03016819277455,
+      "contrast_bucket": "low",
+      "brightness": 247.7085318067484,
+      "brightness_bucket": "high",
+      "quality": 94.0,
+      "quality_bucket": "low"
+    },
+    "pymp0031": {
+      "laplacian_variance": 1403.264962425304,
+      "laplacian_variance_bucket": "low",
+      "contrast": 45.53053910623854,
+      "contrast_bucket": "medium",
+      "brightness": 245.63206123414852,
+      "brightness_bucket": "medium",
+      "quality": 154.66666666666666,
+      "quality_bucket": "low"
+    },
+    "qggm0045": {
+      "laplacian_variance": 1347.3654786249942,
+      "laplacian_variance_bucket": "low",
+      "contrast": 50.086846425347204,
+      "contrast_bucket": "medium",
+      "brightness": 243.83634087786336,
+      "brightness_bucket": "medium",
+      "quality": 178.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "qgkw0037": {
+      "laplacian_variance": 3647.7139152073505,
+      "laplacian_variance_bucket": "high",
+      "contrast": 60.346717559186445,
+      "contrast_bucket": "high",
+      "brightness": 237.4624173707189,
+      "brightness_bucket": "low",
+      "quality": 213.66666666666666,
+      "quality_bucket": "high"
+    },
+    "qgmh0008": {
+      "laplacian_variance": 2730.6170998916236,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 56.53673853224248,
+      "contrast_bucket": "high",
+      "brightness": 240.11281443671396,
+      "brightness_bucket": "low",
+      "quality": 211.0,
+      "quality_bucket": "medium"
+    },
+    "qgng0129": {
+      "laplacian_variance": 1671.9866585055522,
+      "laplacian_variance_bucket": "low",
+      "contrast": 41.62310099614963,
+      "contrast_bucket": "low",
+      "brightness": 246.53112902914867,
+      "brightness_bucket": "high",
+      "quality": 133.66666666666666,
+      "quality_bucket": "low"
+    },
+    "qhpb0025": {
+      "laplacian_variance": 2470.894788109623,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 41.34053955904034,
+      "contrast_bucket": "low",
+      "brightness": 246.64326330682712,
+      "brightness_bucket": "high",
+      "quality": 178.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "qhpy0036": {
+      "laplacian_variance": 2550.7584559349516,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 38.370662936005644,
+      "contrast_bucket": "low",
+      "brightness": 247.21730192983293,
+      "brightness_bucket": "high",
+      "quality": 159.33333333333334,
+      "quality_bucket": "low"
+    },
+    "qkmp0115": {
+      "laplacian_variance": 3498.846251316978,
+      "laplacian_variance_bucket": "high",
+      "contrast": 67.34244459988517,
+      "contrast_bucket": "high",
+      "brightness": 232.60081276339554,
+      "brightness_bucket": "low",
+      "quality": 212.66666666666666,
+      "quality_bucket": "high"
+    },
+    "qlhn0009": {
+      "laplacian_variance": 1863.8257396661652,
+      "laplacian_variance_bucket": "low",
+      "contrast": 42.77903253000629,
+      "contrast_bucket": "medium",
+      "brightness": 246.37801080147415,
+      "brightness_bucket": "high",
+      "quality": 149.33333333333334,
+      "quality_bucket": "low"
+    },
+    "qljn0026": {
+      "laplacian_variance": 1991.5326549093645,
+      "laplacian_variance_bucket": "low",
+      "contrast": 45.82859899294465,
+      "contrast_bucket": "medium",
+      "brightness": 245.27463646881415,
+      "brightness_bucket": "medium",
+      "quality": 196.0,
+      "quality_bucket": "medium"
+    },
+    "qlnb0036": {
+      "laplacian_variance": 4444.980493468968,
+      "laplacian_variance_bucket": "high",
+      "contrast": 42.07642707071234,
+      "contrast_bucket": "low",
+      "brightness": 245.2861470297936,
+      "brightness_bucket": "medium",
+      "quality": 244.0,
+      "quality_bucket": "high"
+    },
+    "qmjp0115": {
+      "laplacian_variance": 2008.0693618681487,
+      "laplacian_variance_bucket": "low",
+      "contrast": 38.039552461159396,
+      "contrast_bucket": "low",
+      "brightness": 247.64275654689402,
+      "brightness_bucket": "high",
+      "quality": 116.66666666666667,
+      "quality_bucket": "low"
+    },
+    "qnvf0025": {
+      "laplacian_variance": 2221.114685069768,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 36.90800907798726,
+      "contrast_bucket": "low",
+      "brightness": 248.24683398205858,
+      "brightness_bucket": "high",
+      "quality": 119.0,
+      "quality_bucket": "low"
+    },
+    "qpgm0045": {
+      "laplacian_variance": 1287.133039148752,
+      "laplacian_variance_bucket": "low",
+      "contrast": 49.4315381918243,
+      "contrast_bucket": "medium",
+      "brightness": 244.1277116325024,
+      "brightness_bucket": "medium",
+      "quality": 180.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "qpjd0006": {
+      "laplacian_variance": 3576.83151451473,
+      "laplacian_variance_bucket": "high",
+      "contrast": 40.4476132856857,
+      "contrast_bucket": "low",
+      "brightness": 246.33035138620244,
+      "brightness_bucket": "high",
+      "quality": 209.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "qqbl0010": {
+      "laplacian_variance": 2445.638613268345,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 44.713807013690406,
+      "contrast_bucket": "medium",
+      "brightness": 245.28301690784633,
+      "brightness_bucket": "medium",
+      "quality": 217.33333333333334,
+      "quality_bucket": "high"
+    },
+    "qqgm0078": {
+      "laplacian_variance": 5523.001283597883,
+      "laplacian_variance_bucket": "high",
+      "contrast": 52.563525559391856,
+      "contrast_bucket": "high",
+      "brightness": 239.61347248677248,
+      "brightness_bucket": "low",
+      "quality": 218.0,
+      "quality_bucket": "high"
+    },
+    "qrmj0107": {
+      "laplacian_variance": 2617.903318783865,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 99.88394984394172,
+      "contrast_bucket": "high",
+      "brightness": 203.61115762341961,
+      "brightness_bucket": "low",
+      "quality": 190.0,
+      "quality_bucket": "medium"
+    },
+    "qrnc0051": {
+      "laplacian_variance": 1989.3362379615357,
+      "laplacian_variance_bucket": "low",
+      "contrast": 44.354309812945914,
+      "contrast_bucket": "medium",
+      "brightness": 245.81266207704272,
+      "brightness_bucket": "medium",
+      "quality": 175.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "qxcw0148": {
+      "laplacian_variance": 1243.0952393590644,
+      "laplacian_variance_bucket": "low",
+      "contrast": 31.879740991080165,
+      "contrast_bucket": "low",
+      "brightness": 249.9531222863071,
+      "brightness_bucket": "high",
+      "quality": 31.666666666666668,
+      "quality_bucket": "low"
+    },
+    "qxgm0044": {
+      "laplacian_variance": 2313.2715640970273,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 56.378103350530914,
+      "contrast_bucket": "high",
+      "brightness": 239.9934437006646,
+      "brightness_bucket": "low",
+      "quality": 192.0,
+      "quality_bucket": "medium"
+    },
+    "qymd0216": {
+      "laplacian_variance": 1967.6914889254465,
+      "laplacian_variance_bucket": "low",
+      "contrast": 45.15664895559979,
+      "contrast_bucket": "medium",
+      "brightness": 245.0355749469518,
+      "brightness_bucket": "medium",
+      "quality": 194.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "qzmg0129": {
+      "laplacian_variance": 1625.6726644230769,
+      "laplacian_variance_bucket": "low",
+      "contrast": 38.01987216197194,
+      "contrast_bucket": "low",
+      "brightness": 247.78669807692307,
+      "brightness_bucket": "high",
+      "quality": 92.0,
+      "quality_bucket": "low"
+    },
+    "qzwy0047": {
+      "laplacian_variance": 2023.0080621029717,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 54.38759813077092,
+      "contrast_bucket": "high",
+      "brightness": 241.51126426601252,
+      "brightness_bucket": "low",
+      "quality": 187.0,
+      "quality_bucket": "medium"
+    },
+    "rfmj0110": {
+      "laplacian_variance": 2460.179354893265,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 48.09035853597356,
+      "contrast_bucket": "medium",
+      "brightness": 243.5366557990078,
+      "brightness_bucket": "medium",
+      "quality": 224.66666666666666,
+      "quality_bucket": "high"
+    },
+    "rgyg0129": {
+      "laplacian_variance": 1619.5944029850746,
+      "laplacian_variance_bucket": "low",
+      "contrast": 42.22970248021211,
+      "contrast_bucket": "low",
+      "brightness": 246.41379757462687,
+      "brightness_bucket": "high",
+      "quality": 135.0,
+      "quality_bucket": "low"
+    },
+    "rhld0148": {
+      "laplacian_variance": 1927.5917905737472,
+      "laplacian_variance_bucket": "low",
+      "contrast": 40.01270071789718,
+      "contrast_bucket": "low",
+      "brightness": 246.9993658901671,
+      "brightness_bucket": "high",
+      "quality": 129.0,
+      "quality_bucket": "low"
+    },
+    "rhyb0108": {
+      "laplacian_variance": 2691.2770550783603,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 43.29057393934143,
+      "contrast_bucket": "medium",
+      "brightness": 245.37894015596746,
+      "brightness_bucket": "medium",
+      "quality": 217.0,
+      "quality_bucket": "high"
+    },
+    "rjjp0115": {
+      "laplacian_variance": 2996.5036902405604,
+      "laplacian_variance_bucket": "high",
+      "contrast": 39.265746560589605,
+      "contrast_bucket": "low",
+      "brightness": 246.61103646467723,
+      "brightness_bucket": "high",
+      "quality": 186.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "rkfg0101": {
+      "laplacian_variance": 2130.4854056816203,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 32.754471357654616,
+      "contrast_bucket": "low",
+      "brightness": 249.422438787906,
+      "brightness_bucket": "high",
+      "quality": 85.0,
+      "quality_bucket": "low"
+    },
+    "rndb0044": {
+      "laplacian_variance": 2448.5886564621787,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 33.307901502621384,
+      "contrast_bucket": "low",
+      "brightness": 249.25638675963734,
+      "brightness_bucket": "high",
+      "quality": 108.66666666666667,
+      "quality_bucket": "low"
+    },
+    "rnfb0105": {
+      "laplacian_variance": 2572.00586807646,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 53.31615297898542,
+      "contrast_bucket": "high",
+      "brightness": 241.25393023780856,
+      "brightness_bucket": "low",
+      "quality": 207.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "rpbd0105": {
+      "laplacian_variance": 2092.893886730537,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 53.12418633332981,
+      "contrast_bucket": "high",
+      "brightness": 241.66731668678335,
+      "brightness_bucket": "low",
+      "quality": 188.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "rpmp0137": {
+      "laplacian_variance": 7382.714065608466,
+      "laplacian_variance_bucket": "high",
+      "contrast": 48.91118484091135,
+      "contrast_bucket": "medium",
+      "brightness": 245.09862063492062,
+      "brightness_bucket": "medium",
+      "quality": 288.3333333333333,
+      "quality_bucket": "high"
+    },
+    "rpwp0009": {
+      "laplacian_variance": 3260.713072410472,
+      "laplacian_variance_bucket": "high",
+      "contrast": 43.24756554558468,
+      "contrast_bucket": "medium",
+      "brightness": 245.54581771218886,
+      "brightness_bucket": "medium",
+      "quality": 227.0,
+      "quality_bucket": "high"
+    },
+    "rpxv0061": {
+      "laplacian_variance": 3073.792553659436,
+      "laplacian_variance_bucket": "high",
+      "contrast": 51.686261672337245,
+      "contrast_bucket": "medium",
+      "brightness": 242.1303825556997,
+      "brightness_bucket": "low",
+      "quality": 230.33333333333334,
+      "quality_bucket": "high"
+    },
+    "rqkh0042": {
+      "laplacian_variance": 3468.918144460614,
+      "laplacian_variance_bucket": "high",
+      "contrast": 59.45504988656149,
+      "contrast_bucket": "high",
+      "brightness": 238.07959012699953,
+      "brightness_bucket": "low",
+      "quality": 210.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "rskw0073": {
+      "laplacian_variance": 2475.6367555555557,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 40.95707163464795,
+      "contrast_bucket": "low",
+      "brightness": 246.34968624338623,
+      "brightness_bucket": "high",
+      "quality": 182.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "rtnb0108": {
+      "laplacian_variance": 2578.515376356239,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 48.41023670349625,
+      "contrast_bucket": "medium",
+      "brightness": 243.37393290385774,
+      "brightness_bucket": "medium",
+      "quality": 229.0,
+      "quality_bucket": "high"
+    },
+    "rxbh0038": {
+      "laplacian_variance": 1535.1669850094158,
+      "laplacian_variance_bucket": "low",
+      "contrast": 43.82512227627849,
+      "contrast_bucket": "medium",
+      "brightness": 245.86812019726372,
+      "brightness_bucket": "medium",
+      "quality": 147.33333333333334,
+      "quality_bucket": "low"
+    },
+    "rxbw0181": {
+      "laplacian_variance": 1963.3921879127379,
+      "laplacian_variance_bucket": "low",
+      "contrast": 61.29646877291027,
+      "contrast_bucket": "high",
+      "brightness": 237.13641350331827,
+      "brightness_bucket": "low",
+      "quality": 152.33333333333334,
+      "quality_bucket": "low"
+    },
+    "rxhv0031": {
+      "laplacian_variance": 2282.6693461406817,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 36.76073575040952,
+      "contrast_bucket": "low",
+      "brightness": 248.23318289275736,
+      "brightness_bucket": "high",
+      "quality": 122.0,
+      "quality_bucket": "low"
+    },
+    "rypm0019": {
+      "laplacian_variance": 1980.8046819654385,
+      "laplacian_variance_bucket": "low",
+      "contrast": 34.24655294498661,
+      "contrast_bucket": "low",
+      "brightness": 249.16230617841137,
+      "brightness_bucket": "high",
+      "quality": 83.0,
+      "quality_bucket": "low"
+    },
+    "rzfp0026": {
+      "laplacian_variance": 2089.7875086811337,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 44.06530469652882,
+      "contrast_bucket": "medium",
+      "brightness": 245.52609715258816,
+      "brightness_bucket": "medium",
+      "quality": 186.0,
+      "quality_bucket": "medium"
+    },
+    "rzwf0071": {
+      "laplacian_variance": 2269.258491826845,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 28.86718550762936,
+      "contrast_bucket": "low",
+      "brightness": 250.36540171343324,
+      "brightness_bucket": "high",
+      "quality": 76.66666666666667,
+      "quality_bucket": "low"
+    },
+    "sfbx0063": {
+      "laplacian_variance": 3344.135781255557,
+      "laplacian_variance_bucket": "high",
+      "contrast": 48.08471583448187,
+      "contrast_bucket": "medium",
+      "brightness": 243.54977220359794,
+      "brightness_bucket": "medium",
+      "quality": 250.33333333333334,
+      "quality_bucket": "high"
+    },
+    "sfjb0138": {
+      "laplacian_variance": 9747.736892063493,
+      "laplacian_variance_bucket": "high",
+      "contrast": 53.77094264782596,
+      "contrast_bucket": "high",
+      "brightness": 242.95835661375662,
+      "brightness_bucket": "medium",
+      "quality": 285.3333333333333,
+      "quality_bucket": "high"
+    },
+    "sfwb0046": {
+      "laplacian_variance": 2725.3706033998365,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 62.4643249393085,
+      "contrast_bucket": "high",
+      "brightness": 236.20540144260335,
+      "brightness_bucket": "low",
+      "quality": 193.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "sfyx0118": {
+      "laplacian_variance": 1346.5287657578979,
+      "laplacian_variance_bucket": "low",
+      "contrast": 38.918634008491885,
+      "contrast_bucket": "low",
+      "brightness": 247.80644127809842,
+      "brightness_bucket": "high",
+      "quality": 82.66666666666667,
+      "quality_bucket": "low"
+    },
+    "sgbx0063": {
+      "laplacian_variance": 3580.9912007322428,
+      "laplacian_variance_bucket": "high",
+      "contrast": 63.07223171376077,
+      "contrast_bucket": "high",
+      "brightness": 235.9502881615127,
+      "brightness_bucket": "low",
+      "quality": 214.33333333333334,
+      "quality_bucket": "high"
+    },
+    "skhf0034": {
+      "laplacian_variance": 1114.9771049657413,
+      "laplacian_variance_bucket": "low",
+      "contrast": 41.75486460566474,
+      "contrast_bucket": "low",
+      "brightness": 247.2502942448965,
+      "brightness_bucket": "high",
+      "quality": 102.66666666666667,
+      "quality_bucket": "low"
+    },
+    "skpv0105": {
+      "laplacian_variance": 2381.850483901515,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 66.14825857586186,
+      "contrast_bucket": "high",
+      "brightness": 234.33839678030304,
+      "brightness_bucket": "low",
+      "quality": 180.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "skxd0060": {
+      "laplacian_variance": 1431.428295607479,
+      "laplacian_variance_bucket": "low",
+      "contrast": 54.739323381331054,
+      "contrast_bucket": "high",
+      "brightness": 241.6685099083012,
+      "brightness_bucket": "low",
+      "quality": 162.33333333333334,
+      "quality_bucket": "low"
+    },
+    "slmb0108": {
+      "laplacian_variance": 1943.5446579264617,
+      "laplacian_variance_bucket": "low",
+      "contrast": 118.49625463554237,
+      "contrast_bucket": "high",
+      "brightness": 170.35392791214588,
+      "brightness_bucket": "low",
+      "quality": 151.0,
+      "quality_bucket": "low"
+    },
+    "smmk0117": {
+      "laplacian_variance": 2329.3004002094553,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 60.31443587961552,
+      "contrast_bucket": "high",
+      "brightness": 237.56200581612808,
+      "brightness_bucket": "low",
+      "quality": 175.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "smnp0031": {
+      "laplacian_variance": 1435.9979563063816,
+      "laplacian_variance_bucket": "low",
+      "contrast": 51.27030070712161,
+      "contrast_bucket": "medium",
+      "brightness": 243.34486040834759,
+      "brightness_bucket": "medium",
+      "quality": 177.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "snjp0107": {
+      "laplacian_variance": 2758.9885593863914,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 55.53352613822459,
+      "contrast_bucket": "high",
+      "brightness": 239.90127059917984,
+      "brightness_bucket": "low",
+      "quality": 204.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "snmp0115": {
+      "laplacian_variance": 2310.5712372065022,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 45.43869498191954,
+      "contrast_bucket": "medium",
+      "brightness": 244.6837927077062,
+      "brightness_bucket": "medium",
+      "quality": 227.66666666666666,
+      "quality_bucket": "high"
+    },
+    "srfw0051": {
+      "laplacian_variance": 2074.698403816807,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 56.806941772285114,
+      "contrast_bucket": "high",
+      "brightness": 240.287844012559,
+      "brightness_bucket": "low",
+      "quality": 180.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "sshp0088": {
+      "laplacian_variance": 1971.8693180027058,
+      "laplacian_variance_bucket": "low",
+      "contrast": 31.033780639179234,
+      "contrast_bucket": "low",
+      "brightness": 250.21162855673393,
+      "brightness_bucket": "high",
+      "quality": 61.0,
+      "quality_bucket": "low"
+    },
+    "symf0145": {
+      "laplacian_variance": 2798.6764386646905,
+      "laplacian_variance_bucket": "high",
+      "contrast": 52.98862603316314,
+      "contrast_bucket": "high",
+      "brightness": 241.2573082745913,
+      "brightness_bucket": "low",
+      "quality": 213.66666666666666,
+      "quality_bucket": "high"
+    },
+    "syng0129": {
+      "laplacian_variance": 1834.46821213585,
+      "laplacian_variance_bucket": "low",
+      "contrast": 44.29611610937397,
+      "contrast_bucket": "medium",
+      "brightness": 245.4965233910523,
+      "brightness_bucket": "medium",
+      "quality": 170.0,
+      "quality_bucket": "medium"
+    },
+    "sypy0060": {
+      "laplacian_variance": 3157.676137905733,
+      "laplacian_variance_bucket": "high",
+      "contrast": 43.82027905498816,
+      "contrast_bucket": "medium",
+      "brightness": 245.32458319996854,
+      "brightness_bucket": "medium",
+      "quality": 232.0,
+      "quality_bucket": "high"
+    },
+    "szkp0031": {
+      "laplacian_variance": 1505.6890880953338,
+      "laplacian_variance_bucket": "low",
+      "contrast": 44.38385372079821,
+      "contrast_bucket": "medium",
+      "brightness": 246.0512949162218,
+      "brightness_bucket": "medium",
+      "quality": 145.66666666666666,
+      "quality_bucket": "low"
+    },
+    "tflj0110": {
+      "laplacian_variance": 1831.7958289434075,
+      "laplacian_variance_bucket": "low",
+      "contrast": 42.27007695468453,
+      "contrast_bucket": "medium",
+      "brightness": 246.27968985174593,
+      "brightness_bucket": "high",
+      "quality": 146.66666666666666,
+      "quality_bucket": "low"
+    },
+    "tfnh0039": {
+      "laplacian_variance": 3243.4779934560493,
+      "laplacian_variance_bucket": "high",
+      "contrast": 57.641329911903206,
+      "contrast_bucket": "high",
+      "brightness": 238.57543659794848,
+      "brightness_bucket": "low",
+      "quality": 206.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "tfyx0118": {
+      "laplacian_variance": 1418.6806358216888,
+      "laplacian_variance_bucket": "low",
+      "contrast": 40.82896619943109,
+      "contrast_bucket": "low",
+      "brightness": 247.11271928159175,
+      "brightness_bucket": "high",
+      "quality": 108.33333333333333,
+      "quality_bucket": "low"
+    },
+    "tgmf0040": {
+      "laplacian_variance": 2014.3006135801802,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 47.13961401609936,
+      "contrast_bucket": "medium",
+      "brightness": 244.74775832909012,
+      "brightness_bucket": "medium",
+      "quality": 213.66666666666666,
+      "quality_bucket": "high"
+    },
+    "thgp0041": {
+      "laplacian_variance": 4272.713435172732,
+      "laplacian_variance_bucket": "high",
+      "contrast": 53.948685124941704,
+      "contrast_bucket": "high",
+      "brightness": 239.80770720838268,
+      "brightness_bucket": "low",
+      "quality": 223.0,
+      "quality_bucket": "high"
+    },
+    "thvd0030": {
+      "laplacian_variance": 1652.1654303746523,
+      "laplacian_variance_bucket": "low",
+      "contrast": 56.21778723060575,
+      "contrast_bucket": "high",
+      "brightness": 240.85254864827812,
+      "brightness_bucket": "low",
+      "quality": 161.0,
+      "quality_bucket": "low"
+    },
+    "tjcv0027": {
+      "laplacian_variance": 1774.844431519037,
+      "laplacian_variance_bucket": "low",
+      "contrast": 42.13999905843717,
+      "contrast_bucket": "low",
+      "brightness": 246.763526438921,
+      "brightness_bucket": "high",
+      "quality": 134.0,
+      "quality_bucket": "low"
+    },
+    "tjwn0019": {
+      "laplacian_variance": 4707.14551877595,
+      "laplacian_variance_bucket": "high",
+      "contrast": 53.52952230069343,
+      "contrast_bucket": "high",
+      "brightness": 240.42212052393734,
+      "brightness_bucket": "low",
+      "quality": 232.0,
+      "quality_bucket": "high"
+    },
+    "tjxp0031": {
+      "laplacian_variance": 1970.4325697509537,
+      "laplacian_variance_bucket": "low",
+      "contrast": 48.42829756724369,
+      "contrast_bucket": "medium",
+      "brightness": 244.16925210645329,
+      "brightness_bucket": "medium",
+      "quality": 212.33333333333334,
+      "quality_bucket": "high"
+    },
+    "tkff0071": {
+      "laplacian_variance": 3219.9951792141865,
+      "laplacian_variance_bucket": "high",
+      "contrast": 40.78962084053722,
+      "contrast_bucket": "low",
+      "brightness": 246.405184661085,
+      "brightness_bucket": "high",
+      "quality": 200.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "tkkk0010": {
+      "laplacian_variance": 4963.162497262512,
+      "laplacian_variance_bucket": "high",
+      "contrast": 54.672068708071286,
+      "contrast_bucket": "high",
+      "brightness": 239.60211904935713,
+      "brightness_bucket": "low",
+      "quality": 225.66666666666666,
+      "quality_bucket": "high"
+    },
+    "tnfm0044": {
+      "laplacian_variance": 1215.8761346528293,
+      "laplacian_variance_bucket": "low",
+      "contrast": 34.952615817573125,
+      "contrast_bucket": "low",
+      "brightness": 249.12470492000722,
+      "brightness_bucket": "high",
+      "quality": 49.666666666666664,
+      "quality_bucket": "low"
+    },
+    "tngn0205": {
+      "laplacian_variance": 1431.1346993961167,
+      "laplacian_variance_bucket": "low",
+      "contrast": 31.80365897454818,
+      "contrast_bucket": "low",
+      "brightness": 249.9792572809968,
+      "brightness_bucket": "high",
+      "quality": 37.333333333333336,
+      "quality_bucket": "low"
+    },
+    "tnvf0145": {
+      "laplacian_variance": 2206.923321551851,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 53.65144206982955,
+      "contrast_bucket": "high",
+      "brightness": 241.26303353810403,
+      "brightness_bucket": "low",
+      "quality": 192.0,
+      "quality_bucket": "medium"
+    },
+    "tphh0144": {
+      "laplacian_variance": 6123.727989417989,
+      "laplacian_variance_bucket": "high",
+      "contrast": 36.32172139420125,
+      "contrast_bucket": "low",
+      "brightness": 249.57622328042328,
+      "brightness_bucket": "high",
+      "quality": 155.0,
+      "quality_bucket": "low"
+    },
+    "trlw0028": {
+      "laplacian_variance": 4212.509224435052,
+      "laplacian_variance_bucket": "high",
+      "contrast": 51.01900082919097,
+      "contrast_bucket": "medium",
+      "brightness": 241.8450277996673,
+      "brightness_bucket": "low",
+      "quality": 243.66666666666666,
+      "quality_bucket": "high"
+    },
+    "trvf0145": {
+      "laplacian_variance": 2034.4832404742824,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 53.80760423005809,
+      "contrast_bucket": "high",
+      "brightness": 241.25342682174508,
+      "brightness_bucket": "low",
+      "quality": 179.0,
+      "quality_bucket": "medium"
+    },
+    "tydw0051": {
+      "laplacian_variance": 1912.3249660828703,
+      "laplacian_variance_bucket": "low",
+      "contrast": 56.50081014266076,
+      "contrast_bucket": "high",
+      "brightness": 240.51373006709616,
+      "brightness_bucket": "low",
+      "quality": 167.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "tyvk0067": {
+      "laplacian_variance": 2419.9190003163317,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 37.788244527627356,
+      "contrast_bucket": "low",
+      "brightness": 247.8500338793334,
+      "brightness_bucket": "high",
+      "quality": 137.33333333333334,
+      "quality_bucket": "low"
+    },
+    "tzgv0061": {
+      "laplacian_variance": 3707.2042034706665,
+      "laplacian_variance_bucket": "high",
+      "contrast": 50.021103656271116,
+      "contrast_bucket": "medium",
+      "brightness": 242.56196127648343,
+      "brightness_bucket": "medium",
+      "quality": 248.66666666666666,
+      "quality_bucket": "high"
+    },
+    "xfcv0206": {
+      "laplacian_variance": 1512.4881631249045,
+      "laplacian_variance_bucket": "low",
+      "contrast": 33.06307597205246,
+      "contrast_bucket": "low",
+      "brightness": 249.5805066121388,
+      "brightness_bucket": "high",
+      "quality": 48.333333333333336,
+      "quality_bucket": "low"
+    },
+    "xfpy0009": {
+      "laplacian_variance": 2070.4028504111247,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 32.24273843968071,
+      "contrast_bucket": "low",
+      "brightness": 249.67178333771125,
+      "brightness_bucket": "high",
+      "quality": 76.33333333333333,
+      "quality_bucket": "low"
+    },
+    "xkbf0026": {
+      "laplacian_variance": 1853.390080314696,
+      "laplacian_variance_bucket": "low",
+      "contrast": 33.63042860748272,
+      "contrast_bucket": "low",
+      "brightness": 249.13107687517152,
+      "brightness_bucket": "high",
+      "quality": 73.0,
+      "quality_bucket": "low"
+    },
+    "xkfp0094": {
+      "laplacian_variance": 2252.084794730547,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 30.35688895663466,
+      "contrast_bucket": "low",
+      "brightness": 250.10551493779118,
+      "brightness_bucket": "high",
+      "quality": 80.33333333333333,
+      "quality_bucket": "low"
+    },
+    "xlhd0051": {
+      "laplacian_variance": 2243.6295379537955,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 45.29012665225328,
+      "contrast_bucket": "medium",
+      "brightness": 245.33791566057565,
+      "brightness_bucket": "medium",
+      "quality": 207.0,
+      "quality_bucket": "medium"
+    },
+    "xlwv0042": {
+      "laplacian_variance": 3489.7463837645782,
+      "laplacian_variance_bucket": "high",
+      "contrast": 46.8818004196996,
+      "contrast_bucket": "medium",
+      "brightness": 243.53139691270047,
+      "brightness_bucket": "medium",
+      "quality": 248.33333333333334,
+      "quality_bucket": "high"
+    },
+    "xmjb0108": {
+      "laplacian_variance": 2295.588640559072,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 37.96805575315901,
+      "contrast_bucket": "low",
+      "brightness": 247.5111470577155,
+      "brightness_bucket": "high",
+      "quality": 137.66666666666666,
+      "quality_bucket": "low"
+    },
+    "xnnj0030": {
+      "laplacian_variance": 1935.5420716224498,
+      "laplacian_variance_bucket": "low",
+      "contrast": 43.08347605278514,
+      "contrast_bucket": "medium",
+      "brightness": 246.34280900016716,
+      "brightness_bucket": "high",
+      "quality": 155.33333333333334,
+      "quality_bucket": "low"
+    },
+    "xpnd0216": {
+      "laplacian_variance": 1782.3076680256538,
+      "laplacian_variance_bucket": "low",
+      "contrast": 36.75383445887759,
+      "contrast_bucket": "low",
+      "brightness": 248.1232730133753,
+      "brightness_bucket": "high",
+      "quality": 89.66666666666667,
+      "quality_bucket": "low"
+    },
+    "xpnx0025": {
+      "laplacian_variance": 3272.8985910581973,
+      "laplacian_variance_bucket": "high",
+      "contrast": 45.7256031220754,
+      "contrast_bucket": "medium",
+      "brightness": 244.6612708462368,
+      "brightness_bucket": "medium",
+      "quality": 260.3333333333333,
+      "quality_bucket": "high"
+    },
+    "xqpv0126": {
+      "laplacian_variance": 3505.2360161938714,
+      "laplacian_variance_bucket": "high",
+      "contrast": 48.86288269226126,
+      "contrast_bucket": "medium",
+      "brightness": 242.45254712151092,
+      "brightness_bucket": "medium",
+      "quality": 237.0,
+      "quality_bucket": "high"
+    },
+    "xtmh0034": {
+      "laplacian_variance": 1363.5697069194691,
+      "laplacian_variance_bucket": "low",
+      "contrast": 46.77205456865519,
+      "contrast_bucket": "medium",
+      "brightness": 245.21222124463668,
+      "brightness_bucket": "medium",
+      "quality": 168.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "xxbc0146": {
+      "laplacian_variance": 9590.537892063492,
+      "laplacian_variance_bucket": "high",
+      "contrast": 53.3139591857718,
+      "contrast_bucket": "high",
+      "brightness": 243.14850529100528,
+      "brightness_bucket": "medium",
+      "quality": 285.0,
+      "quality_bucket": "high"
+    },
+    "yjhd0006": {
+      "laplacian_variance": 1932.79533216324,
+      "laplacian_variance_bucket": "low",
+      "contrast": 45.90531401922672,
+      "contrast_bucket": "medium",
+      "brightness": 245.19868304797382,
+      "brightness_bucket": "medium",
+      "quality": 191.0,
+      "quality_bucket": "medium"
+    },
+    "ylfh0144": {
+      "laplacian_variance": 6058.710002116402,
+      "laplacian_variance_bucket": "high",
+      "contrast": 41.34140734198592,
+      "contrast_bucket": "low",
+      "brightness": 247.97126402116402,
+      "brightness_bucket": "high",
+      "quality": 197.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "ymlb0132": {
+      "laplacian_variance": 11126.864986243387,
+      "laplacian_variance_bucket": "high",
+      "contrast": 61.59569325655078,
+      "contrast_bucket": "high",
+      "brightness": 238.97957407407407,
+      "brightness_bucket": "low",
+      "quality": 242.0,
+      "quality_bucket": "high"
+    },
+    "yrvf0145": {
+      "laplacian_variance": 2164.682900587001,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 52.50742843373792,
+      "contrast_bucket": "high",
+      "brightness": 241.78464623236363,
+      "brightness_bucket": "low",
+      "quality": 193.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "ysvb0105": {
+      "laplacian_variance": 2819.5882770066387,
+      "laplacian_variance_bucket": "high",
+      "contrast": 55.92403623042943,
+      "contrast_bucket": "high",
+      "brightness": 239.78098738307182,
+      "brightness_bucket": "low",
+      "quality": 205.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "yxhv0031": {
+      "laplacian_variance": 2268.8215876256654,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 45.10807497752727,
+      "contrast_bucket": "medium",
+      "brightness": 245.32812761181555,
+      "brightness_bucket": "medium",
+      "quality": 208.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "yxwd0056": {
+      "laplacian_variance": 1658.0667844020297,
+      "laplacian_variance_bucket": "low",
+      "contrast": 30.17654541166881,
+      "contrast_bucket": "low",
+      "brightness": 250.37504562479293,
+      "brightness_bucket": "high",
+      "quality": 40.666666666666664,
+      "quality_bucket": "low"
+    },
+    "zfgy0035": {
+      "laplacian_variance": 3142.5752830367455,
+      "laplacian_variance_bucket": "high",
+      "contrast": 48.89027414745677,
+      "contrast_bucket": "medium",
+      "brightness": 242.72966076953674,
+      "brightness_bucket": "medium",
+      "quality": 234.0,
+      "quality_bucket": "high"
+    },
+    "zfkj0110": {
+      "laplacian_variance": 1429.4228655553884,
+      "laplacian_variance_bucket": "low",
+      "contrast": 35.27192620243798,
+      "contrast_bucket": "low",
+      "brightness": 248.8759590419928,
+      "brightness_bucket": "high",
+      "quality": 61.0,
+      "quality_bucket": "low"
+    },
+    "zfnp0115": {
+      "laplacian_variance": 5059.25845516386,
+      "laplacian_variance_bucket": "high",
+      "contrast": 95.86490795629823,
+      "contrast_bucket": "high",
+      "brightness": 205.8769477224895,
+      "brightness_bucket": "low",
+      "quality": 224.33333333333334,
+      "quality_bucket": "high"
+    },
+    "zfvb0105": {
+      "laplacian_variance": 1801.1650845864663,
+      "laplacian_variance_bucket": "low",
+      "contrast": 44.992453050905574,
+      "contrast_bucket": "medium",
+      "brightness": 245.3305935737782,
+      "brightness_bucket": "medium",
+      "quality": 175.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "zfvn0094": {
+      "laplacian_variance": 3778.0545260730482,
+      "laplacian_variance_bucket": "high",
+      "contrast": 46.50337222120158,
+      "contrast_bucket": "medium",
+      "brightness": 243.92242755718775,
+      "brightness_bucket": "medium",
+      "quality": 264.6666666666667,
+      "quality_bucket": "high"
+    },
+    "zfvx0047": {
+      "laplacian_variance": 1843.3736174398298,
+      "laplacian_variance_bucket": "low",
+      "contrast": 54.6775000553004,
+      "contrast_bucket": "high",
+      "brightness": 241.00243089708331,
+      "brightness_bucket": "low",
+      "quality": 167.0,
+      "quality_bucket": "medium"
+    },
+    "zhvg0007": {
+      "laplacian_variance": 2144.9292630799723,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 39.702840480451805,
+      "contrast_bucket": "low",
+      "brightness": 247.35574370577325,
+      "brightness_bucket": "high",
+      "quality": 138.33333333333334,
+      "quality_bucket": "low"
+    },
+    "zlfd0006": {
+      "laplacian_variance": 2641.049215559854,
+      "laplacian_variance_bucket": "medium",
+      "contrast": 42.38179625736144,
+      "contrast_bucket": "medium",
+      "brightness": 246.1660935597106,
+      "brightness_bucket": "high",
+      "quality": 197.33333333333334,
+      "quality_bucket": "medium"
+    },
+    "zmxf0112": {
+      "laplacian_variance": 1748.6252996055825,
+      "laplacian_variance_bucket": "low",
+      "contrast": 36.32439931628702,
+      "contrast_bucket": "low",
+      "brightness": 248.29510675819174,
+      "brightness_bucket": "high",
+      "quality": 85.33333333333333,
+      "quality_bucket": "low"
+    },
+    "zpgl0036": {
+      "laplacian_variance": 3004.337085829138,
+      "laplacian_variance_bucket": "high",
+      "contrast": 50.623158728095824,
+      "contrast_bucket": "medium",
+      "brightness": 242.14169867266324,
+      "brightness_bucket": "low",
+      "quality": 226.66666666666666,
+      "quality_bucket": "high"
+    },
+    "zsdc0141": {
+      "laplacian_variance": 5323.830425396825,
+      "laplacian_variance_bucket": "high",
+      "contrast": 38.708598688101006,
+      "contrast_bucket": "low",
+      "brightness": 248.84209947089948,
+      "brightness_bucket": "high",
+      "quality": 169.66666666666666,
+      "quality_bucket": "medium"
+    },
+    "zxbh0038": {
+      "laplacian_variance": 1465.1413720156568,
+      "laplacian_variance_bucket": "low",
+      "contrast": 43.46614735006843,
+      "contrast_bucket": "medium",
+      "brightness": 246.0630193865935,
+      "brightness_bucket": "high",
+      "quality": 139.33333333333334,
+      "quality_bucket": "low"
+    },
+    "zzfh0144": {
+      "laplacian_variance": 6231.351511111111,
+      "laplacian_variance_bucket": "high",
+      "contrast": 40.037522662941015,
+      "contrast_bucket": "low",
+      "brightness": 248.4102492063492,
+      "brightness_bucket": "high",
+      "quality": 187.33333333333334,
+      "quality_bucket": "medium"
+    }
+  }
+}

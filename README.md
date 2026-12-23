@@ -1,11 +1,11 @@
 # CMUL8-Assignment2
 
-## Frozen invoice split
+## Invoice split v2
 
-The [frozen allocation](data/split.json) in commit `732a251` assigns 200 PDFs (315 pages) to development and 150 PDFs (226 pages) to testing.
+The [v2 manifest](data/split_manifest_v2.json) assigns 200 development PDFs (308 pages) and 150 test PDFs (233 pages). The [selection rationale](data/split_rationale.md) records both manifest hashes, the revision before extraction, seed 20261224 and coverage.
 
-- The [per-document manifest](data/split_manifest.json) lists each ID, reviewed duplicate group, partition, layout family, page count and sampling stratum.
-- The [selection rationale](data/split_rationale.md) explains seed `20261223`, proportional sampling and coverage. Scan quality was not measured or used for allocation.
-- The [duplicate review](artifacts/duplicates/visual_review.md) and [process log](PROCESS.md) document the decisions before the freeze.
+- [Candidate groups](artifacts/duplicates/proposed_groups.json) and [visual review](artifacts/duplicates/visual_review.md) informed the grouping rules. All 14 pairs stay intact. Five layout families span both partitions.
+- [First-page image metrics](artifacts/analysis/quality_features.json) supply quality buckets for the [one-time allocation](scripts/create_split_v2.py). Do not regenerate the split.
+- [Process log](PROCESS.md) records the original freeze and revision. [V1](data/split_manifest.json) is historical.
 
-Run `python scripts/validate_split.py` from the repository root to verify the frozen allocation and report its commit and SHA-256. Use `python scripts/validate_split.py --partition dev` to supply development IDs to downstream code. Reserve test IDs for frozen evaluation. See [split usage](data/split.md) for details.
+From the repository root, run `python scripts/validate_split.py --preview` for pre-commit checks. After committing, run `python scripts/validate_split.py` to verify v2 against Git and print its commit and SHA-256. Use `python scripts/validate_split.py --partition dev` as a separate process to supply only development IDs and provenance. Reserve the test partition for frozen evaluation.

@@ -1,1 +1,2 @@
 data/split.json text eol=lf
+data/split_manifest*.json text eol=lf
