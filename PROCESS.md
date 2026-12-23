@@ -63,7 +63,11 @@ Split frozen at 2026-12-23T11:16:34+05:30. First extraction experiment not start
 
 ## Phase 2
 - Start Time 6:07 PM 
-- Plan: 
+- Plan: Define outputs and scoring 
+        selection of valid fields (200 DEV annotations, 150 TEST annotations)ect 
+        normalization for predictions and references. perform references and scoring 
+        building and measuring OCR baseline
+
 
 
 ## Development annotation review
@@ -75,7 +79,7 @@ Split frozen at 2026-12-23T11:16:34+05:30. First extraction experiment not start
 - Added `purchase_order_number` (46, dataset label `purchase_order`) as a second identifier. Fewer labels make its metrics noisier.
 - Excluded `total_tax_amount` (43) to limit scope and `due_date` (31) because it was too sparse to measure. "Unlabeled" means unknown, not absent.
 
-## Day 2 | Normalization
+## Normalization
 
 - 2026-12-23T18:40:04+05:30 Adopted shared normalization for predictions and references. Keep unparseable values as cleaned text with the `unparseable` flag. Never invent a value.
 - Dates use `YYYY-MM-DD`. Match month names by their first three letters. For numeric dates, a component above 12 is the day. Otherwise use month-first and flag `ambiguous` when the components differ.
@@ -86,7 +90,7 @@ Split frozen at 2026-12-23T11:16:34+05:30. First extraction experiment not start
 - `uv run python -m unittest discover -s tests -v` ran 7 tests in 0.001s. All 7 passed, with 0 failures and 0 errors.
 - Next steps are the reference converter, scorer and OCR baseline.
 
-### Day 2 | DEV references and scoring
+## DEV references and scoring
 
 - 2026-12-23T18:58:03+05:30 Added the multiple_periods flag and verified the existing inclusive 1970–2010 range test.
 - Ran `uv run python -m invoice.references --annotations "$HOME/Documents/inv-cdip/annotation"` via the frozen DEV loader. Converted 200 PDFs with 647 labeled occurrences, 354 unknown document-field combinations and 42 multipage PDFs. No OCR or source annotation edits.
