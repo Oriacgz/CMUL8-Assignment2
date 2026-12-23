@@ -41,3 +41,21 @@
 ### Manifest verification
 - Used inline Python with scripts.validate_split.check() to compare all 350 [manifest](data/split_manifest.json) rows against the frozen allocation, reviewed groups, layout families and page inventory. Every assignment and feature matched.
 - Linked the [selection rationale](data/split_rationale.md) and expanded manifest from README.md. Kept data/split.json as the runtime source. Scan quality was not measured. No IDs moved.
+
+## Day 02 (Wed 23 Dec)
+- Start Time: 10:55:20 AM
+- Plan to revise the split before extraction and verify pair and quality coverage.
+
+### V2 split review
+- Confirmed 14 of 19 candidate groups crossed partitions in v1. Kept all 14 pairs intact and distributed the five large layout families proportionally. No OCR, extraction, annotations or model results were used.
+- Ran `.venv/Scripts/python.exe scripts/create_split_v2.py` once with seed 20261224. Used first-page grayscale quality ranks and page counts. See the [rationale and hashes](data/split_rationale.md).
+- Ran `.venv/Scripts/python.exe scripts/validate_split.py --preview` and cross-checked quality buckets, group overlap and v1 bytes against Git with inline Python. All 350 PDFs accounted for, 200 dev and 150 test. No pairs crossed. Awaiting review before commit.
+
+## Split freeze
+
+- Original split commit `732a251` at 2026-12-23T00:08:15+05:30. The SHA-256 of `data/split.json` was `89252b3a45efdb679dffc8385fd492a7e7db50e0c15ea9d6ffc92b026ec63686`.
+- In v1, 9 of 14 two-document candidate pairs crossed dev and test. We revised the split before any extraction experiment to keep these pairs together and stratify by image quality.
+- V2 commit `b22a82df1f9a360f19d63612f59dcc8f8ce28f58` at 2026-12-23T11:16:34+05:30. The SHA-256 of `data/split_manifest_v2.json` is `b32f838d63f9b1d2304616afabe761c064ef02561e62364948f0a5983cebbcf6`.
+- Ran `uv run python scripts/validate_split.py` and saved the [validation output](artifacts/analysis/split_validation.json). Both the commit and manifest hash matched.
+
+Split frozen at 2026-12-23T11:16:34+05:30. First extraction experiment not started.

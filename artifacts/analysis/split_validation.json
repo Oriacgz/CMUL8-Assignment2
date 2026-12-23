@@ -1,0 +1,1 @@
+{"manifest_sha256": "b32f838d63f9b1d2304616afabe761c064ef02561e62364948f0a5983cebbcf6", "manifest_commit": "b22a82df1f9a360f19d63612f59dcc8f8ce28f58", "dev": 200, "test": 150, "unique": 350, "overlap": 0, "missing": 0, "split_pairs": 0, "intact_pairs": 14, "proportional_families_on_both_sides": 5}
