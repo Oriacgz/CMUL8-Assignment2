@@ -74,3 +74,14 @@ Split frozen at 2026-12-23T11:16:34+05:30. First extraction experiment not start
 - 2026-12-23T18:14:59+05:30 Selected five fields based on DEV label counts out of 200 documents. The four most frequently labeled were `invoice_number` (191), `invoice_date` (195), `total_amount` (132) and `amount_due` (82). The amount fields test repeated and competing amounts.
 - Added `purchase_order_number` (46, dataset label `purchase_order`) as a second identifier. Fewer labels make its metrics noisier.
 - Excluded `total_tax_amount` (43) to limit scope and `due_date` (31) because it was too sparse to measure. "Unlabeled" means unknown, not absent.
+
+## Day 2 | Normalization
+
+- 2026-12-23T18:40:04+05:30 Adopted shared normalization for predictions and references. Keep unparseable values as cleaned text with the `unparseable` flag. Never invent a value.
+- Dates use `YYYY-MM-DD`. Match month names by their first three letters. For numeric dates, a component above 12 is the day. Otherwise use month-first and flag `ambiguous` when the components differ.
+- Map years 00–49 to 2000–2049 and 50–99 to 1950–1999. DEV years span 1977–2003. Flag years outside 1970–2010 as `out_of_observed_range` without changing the date.
+- Format amounts as two-decimal strings. Uppercase identifiers, preserve leading zeros, remove whitespace and strip a leading `#`. Keep literal `NONE` and flag it as `literal_none`.
+- DEV had 647 chosen-field annotations. Of 196 date annotations, 195 parsed, including 51 ambiguous and 0 out of range. One date was unparseable. The two unparseable references were `12315` and `1,66667`. Document `hmfk0009` has two `invoice_date` labels.
+- 42 of 200 DEV documents have multiple pages. Reference image dimensions indicate page 1 only.
+- `uv run python -m unittest discover -s tests -v` ran 7 tests in 0.001s. All 7 passed, with 0 failures and 0 errors.
+- Next steps are the reference converter, scorer and OCR baseline.
