@@ -1,0 +1,276 @@
+{
+  "split": {
+    "manifest_commit": "b22a82df1f9a360f19d63612f59dcc8f8ce28f58",
+    "manifest_sha256": "b32f838d63f9b1d2304616afabe761c064ef02561e62364948f0a5983cebbcf6",
+    "partition": "dev"
+  },
+  "method": "Greedy coverage of review cases and DEV strata, then diversity and ID ties.",
+  "note": "Automated DEV reference comparisons for sampling only. Review outcomes pending.",
+  "documents": [
+    {
+      "id": "qzmg0129",
+      "task_ids": [
+        "qzmg0129_p1"
+      ],
+      "evidence": {
+        "correct_joint": {
+          "field": "amount_due",
+          "page": 1,
+          "iou": 0.65732
+        },
+        "missing": "invoice_number",
+        "baseline_wrong": "purchase_order_number",
+        "wrong_value": "purchase_order_number",
+        "baseline_correct": "amount_due",
+        "low_iou": {
+          "field": "total_amount",
+          "page": 1,
+          "iou": 0.39779
+        }
+      },
+      "layout_family": null,
+      "page_count": 1,
+      "page_bucket": "1",
+      "quality_bucket": "low",
+      "reason": "Adds baseline_correct, baseline_wrong, correct_joint, family=other, low_iou, missing, pages=1, quality=low, wrong_value"
+    },
+    {
+      "id": "lhxp0073",
+      "task_ids": [
+        "lhxp0073_p1",
+        "lhxp0073_p3"
+      ],
+      "evidence": {
+        "baseline_wrong": "invoice_date",
+        "wrong_value": "invoice_number"
+      },
+      "layout_family": "layout-5",
+      "page_count": 3,
+      "page_bucket": "3+",
+      "quality_bucket": "medium",
+      "reason": "Adds family=layout-5, pages=3+, quality=medium"
+    },
+    {
+      "id": "kfkh0042",
+      "task_ids": [
+        "kfkh0042_p1",
+        "kfkh0042_p2"
+      ],
+      "evidence": {
+        "baseline_correct": "invoice_date",
+        "low_iou": {
+          "field": "invoice_date",
+          "page": 1,
+          "iou": 0.49848
+        },
+        "baseline_wrong": "total_amount",
+        "missing": "invoice_number",
+        "wrong_value": "total_amount"
+      },
+      "layout_family": null,
+      "page_count": 2,
+      "page_bucket": "2",
+      "quality_bucket": "high",
+      "reason": "Adds pages=2, quality=high"
+    },
+    {
+      "id": "jhnk0189",
+      "task_ids": [
+        "jhnk0189_p1",
+        "jhnk0189_p3"
+      ],
+      "evidence": {
+        "baseline_wrong": "total_amount",
+        "missing": "invoice_number",
+        "wrong_value": "invoice_date",
+        "low_iou": {
+          "field": "total_amount",
+          "page": 1,
+          "iou": 0.0
+        }
+      },
+      "layout_family": "layout-2",
+      "page_count": 4,
+      "page_bucket": "3+",
+      "quality_bucket": "low",
+      "reason": "Adds family=layout-2"
+    },
+    {
+      "id": "xmjb0108",
+      "task_ids": [
+        "xmjb0108_p1"
+      ],
+      "evidence": {
+        "baseline_correct": "invoice_date",
+        "correct_joint": {
+          "field": "total_amount",
+          "page": 1,
+          "iou": 0.64021
+        },
+        "baseline_wrong": "purchase_order_number",
+        "missing": "purchase_order_number"
+      },
+      "layout_family": "layout-1",
+      "page_count": 5,
+      "page_bucket": "3+",
+      "quality_bucket": "low",
+      "reason": "Adds family=layout-1"
+    },
+    {
+      "id": "phfm0045",
+      "task_ids": [
+        "phfm0045_p1"
+      ],
+      "evidence": {
+        "baseline_wrong": "invoice_number",
+        "wrong_value": "invoice_number",
+        "baseline_correct": "invoice_date",
+        "correct_joint": {
+          "field": "invoice_date",
+          "page": 1,
+          "iou": 0.8949
+        },
+        "missing": "amount_due"
+      },
+      "layout_family": "layout-4",
+      "page_count": 1,
+      "page_bucket": "1",
+      "quality_bucket": "medium",
+      "reason": "Adds family=layout-4"
+    },
+    {
+      "id": "fqwm0045",
+      "task_ids": [
+        "fqwm0045_p1"
+      ],
+      "evidence": {
+        "baseline_correct": "invoice_date",
+        "correct_joint": {
+          "field": "amount_due",
+          "page": 1,
+          "iou": 0.50603
+        }
+      },
+      "layout_family": "layout-3",
+      "page_count": 1,
+      "page_bucket": "1",
+      "quality_bucket": "medium",
+      "reason": "Adds family=layout-3"
+    },
+    {
+      "id": "njvl0044",
+      "task_ids": [
+        "njvl0044_p1"
+      ],
+      "evidence": {
+        "baseline_wrong": "invoice_date",
+        "wrong_value": "invoice_date",
+        "baseline_correct": "total_amount",
+        "missing": "purchase_order_number",
+        "correct_joint": {
+          "field": "total_amount",
+          "page": 1,
+          "iou": 0.8078
+        }
+      },
+      "layout_family": null,
+      "page_count": 6,
+      "page_bucket": "3+",
+      "quality_bucket": "high",
+      "reason": "Additional example of other layouts, high quality, page count 6, covering baseline_correct, baseline_wrong, correct_joint, missing, wrong_value"
+    },
+    {
+      "id": "fybn0018",
+      "task_ids": [
+        "fybn0018_p1"
+      ],
+      "evidence": {
+        "baseline_correct": "invoice_date",
+        "correct_joint": {
+          "field": "invoice_date",
+          "page": 1,
+          "iou": 0.82884
+        }
+      },
+      "layout_family": null,
+      "page_count": 9,
+      "page_bucket": "3+",
+      "quality_bucket": "medium",
+      "reason": "Additional example of other layouts, medium quality, page count 9, covering baseline_correct, correct_joint"
+    },
+    {
+      "id": "fhhh0144",
+      "task_ids": [
+        "fhhh0144_p1"
+      ],
+      "evidence": {
+        "baseline_correct": "total_amount",
+        "correct_joint": {
+          "field": "invoice_number",
+          "page": 1,
+          "iou": 0.56509
+        },
+        "low_iou": {
+          "field": "total_amount",
+          "page": 1,
+          "iou": 0.0
+        },
+        "baseline_wrong": "invoice_date",
+        "wrong_value": "invoice_date"
+      },
+      "layout_family": null,
+      "page_count": 1,
+      "page_bucket": "1",
+      "quality_bucket": "medium",
+      "reason": "Additional example of other layouts, medium quality, page count 1, covering baseline_correct, baseline_wrong, correct_joint, low_iou, wrong_value"
+    },
+    {
+      "id": "fsyl0189",
+      "task_ids": [
+        "fsyl0189_p1"
+      ],
+      "evidence": {
+        "baseline_wrong": "invoice_number",
+        "wrong_value": "invoice_number",
+        "baseline_correct": "total_amount",
+        "correct_joint": {
+          "field": "invoice_date",
+          "page": 1,
+          "iou": 0.57911
+        },
+        "low_iou": {
+          "field": "total_amount",
+          "page": 1,
+          "iou": 0.49531
+        }
+      },
+      "layout_family": null,
+      "page_count": 2,
+      "page_bucket": "2",
+      "quality_bucket": "medium",
+      "reason": "Additional example of other layouts, medium quality, page count 2, covering baseline_correct, baseline_wrong, correct_joint, low_iou, wrong_value"
+    },
+    {
+      "id": "hfhv0061",
+      "task_ids": [
+        "hfhv0061_p1"
+      ],
+      "evidence": {
+        "baseline_correct": "invoice_number",
+        "correct_joint": {
+          "field": "invoice_number",
+          "page": 1,
+          "iou": 0.76986
+        },
+        "baseline_wrong": "purchase_order_number",
+        "wrong_value": "invoice_date",
+        "missing": "total_amount"
+      },
+      "layout_family": null,
+      "page_count": 1,
+      "page_bucket": "1",
+      "quality_bucket": "high",
+      "reason": "Additional example of other layouts, high quality, page count 1, covering baseline_correct, baseline_wrong, correct_joint, missing, wrong_value"
+    }
+  ]
+}

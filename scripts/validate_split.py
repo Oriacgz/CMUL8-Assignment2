@@ -69,12 +69,15 @@ def check(committed=True):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
+    parser.add_argument("--dev-features", action="store_true", help="Include DEV review strata")
     parser.add_argument("--dev-groups", action="store_true",
                         help="Include only DEV grouping keys for cross-validation")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--partition", choices=["dev", "test"])
     mode.add_argument("--preview", action="store_true", help="Validate before commit without serving IDs")
     args = parser.parse_args()
+    if args.dev_features and args.partition != "dev":
+        parser.error("--dev-features requires --partition dev")
     if args.dev_groups and args.partition != "dev":
         parser.error("--dev-groups requires --partition dev")
     split = check(committed=not args.preview)
@@ -82,6 +85,15 @@ if __name__ == "__main__":
     result = {"manifest_sha256": SHA256, "manifest_commit": commit}
     if args.partition:
         result.update(partition=args.partition, ids=split[args.partition])
+        if args.dev_features:
+            # Family labels are source document IDs, sometimes from the held-out side.
+            aliases = {f: f"layout-{n}" for n, f in enumerate(sorted(FAMILIES), 1)}
+            result["features"] = {}
+            for row in read(MANIFEST):
+                if row["id"] in split["dev"]:
+                    features = row["features"]
+                    result["features"][row["id"]] = dict(
+                        features, layout_family=aliases.get(features["layout_family"]))
         if args.dev_groups:
             unit, _ = units()
             result["groups"] = {i: unit[i] for i in split["dev"]}

@@ -3,6 +3,7 @@ __pycache__/
 .env
 .env.*
 /data/raw/
+/data/work/
 .label-studio-data/
 .label-studio-venv/
 .label-studio-python/

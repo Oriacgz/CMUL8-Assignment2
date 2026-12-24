@@ -111,3 +111,46 @@ improved-v1 for reproducibility. Files below live in `artifacts/dev/improved-v2/
   `errors.jsonl` records failures. `run.json` includes the filter, fold assignment,
   split identity, candidate and proposal counts. Unknown fields count toward
   review volume and remain excluded from scoring.
+
+## Label Studio DEV import
+
+Run `uv run python -m invoice.label_studio_import` with the saved DEV PDFs.
+The [original JSON array](artifacts/dev/label_studio/tasks.json) is write-once.
+Rebuilding checks its content and refuses differences. Keep reviewed exports and
+changes separate. Use the [XML controls](label_studio/labeling_config.xml)
+and [local setup](label_studio/README.md).
+
+Each distinct improved-v2 proposal page produces one task. The stable
+`data.task_id` is `<document_id>_p<page>`, independent of the numeric database ID.
+Data includes document_id, one-based page and image URL
+`/data/local-files/?d=pages/<task_id>.png` relative to the data/work serving root.
+Render at 200 DPI in grayscale with PDF annotations off, matching the OCR
+dimensions. Only proposal pages have tasks. Never commit the local page images.
+
+One prediction per page has model_version improved-v2. Each proposal produces
+two linked result entries with the same region ID (proposal_id), to_name image,
+original_width W, original_height H, zero rotation and meta containing
+proposal_id, candidate_id and confidence. The field control uses rectanglelabels
+with one label. The value control uses textarea with a one-element text array.
+Preserve the region ID when editing and use the original import to restore links
+if the exported metadata is incomplete.
+
+For unrotated top-left pixel corners [x1,y1,x2,y2], use percentages without
+intermediate rounding. Label Studio width and height are extents.
+
+```text
+x = 100*x1/W              y = 100*y1/H
+width = 100*(x2-x1)/W     height = 100*(y2-y1)/H
+x1 = round(x*W/100)       y1 = round(y*H/100)
+x2 = round((x+width)*W/100)
+y2 = round((y+height)*H/100)
+```
+
+Run `uv run python -m invoice.review_manifest` for the [review sample](artifacts/dev/label_studio/review_manifest.json).
+The loader returns only DEV strata. It replaces the five ID-based layout names
+with layout-1 through layout-5 in sorted family order and preserves null for other layouts.
+Selection favors coverage of layout, page
+count, quality and reference comparisons. A missing case requires a reference
+on an imported page and no field proposal anywhere in the PDF. Low IoU requires
+the right normalized value and page but overlap below 0.50. These comparisons
+guide selection only. They are not reviewer actions.

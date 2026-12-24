@@ -1,0 +1,13 @@
+<View>
+  <Header value="$task_id"/>
+  <Image name="image" value="$image" zoom="true" rotateControl="false"/>
+  <RectangleLabels name="field" toName="image">
+    <Label value="invoice_number" background="#0072B2"/>
+    <Label value="invoice_date" background="#E69F00"/>
+    <Label value="total_amount" background="#009E73"/>
+    <Label value="amount_due" background="#D55E00"/>
+    <Label value="purchase_order_number" background="#CC79A7"/>
+  </RectangleLabels>
+  <TextArea name="value" toName="image" perRegion="true" editable="true"
+            rows="2" maxSubmissions="1" placeholder="Transcribe the selected field"/>
+</View>
