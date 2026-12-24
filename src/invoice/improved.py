@@ -1,4 +1,5 @@
-"""Offline improved-v1 extraction from frozen DEV OCR."""
+"""Offline improved-v1 ranking and optional improved-v2 filtering on frozen DEV OCR."""
+import argparse
 import json
 import re
 import subprocess
@@ -20,6 +21,8 @@ from .references import ROOT, FIELDS, DEV_FILE, dev_partition, write_jsonl
 from .score import read_jsonl
 
 VERSION = "improved-v1"
+FILTERED = "improved-v2"
+RULE = dict(k=1, minimum=.25, page_one=True)
 OUT = ROOT / "artifacts/dev/improved"
 REPORT = ROOT / "reports/dev/improved"
 AMOUNT = re.compile(r"\$?[+-]?(?:\d[\d,.]*|\.\d+)(?:CR|T)?", re.I)
@@ -196,7 +199,38 @@ def cross_fit(matrix, weight=None):
     return prob, models
 
 
+def filter_candidates(rows, *, k, minimum, page_one):
+    """Filter one PDF independently per field, preserving occurrence identity."""
+    by_field = defaultdict(list)
+    for p in rows:
+        if p["confidence"] >= minimum:
+            by_field[p["field"]].append(p)
+    for field in FIELDS:
+        eligible = by_field[field]
+        if page_one:
+            eligible = [p for p in eligible if p["page"] == 1] or eligible
+        # Stable sort retains original page and OCR order for tied scores.
+        yield from sorted(eligible, key=lambda p: -p["confidence"])[:k]
+
+
+def archive_row(p):
+    """Keep the original ranker's identifier as the stable occurrence key."""
+    row = dict(p, record_type="candidate")
+    row["candidate_id"] = row.pop("proposal_id")
+    return row
+
+
+def proposals_v2(rows):
+    for p in filter_candidates(rows, **RULE):
+        yield dict(p, rule_version=FILTERED, candidate_id=p["proposal_id"],
+                   proposal_id=p["proposal_id"].replace(VERSION, FILTERED, 1))
+
+
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--version", choices=(VERSION, FILTERED), default=VERSION)
+    version = parser.parse_args().version
+    out = OUT.parent / FILTERED if version == FILTERED else OUT
     split = dev_partition()
     ids = split.pop("ids")
     started = datetime.now().astimezone().isoformat(timespec="seconds")
@@ -213,22 +247,30 @@ def main():
             pages += len(packet)
         except Exception as exc:
             errors.append(dict(id=key, error=f"{type(exc).__name__}: {exc}"))
-    write_jsonl(OUT / "errors.jsonl", errors)
+    write_jsonl(out / "errors.jsonl", errors)
     matrix = design(ids, split, list(read_jsonl(DEV_FILE)), rows, vectors)
     probabilities, models = cross_fit(matrix)
     grouped = defaultdict(list)
     for p, q in zip(rows, probabilities, strict=True):
         grouped[p["id"]].append(dict(padded(p, .2), confidence=float(q)))
+    if version == FILTERED:
+        write_jsonl(out / "candidates_archive.jsonl",
+                    (archive_row(p) for i in ids for p in grouped[i]))
+        grouped = {i: list(proposals_v2(grouped[i])) for i in ids}
     best = {i: winners(grouped[i]) for i in ids}
-    write_jsonl(OUT / "extractions.jsonl", (extraction(i, best[i]) for i in ids))
-    write_jsonl(OUT / "proposals.jsonl", (p for i in ids for p in grouped[i]))
-    write_jsonl(OUT / "selected.jsonl", (p for i in ids for p in best[i].values()))
-    summary = dict(rule_version=VERSION, split=split, started=started, cpu_only=True,
+    write_jsonl(out / "extractions.jsonl", (extraction(i, best[i]) for i in ids))
+    write_jsonl(out / "proposals.jsonl", (p for i in ids for p in grouped[i]))
+    if version == VERSION:
+        write_jsonl(out / "selected.jsonl", (p for i in ids for p in best[i].values()))
+    summary = dict(rule_version=version, split=split, started=started, cpu_only=True,
                    attempted=len(ids), completed=len(ids)-len(errors), failed=len(errors),
-                   pages=pages, proposals=len(rows), elapsed_seconds=round(perf_counter()-start, 4),
+                   pages=pages, proposals=sum(len(grouped[i]) for i in ids),
+                   elapsed_seconds=round(perf_counter()-start, 4),
                    sklearn=sklearn.__version__, padding=.2, method="5-fold grouped out-of-fold logistic",
                    folds=matrix[-1], models=models)
-    (OUT / "run.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf8")
+    if version == FILTERED:
+        summary.update(candidates=len(rows), filter_rule=RULE, ranker_version=VERSION)
+    (out / "run.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf8")
     print({k: v for k, v in summary.items() if k not in ("models", "folds")})
     return int(bool(errors))
 

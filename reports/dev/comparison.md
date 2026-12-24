@@ -113,3 +113,52 @@ uv run python -m invoice.score --proposals artifacts/dev/improved/proposals.json
 See [coverage](improved/coverage.json), [variants and selected boxes](improved/experiments.json),
 [baseline](baseline/results.json), [improved](improved/results.json),
 [disagreements](improved/disagreements.jsonl) and [run metadata](../../artifacts/dev/improved/run.json).
+
+## Improved-v2 · DEV proposal filtering
+
+[All 50 rules](improved-v2/filtering.md) use identical grouped out-of-fold scores.
+We maximize official joint micro F1, breaking ties by value F1, then fewer
+proposals. Workload is the number of suggested occurrences per PDF, including
+unknown fields. It excludes the time needed to find missing fields.
+
+| Version | Proposals | Per PDF | Joint P | Joint R | Joint F1 | Value P | Value R | Value F1 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| baseline-v1 | 1,159 | 5.795 | 27.13% | 37.87% | 31.61% | 69.39% | 51.16% | 58.90% |
+| improved-v1 (all) | 55,243 | 276.215 | 1.43% | 64.14% | 2.79% | 67.05% | 63.52% | 65.24% |
+| improved-v2 | 661 | 3.305 | 65.24% | 49.30% | 56.16% | 77.51% | 58.58% | 66.73% |
+
+Each pair below shows value F1 / official joint F1.
+
+| Field | Baseline-v1 | Improved-v1 (all) | Improved-v2 |
+|---|---:|---:|---:|
+| invoice_number | 62.05% / 28.37% | 62.83% / 1.53% | 65.26% / 58.01% |
+| invoice_date | 64.09% / 41.51% | 70.39% / 40.31% | 68.99% / 63.19% |
+| total_amount | 57.01% / 26.67% | 71.21% / 4.22% | 72.22% / 51.59% |
+| amount_due | 60.16% / 44.27% | 70.73% / 1.76% | 70.20% / 55.63% |
+| purchase_order_number | 26.83% / 12.12% | 28.26% / 1.61% | 28.07% / 24.56% |
+
+The chosen rule keeps one candidate per field at confidence ≥ 0.25 and prefers
+eligible first-page occurrences. The first-page preference reflects the DEV
+reference coverage. The 0.10 alternative with the same preference retained
+18 more joint matches and 24 more correct values at the cost of 100 additional
+suggestions. Its joint F1 was only 0.04 percentage points lower. This is a
+workload decision on DEV, with no evidence of a reliable difference beyond DEV.
+Because we selected the best of 50 filtering combinations using DEV out-of-fold scores, DEV joint F1 is likely optimistic, and the 0.10 and 0.25 thresholds were effectively tied.
+
+The filtered run completed and scored 200/200 PDFs (308 pages, zero failures,
+3.6069 s on CPU using saved OCR). 195 PDFs had proposals and five had none.
+Four suggestions came from later pages. Of 661 suggestions, 172 were on unknown
+fields. The 489 scored predictions yielded 379/110/268 correct/incorrect/missed
+values and 319/170/328 joint matches/errors/misses. Against v1, precision rose
+but joint recall fell from 64.14% to 49.30%. Value F1 decreased for invoice date,
+amount due and purchase order. Filtering can withhold correct values as well as
+incorrect ones. Keep the complete candidate archive separate from review tasks.
+
+```sh
+uv run python notebooks/04_proposal_filtering.py
+uv run python -m invoice.improved --version improved-v2
+uv run python -m invoice.score --proposals artifacts/dev/improved-v2/proposals.jsonl --extractions artifacts/dev/improved-v2/extractions.jsonl --output reports/dev/improved-v2
+```
+
+[Trials](improved-v2/filtering.json) · [Scores](improved-v2/results.json) ·
+[Disagreements](improved-v2/disagreements.jsonl) · [Run](../../artifacts/dev/improved-v2/run.json)

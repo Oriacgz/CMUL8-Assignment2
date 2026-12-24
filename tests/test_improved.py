@@ -2,14 +2,47 @@ import unittest
 
 import numpy as np
 
-from invoice.improved import (FIELDS, cross_fit, extraction, featured, generate,
-                              padded, winners)
+from invoice.improved import (FIELDS, archive_row, cross_fit, extraction, featured,
+                              filter_candidates, generate, padded, proposals_v2, winners)
 
 
 def page(*tokens):
     return dict(page=2, image_width=500, image_height=200,
                 words=[dict(text=t, confidence=95, line=[1, 1, 1],
                             box=[i*52, 10, i*52+50, 30]) for i, t in enumerate(tokens)])
+
+
+class FilteringTests(unittest.TestCase):
+    @staticmethod
+    def row(index, confidence, page=1, field="invoice_number"):
+        return dict(id="doc", field=field, page=page, value="0012",
+                    rule_version="improved-v1", confidence=confidence,
+                    proposal_id=f"improved-v1-doc-p{page}-{index}")
+
+    def test_threshold_inclusive_and_page_preference(self):
+        first = self.row(1, .25)
+        later = self.row(2, .9, 2)
+        self.assertEqual(list(proposals_v2([later, first]))[0]["page"], 1)
+        self.assertEqual(list(proposals_v2([self.row(1, .249), later]))[0]["page"], 2)
+        self.assertEqual(list(proposals_v2([self.row(1, .249)])), [])
+
+    def test_repeated_values_distinct_occurrences_and_ties(self):
+        rows = [self.row(i, .8) for i in range(3)]
+        rows.append(self.row(4, .9, field="purchase_order_number"))
+        kept = list(filter_candidates(rows, k=2, minimum=.8, page_one=False))
+        self.assertEqual(kept, [rows[0], rows[1], rows[3]])
+        self.assertEqual(len(list(filter_candidates(rows, k=None, minimum=.8, page_one=False))), 4)
+
+    def test_archive_link_and_no_mutation(self):
+        row = self.row(1, .5)
+        candidate = archive_row(row)
+        proposal, = proposals_v2([row])
+        self.assertNotIn("proposal_id", candidate)
+        self.assertEqual(candidate["candidate_id"], proposal["candidate_id"])
+        self.assertEqual(row["proposal_id"], proposal["candidate_id"])
+        self.assertEqual(proposal["rule_version"], "improved-v2")
+        self.assertNotEqual(proposal["proposal_id"], row["proposal_id"])
+        self.assertEqual(row["rule_version"], "improved-v1")
 
 
 class ImprovedTests(unittest.TestCase):

@@ -1,0 +1,1286 @@
+{
+  "started": "2026-12-24T13:28:23+05:30",
+  "split": {
+    "manifest_sha256": "b32f838d63f9b1d2304616afabe761c064ef02561e62364948f0a5983cebbcf6",
+    "manifest_commit": "b22a82df1f9a360f19d63612f59dcc8f8ce28f58",
+    "partition": "dev"
+  },
+  "finished": "2026-12-24T13:28:27+05:30",
+  "trials": [
+    {
+      "rule": {
+        "k": 1,
+        "minimum": 0.0,
+        "page_one": false
+      },
+      "count": 965,
+      "per_doc": 4.825,
+      "joint": {
+        "correct": 339,
+        "incorrect": 274,
+        "missed": 308,
+        "precision": 0.5530179445350734,
+        "recall": 0.5239567233384853,
+        "f1": 0.5380952380952381
+      },
+      "value": {
+        "correct": 411,
+        "incorrect": 202,
+        "missed": 236,
+        "precision": 0.6704730831973899,
+        "recall": 0.6352395672333848,
+        "f1": 0.6523809523809524
+      }
+    },
+    {
+      "rule": {
+        "k": 1,
+        "minimum": 0.0,
+        "page_one": true
+      },
+      "count": 965,
+      "per_doc": 4.825,
+      "joint": {
+        "correct": 342,
+        "incorrect": 271,
+        "missed": 305,
+        "precision": 0.5579119086460033,
+        "recall": 0.5285935085007728,
+        "f1": 0.5428571428571428
+      },
+      "value": {
+        "correct": 408,
+        "incorrect": 205,
+        "missed": 239,
+        "precision": 0.6655791190864601,
+        "recall": 0.6306027820710973,
+        "f1": 0.6476190476190476
+      }
+    },
+    {
+      "rule": {
+        "k": 1,
+        "minimum": 0.1,
+        "page_one": false
+      },
+      "count": 761,
+      "per_doc": 3.805,
+      "joint": {
+        "correct": 335,
+        "incorrect": 219,
+        "missed": 312,
+        "precision": 0.6046931407942239,
+        "recall": 0.517774343122102,
+        "f1": 0.5578684429641965
+      },
+      "value": {
+        "correct": 406,
+        "incorrect": 148,
+        "missed": 241,
+        "precision": 0.7328519855595668,
+        "recall": 0.6275115919629057,
+        "f1": 0.6761032472939217
+      }
+    },
+    {
+      "rule": {
+        "k": 1,
+        "minimum": 0.1,
+        "page_one": true
+      },
+      "count": 761,
+      "per_doc": 3.805,
+      "joint": {
+        "correct": 337,
+        "incorrect": 217,
+        "missed": 310,
+        "precision": 0.6083032490974729,
+        "recall": 0.5208655332302936,
+        "f1": 0.5611990008326395
+      },
+      "value": {
+        "correct": 403,
+        "incorrect": 151,
+        "missed": 244,
+        "precision": 0.7274368231046932,
+        "recall": 0.6228748068006182,
+        "f1": 0.6711074104912573
+      }
+    },
+    {
+      "rule": {
+        "k": 1,
+        "minimum": 0.25,
+        "page_one": false
+      },
+      "count": 661,
+      "per_doc": 3.305,
+      "joint": {
+        "correct": 318,
+        "incorrect": 171,
+        "missed": 329,
+        "precision": 0.6503067484662577,
+        "recall": 0.49149922720247297,
+        "f1": 0.5598591549295775
+      },
+      "value": {
+        "correct": 383,
+        "incorrect": 106,
+        "missed": 264,
+        "precision": 0.7832310838445807,
+        "recall": 0.5919629057187017,
+        "f1": 0.6742957746478874
+      }
+    },
+    {
+      "rule": {
+        "k": 1,
+        "minimum": 0.25,
+        "page_one": true
+      },
+      "count": 661,
+      "per_doc": 3.305,
+      "joint": {
+        "correct": 319,
+        "incorrect": 170,
+        "missed": 328,
+        "precision": 0.6523517382413088,
+        "recall": 0.49304482225656876,
+        "f1": 0.5616197183098591
+      },
+      "value": {
+        "correct": 379,
+        "incorrect": 110,
+        "missed": 268,
+        "precision": 0.7750511247443763,
+        "recall": 0.5857805255023184,
+        "f1": 0.6672535211267606
+      }
+    },
+    {
+      "rule": {
+        "k": 1,
+        "minimum": 0.5,
+        "page_one": false
+      },
+      "count": 476,
+      "per_doc": 2.38,
+      "joint": {
+        "correct": 260,
+        "incorrect": 104,
+        "missed": 387,
+        "precision": 0.7142857142857143,
+        "recall": 0.401854714064915,
+        "f1": 0.5143422354104846
+      },
+      "value": {
+        "correct": 304,
+        "incorrect": 60,
+        "missed": 343,
+        "precision": 0.8351648351648352,
+        "recall": 0.46986089644513135,
+        "f1": 0.6013847675568744
+      }
+    },
+    {
+      "rule": {
+        "k": 1,
+        "minimum": 0.5,
+        "page_one": true
+      },
+      "count": 476,
+      "per_doc": 2.38,
+      "joint": {
+        "correct": 261,
+        "incorrect": 103,
+        "missed": 386,
+        "precision": 0.717032967032967,
+        "recall": 0.4034003091190108,
+        "f1": 0.516320474777448
+      },
+      "value": {
+        "correct": 304,
+        "incorrect": 60,
+        "missed": 343,
+        "precision": 0.8351648351648352,
+        "recall": 0.46986089644513135,
+        "f1": 0.6013847675568744
+      }
+    },
+    {
+      "rule": {
+        "k": 1,
+        "minimum": 0.75,
+        "page_one": false
+      },
+      "count": 238,
+      "per_doc": 1.19,
+      "joint": {
+        "correct": 159,
+        "incorrect": 42,
+        "missed": 488,
+        "precision": 0.7910447761194029,
+        "recall": 0.24574961360123648,
+        "f1": 0.375
+      },
+      "value": {
+        "correct": 178,
+        "incorrect": 23,
+        "missed": 469,
+        "precision": 0.8855721393034826,
+        "recall": 0.2751159196290572,
+        "f1": 0.419811320754717
+      }
+    },
+    {
+      "rule": {
+        "k": 1,
+        "minimum": 0.75,
+        "page_one": true
+      },
+      "count": 238,
+      "per_doc": 1.19,
+      "joint": {
+        "correct": 159,
+        "incorrect": 42,
+        "missed": 488,
+        "precision": 0.7910447761194029,
+        "recall": 0.24574961360123648,
+        "f1": 0.375
+      },
+      "value": {
+        "correct": 178,
+        "incorrect": 23,
+        "missed": 469,
+        "precision": 0.8855721393034826,
+        "recall": 0.2751159196290572,
+        "f1": 0.419811320754717
+      }
+    },
+    {
+      "rule": {
+        "k": 2,
+        "minimum": 0.0,
+        "page_one": false
+      },
+      "count": 1855,
+      "per_doc": 9.275,
+      "joint": {
+        "correct": 380,
+        "incorrect": 772,
+        "missed": 267,
+        "precision": 0.3298611111111111,
+        "recall": 0.5873261205564142,
+        "f1": 0.4224569205113952
+      },
+      "value": {
+        "correct": 411,
+        "incorrect": 202,
+        "missed": 236,
+        "precision": 0.6704730831973899,
+        "recall": 0.6352395672333848,
+        "f1": 0.6523809523809524
+      }
+    },
+    {
+      "rule": {
+        "k": 2,
+        "minimum": 0.0,
+        "page_one": true
+      },
+      "count": 1848,
+      "per_doc": 9.24,
+      "joint": {
+        "correct": 384,
+        "incorrect": 761,
+        "missed": 263,
+        "precision": 0.3353711790393013,
+        "recall": 0.5935085007727975,
+        "f1": 0.42857142857142855
+      },
+      "value": {
+        "correct": 408,
+        "incorrect": 205,
+        "missed": 239,
+        "precision": 0.6655791190864601,
+        "recall": 0.6306027820710973,
+        "f1": 0.6476190476190476
+      }
+    },
+    {
+      "rule": {
+        "k": 2,
+        "minimum": 0.1,
+        "page_one": false
+      },
+      "count": 1277,
+      "per_doc": 6.385,
+      "joint": {
+        "correct": 371,
+        "incorrect": 533,
+        "missed": 276,
+        "precision": 0.4103982300884956,
+        "recall": 0.5734157650695518,
+        "f1": 0.47840103159252095
+      },
+      "value": {
+        "correct": 406,
+        "incorrect": 148,
+        "missed": 241,
+        "precision": 0.7328519855595668,
+        "recall": 0.6275115919629057,
+        "f1": 0.6761032472939217
+      }
+    },
+    {
+      "rule": {
+        "k": 2,
+        "minimum": 0.1,
+        "page_one": true
+      },
+      "count": 1262,
+      "per_doc": 6.31,
+      "joint": {
+        "correct": 374,
+        "incorrect": 515,
+        "missed": 273,
+        "precision": 0.42069741282339707,
+        "recall": 0.5780525502318392,
+        "f1": 0.4869791666666667
+      },
+      "value": {
+        "correct": 403,
+        "incorrect": 151,
+        "missed": 244,
+        "precision": 0.7274368231046932,
+        "recall": 0.6228748068006182,
+        "f1": 0.6711074104912573
+      }
+    },
+    {
+      "rule": {
+        "k": 2,
+        "minimum": 0.25,
+        "page_one": false
+      },
+      "count": 1031,
+      "per_doc": 5.155,
+      "joint": {
+        "correct": 351,
+        "incorrect": 383,
+        "missed": 296,
+        "precision": 0.4782016348773842,
+        "recall": 0.5425038639876353,
+        "f1": 0.5083272990586531
+      },
+      "value": {
+        "correct": 383,
+        "incorrect": 106,
+        "missed": 264,
+        "precision": 0.7832310838445807,
+        "recall": 0.5919629057187017,
+        "f1": 0.6742957746478874
+      }
+    },
+    {
+      "rule": {
+        "k": 2,
+        "minimum": 0.25,
+        "page_one": true
+      },
+      "count": 1006,
+      "per_doc": 5.03,
+      "joint": {
+        "correct": 352,
+        "incorrect": 357,
+        "missed": 295,
+        "precision": 0.49647390691114246,
+        "recall": 0.5440494590417311,
+        "f1": 0.5191740412979351
+      },
+      "value": {
+        "correct": 379,
+        "incorrect": 110,
+        "missed": 268,
+        "precision": 0.7750511247443763,
+        "recall": 0.5857805255023184,
+        "f1": 0.6672535211267606
+      }
+    },
+    {
+      "rule": {
+        "k": 2,
+        "minimum": 0.5,
+        "page_one": false
+      },
+      "count": 612,
+      "per_doc": 3.06,
+      "joint": {
+        "correct": 278,
+        "incorrect": 189,
+        "missed": 369,
+        "precision": 0.5952890792291221,
+        "recall": 0.42967542503863987,
+        "f1": 0.4991023339317774
+      },
+      "value": {
+        "correct": 304,
+        "incorrect": 60,
+        "missed": 343,
+        "precision": 0.8351648351648352,
+        "recall": 0.46986089644513135,
+        "f1": 0.6013847675568744
+      }
+    },
+    {
+      "rule": {
+        "k": 2,
+        "minimum": 0.5,
+        "page_one": true
+      },
+      "count": 591,
+      "per_doc": 2.955,
+      "joint": {
+        "correct": 279,
+        "incorrect": 169,
+        "missed": 368,
+        "precision": 0.6227678571428571,
+        "recall": 0.4312210200927357,
+        "f1": 0.5095890410958904
+      },
+      "value": {
+        "correct": 304,
+        "incorrect": 60,
+        "missed": 343,
+        "precision": 0.8351648351648352,
+        "recall": 0.46986089644513135,
+        "f1": 0.6013847675568744
+      }
+    },
+    {
+      "rule": {
+        "k": 2,
+        "minimum": 0.75,
+        "page_one": false
+      },
+      "count": 261,
+      "per_doc": 1.305,
+      "joint": {
+        "correct": 163,
+        "incorrect": 57,
+        "missed": 484,
+        "precision": 0.740909090909091,
+        "recall": 0.25193199381761977,
+        "f1": 0.3760092272202999
+      },
+      "value": {
+        "correct": 178,
+        "incorrect": 23,
+        "missed": 469,
+        "precision": 0.8855721393034826,
+        "recall": 0.2751159196290572,
+        "f1": 0.419811320754717
+      }
+    },
+    {
+      "rule": {
+        "k": 2,
+        "minimum": 0.75,
+        "page_one": true
+      },
+      "count": 258,
+      "per_doc": 1.29,
+      "joint": {
+        "correct": 163,
+        "incorrect": 54,
+        "missed": 484,
+        "precision": 0.7511520737327189,
+        "recall": 0.25193199381761977,
+        "f1": 0.3773148148148148
+      },
+      "value": {
+        "correct": 178,
+        "incorrect": 23,
+        "missed": 469,
+        "precision": 0.8855721393034826,
+        "recall": 0.2751159196290572,
+        "f1": 0.419811320754717
+      }
+    },
+    {
+      "rule": {
+        "k": 3,
+        "minimum": 0.0,
+        "page_one": false
+      },
+      "count": 2698,
+      "per_doc": 13.49,
+      "joint": {
+        "correct": 394,
+        "incorrect": 1254,
+        "missed": 253,
+        "precision": 0.23907766990291263,
+        "recall": 0.6089644513137558,
+        "f1": 0.34335511982570804
+      },
+      "value": {
+        "correct": 411,
+        "incorrect": 202,
+        "missed": 236,
+        "precision": 0.6704730831973899,
+        "recall": 0.6352395672333848,
+        "f1": 0.6523809523809524
+      }
+    },
+    {
+      "rule": {
+        "k": 3,
+        "minimum": 0.0,
+        "page_one": true
+      },
+      "count": 2674,
+      "per_doc": 13.37,
+      "joint": {
+        "correct": 396,
+        "incorrect": 1228,
+        "missed": 251,
+        "precision": 0.2438423645320197,
+        "recall": 0.6120556414219475,
+        "f1": 0.3487450462351387
+      },
+      "value": {
+        "correct": 408,
+        "incorrect": 205,
+        "missed": 239,
+        "precision": 0.6655791190864601,
+        "recall": 0.6306027820710973,
+        "f1": 0.6476190476190476
+      }
+    },
+    {
+      "rule": {
+        "k": 3,
+        "minimum": 0.1,
+        "page_one": false
+      },
+      "count": 1637,
+      "per_doc": 8.185,
+      "joint": {
+        "correct": 382,
+        "incorrect": 748,
+        "missed": 265,
+        "precision": 0.3380530973451327,
+        "recall": 0.5904173106646059,
+        "f1": 0.42993809791783905
+      },
+      "value": {
+        "correct": 406,
+        "incorrect": 148,
+        "missed": 241,
+        "precision": 0.7328519855595668,
+        "recall": 0.6275115919629057,
+        "f1": 0.6761032472939217
+      }
+    },
+    {
+      "rule": {
+        "k": 3,
+        "minimum": 0.1,
+        "page_one": true
+      },
+      "count": 1591,
+      "per_doc": 7.955,
+      "joint": {
+        "correct": 383,
+        "incorrect": 705,
+        "missed": 264,
+        "precision": 0.35202205882352944,
+        "recall": 0.5919629057187017,
+        "f1": 0.44149855907780977
+      },
+      "value": {
+        "correct": 403,
+        "incorrect": 151,
+        "missed": 244,
+        "precision": 0.7274368231046932,
+        "recall": 0.6228748068006182,
+        "f1": 0.6711074104912573
+      }
+    },
+    {
+      "rule": {
+        "k": 3,
+        "minimum": 0.25,
+        "page_one": false
+      },
+      "count": 1250,
+      "per_doc": 6.25,
+      "joint": {
+        "correct": 356,
+        "incorrect": 507,
+        "missed": 291,
+        "precision": 0.41251448435689453,
+        "recall": 0.5502318392581144,
+        "f1": 0.47152317880794703
+      },
+      "value": {
+        "correct": 383,
+        "incorrect": 106,
+        "missed": 264,
+        "precision": 0.7832310838445807,
+        "recall": 0.5919629057187017,
+        "f1": 0.6742957746478874
+      }
+    },
+    {
+      "rule": {
+        "k": 3,
+        "minimum": 0.25,
+        "page_one": true
+      },
+      "count": 1194,
+      "per_doc": 5.97,
+      "joint": {
+        "correct": 357,
+        "incorrect": 453,
+        "missed": 290,
+        "precision": 0.44074074074074077,
+        "recall": 0.5517774343122102,
+        "f1": 0.4900480439258751
+      },
+      "value": {
+        "correct": 379,
+        "incorrect": 110,
+        "missed": 268,
+        "precision": 0.7750511247443763,
+        "recall": 0.5857805255023184,
+        "f1": 0.6672535211267606
+      }
+    },
+    {
+      "rule": {
+        "k": 3,
+        "minimum": 0.5,
+        "page_one": false
+      },
+      "count": 648,
+      "per_doc": 3.24,
+      "joint": {
+        "correct": 280,
+        "incorrect": 213,
+        "missed": 367,
+        "precision": 0.5679513184584178,
+        "recall": 0.4327666151468315,
+        "f1": 0.49122807017543857
+      },
+      "value": {
+        "correct": 304,
+        "incorrect": 60,
+        "missed": 343,
+        "precision": 0.8351648351648352,
+        "recall": 0.46986089644513135,
+        "f1": 0.6013847675568744
+      }
+    },
+    {
+      "rule": {
+        "k": 3,
+        "minimum": 0.5,
+        "page_one": true
+      },
+      "count": 616,
+      "per_doc": 3.08,
+      "joint": {
+        "correct": 280,
+        "incorrect": 184,
+        "missed": 367,
+        "precision": 0.603448275862069,
+        "recall": 0.4327666151468315,
+        "f1": 0.504050405040504
+      },
+      "value": {
+        "correct": 304,
+        "incorrect": 60,
+        "missed": 343,
+        "precision": 0.8351648351648352,
+        "recall": 0.46986089644513135,
+        "f1": 0.6013847675568744
+      }
+    },
+    {
+      "rule": {
+        "k": 3,
+        "minimum": 0.75,
+        "page_one": false
+      },
+      "count": 262,
+      "per_doc": 1.31,
+      "joint": {
+        "correct": 163,
+        "incorrect": 58,
+        "missed": 484,
+        "precision": 0.7375565610859729,
+        "recall": 0.25193199381761977,
+        "f1": 0.37557603686635943
+      },
+      "value": {
+        "correct": 178,
+        "incorrect": 23,
+        "missed": 469,
+        "precision": 0.8855721393034826,
+        "recall": 0.2751159196290572,
+        "f1": 0.419811320754717
+      }
+    },
+    {
+      "rule": {
+        "k": 3,
+        "minimum": 0.75,
+        "page_one": true
+      },
+      "count": 259,
+      "per_doc": 1.295,
+      "joint": {
+        "correct": 163,
+        "incorrect": 55,
+        "missed": 484,
+        "precision": 0.7477064220183486,
+        "recall": 0.25193199381761977,
+        "f1": 0.376878612716763
+      },
+      "value": {
+        "correct": 178,
+        "incorrect": 23,
+        "missed": 469,
+        "precision": 0.8855721393034826,
+        "recall": 0.2751159196290572,
+        "f1": 0.419811320754717
+      }
+    },
+    {
+      "rule": {
+        "k": 5,
+        "minimum": 0.0,
+        "page_one": false
+      },
+      "count": 4340,
+      "per_doc": 21.7,
+      "joint": {
+        "correct": 404,
+        "incorrect": 2194,
+        "missed": 243,
+        "precision": 0.15550423402617397,
+        "recall": 0.624420401854714,
+        "f1": 0.2489984591679507
+      },
+      "value": {
+        "correct": 411,
+        "incorrect": 202,
+        "missed": 236,
+        "precision": 0.6704730831973899,
+        "recall": 0.6352395672333848,
+        "f1": 0.6523809523809524
+      }
+    },
+    {
+      "rule": {
+        "k": 5,
+        "minimum": 0.0,
+        "page_one": true
+      },
+      "count": 4288,
+      "per_doc": 21.44,
+      "joint": {
+        "correct": 408,
+        "incorrect": 2138,
+        "missed": 239,
+        "precision": 0.16025137470542028,
+        "recall": 0.6306027820710973,
+        "f1": 0.2555590353899154
+      },
+      "value": {
+        "correct": 408,
+        "incorrect": 205,
+        "missed": 239,
+        "precision": 0.6655791190864601,
+        "recall": 0.6306027820710973,
+        "f1": 0.6476190476190476
+      }
+    },
+    {
+      "rule": {
+        "k": 5,
+        "minimum": 0.1,
+        "page_one": false
+      },
+      "count": 2082,
+      "per_doc": 10.41,
+      "joint": {
+        "correct": 389,
+        "incorrect": 1011,
+        "missed": 258,
+        "precision": 0.27785714285714286,
+        "recall": 0.6012364760432767,
+        "f1": 0.38006839276990717
+      },
+      "value": {
+        "correct": 406,
+        "incorrect": 148,
+        "missed": 241,
+        "precision": 0.7328519855595668,
+        "recall": 0.6275115919629057,
+        "f1": 0.6761032472939217
+      }
+    },
+    {
+      "rule": {
+        "k": 5,
+        "minimum": 0.1,
+        "page_one": true
+      },
+      "count": 1963,
+      "per_doc": 9.815,
+      "joint": {
+        "correct": 391,
+        "incorrect": 905,
+        "missed": 256,
+        "precision": 0.30169753086419754,
+        "recall": 0.6043276661514683,
+        "f1": 0.4024704065877509
+      },
+      "value": {
+        "correct": 403,
+        "incorrect": 151,
+        "missed": 244,
+        "precision": 0.7274368231046932,
+        "recall": 0.6228748068006182,
+        "f1": 0.6711074104912573
+      }
+    },
+    {
+      "rule": {
+        "k": 5,
+        "minimum": 0.25,
+        "page_one": false
+      },
+      "count": 1450,
+      "per_doc": 7.25,
+      "joint": {
+        "correct": 361,
+        "incorrect": 615,
+        "missed": 286,
+        "precision": 0.3698770491803279,
+        "recall": 0.5579598145285936,
+        "f1": 0.4448552064078866
+      },
+      "value": {
+        "correct": 383,
+        "incorrect": 106,
+        "missed": 264,
+        "precision": 0.7832310838445807,
+        "recall": 0.5919629057187017,
+        "f1": 0.6742957746478874
+      }
+    },
+    {
+      "rule": {
+        "k": 5,
+        "minimum": 0.25,
+        "page_one": true
+      },
+      "count": 1357,
+      "per_doc": 6.785,
+      "joint": {
+        "correct": 362,
+        "incorrect": 529,
+        "missed": 285,
+        "precision": 0.4062850729517396,
+        "recall": 0.5595054095826894,
+        "f1": 0.47074122236671
+      },
+      "value": {
+        "correct": 379,
+        "incorrect": 110,
+        "missed": 268,
+        "precision": 0.7750511247443763,
+        "recall": 0.5857805255023184,
+        "f1": 0.6672535211267606
+      }
+    },
+    {
+      "rule": {
+        "k": 5,
+        "minimum": 0.5,
+        "page_one": false
+      },
+      "count": 660,
+      "per_doc": 3.3,
+      "joint": {
+        "correct": 281,
+        "incorrect": 223,
+        "missed": 366,
+        "precision": 0.5575396825396826,
+        "recall": 0.43431221020092736,
+        "f1": 0.4882710686359687
+      },
+      "value": {
+        "correct": 304,
+        "incorrect": 60,
+        "missed": 343,
+        "precision": 0.8351648351648352,
+        "recall": 0.46986089644513135,
+        "f1": 0.6013847675568744
+      }
+    },
+    {
+      "rule": {
+        "k": 5,
+        "minimum": 0.5,
+        "page_one": true
+      },
+      "count": 623,
+      "per_doc": 3.115,
+      "joint": {
+        "correct": 281,
+        "incorrect": 189,
+        "missed": 366,
+        "precision": 0.597872340425532,
+        "recall": 0.43431221020092736,
+        "f1": 0.5031333930170099
+      },
+      "value": {
+        "correct": 304,
+        "incorrect": 60,
+        "missed": 343,
+        "precision": 0.8351648351648352,
+        "recall": 0.46986089644513135,
+        "f1": 0.6013847675568744
+      }
+    },
+    {
+      "rule": {
+        "k": 5,
+        "minimum": 0.75,
+        "page_one": false
+      },
+      "count": 262,
+      "per_doc": 1.31,
+      "joint": {
+        "correct": 163,
+        "incorrect": 58,
+        "missed": 484,
+        "precision": 0.7375565610859729,
+        "recall": 0.25193199381761977,
+        "f1": 0.37557603686635943
+      },
+      "value": {
+        "correct": 178,
+        "incorrect": 23,
+        "missed": 469,
+        "precision": 0.8855721393034826,
+        "recall": 0.2751159196290572,
+        "f1": 0.419811320754717
+      }
+    },
+    {
+      "rule": {
+        "k": 5,
+        "minimum": 0.75,
+        "page_one": true
+      },
+      "count": 259,
+      "per_doc": 1.295,
+      "joint": {
+        "correct": 163,
+        "incorrect": 55,
+        "missed": 484,
+        "precision": 0.7477064220183486,
+        "recall": 0.25193199381761977,
+        "f1": 0.376878612716763
+      },
+      "value": {
+        "correct": 178,
+        "incorrect": 23,
+        "missed": 469,
+        "precision": 0.8855721393034826,
+        "recall": 0.2751159196290572,
+        "f1": 0.419811320754717
+      }
+    },
+    {
+      "rule": {
+        "k": null,
+        "minimum": 0.0,
+        "page_one": false
+      },
+      "count": 55243,
+      "per_doc": 276.215,
+      "joint": {
+        "correct": 415,
+        "incorrect": 28697,
+        "missed": 232,
+        "precision": 0.014255289914811762,
+        "recall": 0.6414219474497682,
+        "f1": 0.027890722134480326
+      },
+      "value": {
+        "correct": 411,
+        "incorrect": 202,
+        "missed": 236,
+        "precision": 0.6704730831973899,
+        "recall": 0.6352395672333848,
+        "f1": 0.6523809523809524
+      }
+    },
+    {
+      "rule": {
+        "k": null,
+        "minimum": 0.0,
+        "page_one": true
+      },
+      "count": 22863,
+      "per_doc": 114.315,
+      "joint": {
+        "correct": 415,
+        "incorrect": 12815,
+        "missed": 232,
+        "precision": 0.03136810279667423,
+        "recall": 0.6414219474497682,
+        "f1": 0.05981119838581826
+      },
+      "value": {
+        "correct": 408,
+        "incorrect": 205,
+        "missed": 239,
+        "precision": 0.6655791190864601,
+        "recall": 0.6306027820710973,
+        "f1": 0.6476190476190476
+      }
+    },
+    {
+      "rule": {
+        "k": null,
+        "minimum": 0.1,
+        "page_one": false
+      },
+      "count": 3341,
+      "per_doc": 16.705,
+      "joint": {
+        "correct": 392,
+        "incorrect": 1653,
+        "missed": 255,
+        "precision": 0.1916870415647922,
+        "recall": 0.6058732612055642,
+        "f1": 0.2912332838038633
+      },
+      "value": {
+        "correct": 406,
+        "incorrect": 148,
+        "missed": 241,
+        "precision": 0.7328519855595668,
+        "recall": 0.6275115919629057,
+        "f1": 0.6761032472939217
+      }
+    },
+    {
+      "rule": {
+        "k": null,
+        "minimum": 0.1,
+        "page_one": true
+      },
+      "count": 2537,
+      "per_doc": 12.685,
+      "joint": {
+        "correct": 392,
+        "incorrect": 1177,
+        "missed": 255,
+        "precision": 0.2498406628425749,
+        "recall": 0.6058732612055642,
+        "f1": 0.35379061371841153
+      },
+      "value": {
+        "correct": 403,
+        "incorrect": 151,
+        "missed": 244,
+        "precision": 0.7274368231046932,
+        "recall": 0.6228748068006182,
+        "f1": 0.6711074104912573
+      }
+    },
+    {
+      "rule": {
+        "k": null,
+        "minimum": 0.25,
+        "page_one": false
+      },
+      "count": 1730,
+      "per_doc": 8.65,
+      "joint": {
+        "correct": 363,
+        "incorrect": 756,
+        "missed": 284,
+        "precision": 0.32439678284182305,
+        "recall": 0.5610510046367851,
+        "f1": 0.4110985277463194
+      },
+      "value": {
+        "correct": 383,
+        "incorrect": 106,
+        "missed": 264,
+        "precision": 0.7832310838445807,
+        "recall": 0.5919629057187017,
+        "f1": 0.6742957746478874
+      }
+    },
+    {
+      "rule": {
+        "k": null,
+        "minimum": 0.25,
+        "page_one": true
+      },
+      "count": 1508,
+      "per_doc": 7.54,
+      "joint": {
+        "correct": 363,
+        "incorrect": 586,
+        "missed": 284,
+        "precision": 0.38250790305584825,
+        "recall": 0.5610510046367851,
+        "f1": 0.4548872180451128
+      },
+      "value": {
+        "correct": 379,
+        "incorrect": 110,
+        "missed": 268,
+        "precision": 0.7750511247443763,
+        "recall": 0.5857805255023184,
+        "f1": 0.6672535211267606
+      }
+    },
+    {
+      "rule": {
+        "k": null,
+        "minimum": 0.5,
+        "page_one": false
+      },
+      "count": 663,
+      "per_doc": 3.315,
+      "joint": {
+        "correct": 281,
+        "incorrect": 226,
+        "missed": 366,
+        "precision": 0.5542406311637081,
+        "recall": 0.43431221020092736,
+        "f1": 0.48700173310225303
+      },
+      "value": {
+        "correct": 304,
+        "incorrect": 60,
+        "missed": 343,
+        "precision": 0.8351648351648352,
+        "recall": 0.46986089644513135,
+        "f1": 0.6013847675568744
+      }
+    },
+    {
+      "rule": {
+        "k": null,
+        "minimum": 0.5,
+        "page_one": true
+      },
+      "count": 623,
+      "per_doc": 3.115,
+      "joint": {
+        "correct": 281,
+        "incorrect": 189,
+        "missed": 366,
+        "precision": 0.597872340425532,
+        "recall": 0.43431221020092736,
+        "f1": 0.5031333930170099
+      },
+      "value": {
+        "correct": 304,
+        "incorrect": 60,
+        "missed": 343,
+        "precision": 0.8351648351648352,
+        "recall": 0.46986089644513135,
+        "f1": 0.6013847675568744
+      }
+    },
+    {
+      "rule": {
+        "k": null,
+        "minimum": 0.75,
+        "page_one": false
+      },
+      "count": 262,
+      "per_doc": 1.31,
+      "joint": {
+        "correct": 163,
+        "incorrect": 58,
+        "missed": 484,
+        "precision": 0.7375565610859729,
+        "recall": 0.25193199381761977,
+        "f1": 0.37557603686635943
+      },
+      "value": {
+        "correct": 178,
+        "incorrect": 23,
+        "missed": 469,
+        "precision": 0.8855721393034826,
+        "recall": 0.2751159196290572,
+        "f1": 0.419811320754717
+      }
+    },
+    {
+      "rule": {
+        "k": null,
+        "minimum": 0.75,
+        "page_one": true
+      },
+      "count": 259,
+      "per_doc": 1.295,
+      "joint": {
+        "correct": 163,
+        "incorrect": 55,
+        "missed": 484,
+        "precision": 0.7477064220183486,
+        "recall": 0.25193199381761977,
+        "f1": 0.376878612716763
+      },
+      "value": {
+        "correct": 178,
+        "incorrect": 23,
+        "missed": 469,
+        "precision": 0.8855721393034826,
+        "recall": 0.2751159196290572,
+        "f1": 0.419811320754717
+      }
+    }
+  ],
+  "chosen": {
+    "rule": {
+      "k": 1,
+      "minimum": 0.25,
+      "page_one": true
+    },
+    "count": 661,
+    "per_doc": 3.305,
+    "joint": {
+      "correct": 319,
+      "incorrect": 170,
+      "missed": 328,
+      "precision": 0.6523517382413088,
+      "recall": 0.49304482225656876,
+      "f1": 0.5616197183098591
+    },
+    "value": {
+      "correct": 379,
+      "incorrect": 110,
+      "missed": 268,
+      "precision": 0.7750511247443763,
+      "recall": 0.5857805255023184,
+      "f1": 0.6672535211267606
+    }
+  }
+}

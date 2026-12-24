@@ -86,3 +86,28 @@ The [baseline](src/invoice/baseline.py) finds the longest matching keyword phras
 Every distinct candidate occurrence is retained in proposals.jsonl. If multiple anchors point to the same field, text and box on a page, keep the nearest anchor. Repeated values in different boxes or pages stay separate. Distance in pixels uses the right edge and vertical midpoint for rightward matches, or the bottom edge and left alignment for downward matches. Each proposal records its unique ID, rule version, anchor, distance and geometry.
 
 For each field prefer any candidate on page 1 because that is the only page covered by references. Among these candidates, or across all later pages if page 1 has none, select the smallest distance. Break ties by earlier page, top, left, then proposal ID. Frequency and OCR confidence do not affect selection. Save the selected text or null in extractions.jsonl. Score the single selection for value and all retained occurrences for joint performance.
+
+## Improved-v2 DEV candidates and review proposals
+
+Run `uv run python -m invoice.improved --version improved-v2`. The default remains
+improved-v1 for reproducibility. Files below live in `artifacts/dev/improved-v2/`.
+
+- `candidates_archive.jsonl` preserves every ranked occurrence before filtering.
+  Each row has `record_type=candidate`, the improved-v1 ranker version and a
+  unique `candidate_id` equal to the historical v1 proposal ID. This archive is
+  for analysis only. Never import it into Label Studio or score it as proposals.
+- `proposals.jsonl` is the sole v2 input for Label Studio suggestions and joint
+  scoring. Each retained occurrence has `rule_version=improved-v2`, a unique
+  v2 `proposal_id` and its source `candidate_id`. Preserve the document ID, field,
+  raw value, one-based page, padded pixel box, image dimensions, OCR confidence
+  and out-of-fold logistic confidence. The latter is a ranking score in [0,1]
+  for normalized value matching, without calibration for box accuracy.
+- Per PDF and field, discard confidence below 0.25. If any eligible occurrence
+  is on page 1, restrict to page 1, otherwise consider all eligible later pages.
+  Keep the highest confidence occurrence, breaking ties by original page and OCR
+  order. Equal text at different locations remains distinct in the archive.
+- `extractions.jsonl` contains one record per PDF. Each field is the retained
+  value or null. A PDF with no proposals still has an extraction record.
+  `errors.jsonl` records failures. `run.json` includes the filter, fold assignment,
+  split identity, candidate and proposal counts. Unknown fields count toward
+  review volume and remain excluded from scoring.
