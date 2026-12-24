@@ -115,3 +115,11 @@ Split frozen at 2026-12-23T11:16:34+05:30. First extraction experiment not start
 - 2026-12-24T12:41:27+05:30 Recorded the DEV analysis in notebooks/01_baseline.py and reports/dev/error_analysis/. Of 415 affected reference occurrences, 90 were likely OCR misreads, 196 lacked a matching proposal, 30 had the wrong candidate selected, and 99 had a wrong box or page.
 - B1 covered 109 values found on the reference page in saved OCR but missing from proposals. Of these, 90 matched one word and 19 required merging words. B2 covered 87 values with no normalized match found on any OCR page.
 - Prioritize candidate generation first. All 27 B1 amount_due values were already present as single OCR words.
+
+### Day 3 | Candidate generation and ranking on DEV
+
+- 2026-12-24T12:47:10+05:30 Started `uv run python notebooks/02_candidate_generation.py`. Before ranking, candidate hits rose from 361 to 480 of 647. Recovered 109/109 B1 values at a cost of 55,243 proposals versus 1,159.
+- 2026-12-24T12:48:23+05:30 Started `uv run python notebooks/03_candidate_ranking.py`. Hand weights reached 61.43% value F1. Five-fold logistic regression with duplicate pairs kept together reached 65.24%. Class balancing reduced this to 64.60%. Selected 20% text-height padding with 415 joint hits versus 323 unpadded and 409 at 35%.
+- 2026-12-24T12:49:12+05:30 Ran `uv run python -m invoice.improved` on saved CPU OCR. Completed 200/200 PDFs, 308 pages, zero failures in 2.0423 s including cross-fitting. Ran `uv run python -m invoice.score --proposals artifacts/dev/improved/proposals.jsonl --extractions artifacts/dev/improved/extractions.jsonl --output reports/dev/improved`. All 200 scored. Value F1 rose from 58.90% to 65.24%, but retaining every candidate reduced all-proposal joint F1 from 31.61% to 2.79%.
+- 2026-12-24T12:49:51+05:30 Finished rerunning the ranking notebook with paired diagnostics. Selected joint F1 rose from 40.57% to 53.81%. Grounded winners recovered 69/95 low-IoU cases and 50/109 B1 cases.
+- 2026-12-24T12:51:34+05:30 Verified saved scores, disagreements, winners and fold assignments against the experiment. All 27 tests passed with `uv run python -m unittest discover -s tests -v`. See [DEV comparison](reports/dev/comparison.md). Next decision is how to limit reviewer workload while retaining the complete proposal archive.

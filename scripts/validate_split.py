@@ -69,15 +69,22 @@ def check(committed=True):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
+    parser.add_argument("--dev-groups", action="store_true",
+                        help="Include only DEV grouping keys for cross-validation")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--partition", choices=["dev", "test"])
     mode.add_argument("--preview", action="store_true", help="Validate before commit without serving IDs")
     args = parser.parse_args()
+    if args.dev_groups and args.partition != "dev":
+        parser.error("--dev-groups requires --partition dev")
     split = check(committed=not args.preview)
     commit = None if args.preview else git("log", "-1", "--format=%H", "--", MANIFEST).decode().strip()
     result = {"manifest_sha256": SHA256, "manifest_commit": commit}
     if args.partition:
         result.update(partition=args.partition, ids=split[args.partition])
+        if args.dev_groups:
+            unit, _ = units()
+            result["groups"] = {i: unit[i] for i in split["dev"]}
     else:
         result.update(dev=len(split["dev"]), test=len(split["test"]), unique=350,
                       overlap=0, missing=0, split_pairs=0, intact_pairs=len(PAIRS),

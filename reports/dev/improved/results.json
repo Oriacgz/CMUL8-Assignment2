@@ -1,0 +1,997 @@
+{
+  "documents": 200,
+  "multipage_documents": 42,
+  "documents_with_disagreements": 200,
+  "value_source": "extractions",
+  "unknown": {
+    "invoice_number": {
+      "documents": 9,
+      "value_predictions": 8,
+      "joint_predictions": 256
+    },
+    "invoice_date": {
+      "documents": 5,
+      "value_predictions": 5,
+      "joint_predictions": 11
+    },
+    "total_amount": {
+      "documents": 68,
+      "value_predictions": 68,
+      "joint_predictions": 7195
+    },
+    "amount_due": {
+      "documents": 118,
+      "value_predictions": 118,
+      "joint_predictions": 4843
+    },
+    "purchase_order_number": {
+      "documents": 154,
+      "value_predictions": 153,
+      "joint_predictions": 13826
+    }
+  },
+  "unknown_total": 354,
+  "reference_flags": {
+    "ambiguous": {
+      "references": 51,
+      "value_matched": 30,
+      "joint_matched": 28
+    },
+    "unparseable": {
+      "references": 2,
+      "value_matched": 0,
+      "joint_matched": 0
+    },
+    "out_of_observed_range": {
+      "references": 0,
+      "value_matched": 0,
+      "joint_matched": 0
+    },
+    "multiple_periods": {
+      "references": 1,
+      "value_matched": 1,
+      "joint_matched": 1
+    },
+    "trailing_letters": {
+      "references": 4,
+      "value_matched": 2,
+      "joint_matched": 2
+    },
+    "literal_none": {
+      "references": 3,
+      "value_matched": 3,
+      "joint_matched": 3
+    }
+  },
+  "all": {
+    "value": {
+      "per_field": {
+        "invoice_number": {
+          "correct": 120,
+          "incorrect": 71,
+          "missed": 71,
+          "precision": 0.6282722513089005,
+          "recall": 0.6282722513089005,
+          "f1": 0.6282722513089005
+        },
+        "invoice_date": {
+          "correct": 126,
+          "incorrect": 36,
+          "missed": 70,
+          "precision": 0.7777777777777778,
+          "recall": 0.6428571428571429,
+          "f1": 0.7039106145251397
+        },
+        "total_amount": {
+          "correct": 94,
+          "incorrect": 38,
+          "missed": 38,
+          "precision": 0.7121212121212122,
+          "recall": 0.7121212121212122,
+          "f1": 0.7121212121212122
+        },
+        "amount_due": {
+          "correct": 58,
+          "incorrect": 24,
+          "missed": 24,
+          "precision": 0.7073170731707317,
+          "recall": 0.7073170731707317,
+          "f1": 0.7073170731707317
+        },
+        "purchase_order_number": {
+          "correct": 13,
+          "incorrect": 33,
+          "missed": 33,
+          "precision": 0.2826086956521739,
+          "recall": 0.2826086956521739,
+          "f1": 0.2826086956521739
+        }
+      },
+      "micro": {
+        "correct": 411,
+        "incorrect": 202,
+        "missed": 236,
+        "precision": 0.6704730831973899,
+        "recall": 0.6352395672333848,
+        "f1": 0.6523809523809524
+      }
+    },
+    "joint": {
+      "per_field": {
+        "invoice_number": {
+          "correct": 124,
+          "incorrect": 15878,
+          "missed": 67,
+          "precision": 0.007749031371078615,
+          "recall": 0.6492146596858639,
+          "f1": 0.01531525968010869
+        },
+        "invoice_date": {
+          "correct": 129,
+          "incorrect": 315,
+          "missed": 67,
+          "precision": 0.2905405405405405,
+          "recall": 0.6581632653061225,
+          "f1": 0.403125
+        },
+        "total_amount": {
+          "correct": 86,
+          "incorrect": 3855,
+          "missed": 46,
+          "precision": 0.02182187262116214,
+          "recall": 0.6515151515151515,
+          "f1": 0.0422293150012276
+        },
+        "amount_due": {
+          "correct": 56,
+          "incorrect": 6237,
+          "missed": 26,
+          "precision": 0.008898776418242492,
+          "recall": 0.6829268292682927,
+          "f1": 0.017568627450980392
+        },
+        "purchase_order_number": {
+          "correct": 20,
+          "incorrect": 2412,
+          "missed": 26,
+          "precision": 0.008223684210526315,
+          "recall": 0.43478260869565216,
+          "f1": 0.016142050040355124
+        }
+      },
+      "micro": {
+        "correct": 415,
+        "incorrect": 28697,
+        "missed": 232,
+        "precision": 0.014255289914811762,
+        "recall": 0.6414219474497682,
+        "f1": 0.027890722134480326
+      }
+    }
+  },
+  "ambiguous": {
+    "value": {
+      "per_field": {
+        "invoice_number": {
+          "correct": 0,
+          "incorrect": 0,
+          "missed": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "invoice_date": {
+          "correct": 30,
+          "incorrect": 12,
+          "missed": 21,
+          "precision": 0.7142857142857143,
+          "recall": 0.5882352941176471,
+          "f1": 0.6451612903225806
+        },
+        "total_amount": {
+          "correct": 0,
+          "incorrect": 0,
+          "missed": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "amount_due": {
+          "correct": 0,
+          "incorrect": 0,
+          "missed": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "purchase_order_number": {
+          "correct": 0,
+          "incorrect": 0,
+          "missed": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        }
+      },
+      "micro": {
+        "correct": 30,
+        "incorrect": 12,
+        "missed": 21,
+        "precision": 0.7142857142857143,
+        "recall": 0.5882352941176471,
+        "f1": 0.6451612903225806
+      }
+    },
+    "joint": {
+      "per_field": {
+        "invoice_number": {
+          "correct": 0,
+          "incorrect": 0,
+          "missed": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "invoice_date": {
+          "correct": 28,
+          "incorrect": 99,
+          "missed": 23,
+          "precision": 0.2204724409448819,
+          "recall": 0.5490196078431373,
+          "f1": 0.3146067415730337
+        },
+        "total_amount": {
+          "correct": 0,
+          "incorrect": 0,
+          "missed": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "amount_due": {
+          "correct": 0,
+          "incorrect": 0,
+          "missed": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "purchase_order_number": {
+          "correct": 0,
+          "incorrect": 0,
+          "missed": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        }
+      },
+      "micro": {
+        "correct": 28,
+        "incorrect": 99,
+        "missed": 23,
+        "precision": 0.2204724409448819,
+        "recall": 0.5490196078431373,
+        "f1": 0.3146067415730337
+      }
+    }
+  },
+  "unparseable": {
+    "value": {
+      "per_field": {
+        "invoice_number": {
+          "correct": 0,
+          "incorrect": 0,
+          "missed": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "invoice_date": {
+          "correct": 0,
+          "incorrect": 0,
+          "missed": 2,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "total_amount": {
+          "correct": 0,
+          "incorrect": 0,
+          "missed": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "amount_due": {
+          "correct": 0,
+          "incorrect": 1,
+          "missed": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "purchase_order_number": {
+          "correct": 0,
+          "incorrect": 0,
+          "missed": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        }
+      },
+      "micro": {
+        "correct": 0,
+        "incorrect": 1,
+        "missed": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "joint": {
+      "per_field": {
+        "invoice_number": {
+          "correct": 0,
+          "incorrect": 0,
+          "missed": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "invoice_date": {
+          "correct": 0,
+          "incorrect": 0,
+          "missed": 2,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "total_amount": {
+          "correct": 0,
+          "incorrect": 0,
+          "missed": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "amount_due": {
+          "correct": 0,
+          "incorrect": 6,
+          "missed": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "purchase_order_number": {
+          "correct": 0,
+          "incorrect": 0,
+          "missed": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        }
+      },
+      "micro": {
+        "correct": 0,
+        "incorrect": 6,
+        "missed": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    }
+  },
+  "multipage": {
+    "value": {
+      "per_field": {
+        "invoice_number": {
+          "correct": 25,
+          "incorrect": 16,
+          "missed": 16,
+          "precision": 0.6097560975609756,
+          "recall": 0.6097560975609756,
+          "f1": 0.6097560975609756
+        },
+        "invoice_date": {
+          "correct": 32,
+          "incorrect": 8,
+          "missed": 10,
+          "precision": 0.8,
+          "recall": 0.7619047619047619,
+          "f1": 0.7804878048780488
+        },
+        "total_amount": {
+          "correct": 23,
+          "incorrect": 9,
+          "missed": 9,
+          "precision": 0.71875,
+          "recall": 0.71875,
+          "f1": 0.71875
+        },
+        "amount_due": {
+          "correct": 7,
+          "incorrect": 2,
+          "missed": 2,
+          "precision": 0.7777777777777778,
+          "recall": 0.7777777777777778,
+          "f1": 0.7777777777777778
+        },
+        "purchase_order_number": {
+          "correct": 3,
+          "incorrect": 5,
+          "missed": 5,
+          "precision": 0.375,
+          "recall": 0.375,
+          "f1": 0.375
+        }
+      },
+      "micro": {
+        "correct": 90,
+        "incorrect": 40,
+        "missed": 42,
+        "precision": 0.6923076923076923,
+        "recall": 0.6818181818181818,
+        "f1": 0.6870229007633588
+      }
+    },
+    "joint": {
+      "per_field": {
+        "invoice_number": {
+          "correct": 25,
+          "incorrect": 11148,
+          "missed": 16,
+          "precision": 0.0022375369193591696,
+          "recall": 0.6097560975609756,
+          "f1": 0.004458712323880863
+        },
+        "invoice_date": {
+          "correct": 29,
+          "incorrect": 209,
+          "missed": 13,
+          "precision": 0.12184873949579832,
+          "recall": 0.6904761904761905,
+          "f1": 0.20714285714285716
+        },
+        "total_amount": {
+          "correct": 21,
+          "incorrect": 2004,
+          "missed": 11,
+          "precision": 0.01037037037037037,
+          "recall": 0.65625,
+          "f1": 0.020418084589207585
+        },
+        "amount_due": {
+          "correct": 6,
+          "incorrect": 5061,
+          "missed": 3,
+          "precision": 0.0011841326228537595,
+          "recall": 0.6666666666666666,
+          "f1": 0.002364066193853428
+        },
+        "purchase_order_number": {
+          "correct": 5,
+          "incorrect": 1139,
+          "missed": 3,
+          "precision": 0.004370629370629371,
+          "recall": 0.625,
+          "f1": 0.008680555555555556
+        }
+      },
+      "micro": {
+        "correct": 86,
+        "incorrect": 19561,
+        "missed": 46,
+        "precision": 0.0043772586145467505,
+        "recall": 0.6515151515151515,
+        "f1": 0.008696091814550786
+      }
+    }
+  },
+  "excluding_known_bad_references": {
+    "excluded": [
+      {
+        "id": "fjvp0060",
+        "field": "amount_due",
+        "raw_text": "1,66667"
+      },
+      {
+        "id": "hmfk0009",
+        "field": "invoice_date",
+        "raw_text": "12315"
+      }
+    ],
+    "documents": 200,
+    "multipage_documents": 42,
+    "documents_with_disagreements": 200,
+    "value_source": "extractions",
+    "unknown": {
+      "invoice_number": {
+        "documents": 9,
+        "value_predictions": 8,
+        "joint_predictions": 256
+      },
+      "invoice_date": {
+        "documents": 5,
+        "value_predictions": 5,
+        "joint_predictions": 11
+      },
+      "total_amount": {
+        "documents": 68,
+        "value_predictions": 68,
+        "joint_predictions": 7195
+      },
+      "amount_due": {
+        "documents": 119,
+        "value_predictions": 119,
+        "joint_predictions": 4849
+      },
+      "purchase_order_number": {
+        "documents": 154,
+        "value_predictions": 153,
+        "joint_predictions": 13826
+      }
+    },
+    "unknown_total": 355,
+    "reference_flags": {
+      "ambiguous": {
+        "references": 51,
+        "value_matched": 30,
+        "joint_matched": 28
+      },
+      "unparseable": {
+        "references": 0,
+        "value_matched": 0,
+        "joint_matched": 0
+      },
+      "out_of_observed_range": {
+        "references": 0,
+        "value_matched": 0,
+        "joint_matched": 0
+      },
+      "multiple_periods": {
+        "references": 1,
+        "value_matched": 1,
+        "joint_matched": 1
+      },
+      "trailing_letters": {
+        "references": 4,
+        "value_matched": 2,
+        "joint_matched": 2
+      },
+      "literal_none": {
+        "references": 3,
+        "value_matched": 3,
+        "joint_matched": 3
+      }
+    },
+    "all": {
+      "value": {
+        "per_field": {
+          "invoice_number": {
+            "correct": 120,
+            "incorrect": 71,
+            "missed": 71,
+            "precision": 0.6282722513089005,
+            "recall": 0.6282722513089005,
+            "f1": 0.6282722513089005
+          },
+          "invoice_date": {
+            "correct": 126,
+            "incorrect": 36,
+            "missed": 69,
+            "precision": 0.7777777777777778,
+            "recall": 0.6461538461538462,
+            "f1": 0.7058823529411765
+          },
+          "total_amount": {
+            "correct": 94,
+            "incorrect": 38,
+            "missed": 38,
+            "precision": 0.7121212121212122,
+            "recall": 0.7121212121212122,
+            "f1": 0.7121212121212122
+          },
+          "amount_due": {
+            "correct": 58,
+            "incorrect": 23,
+            "missed": 23,
+            "precision": 0.7160493827160493,
+            "recall": 0.7160493827160493,
+            "f1": 0.7160493827160493
+          },
+          "purchase_order_number": {
+            "correct": 13,
+            "incorrect": 33,
+            "missed": 33,
+            "precision": 0.2826086956521739,
+            "recall": 0.2826086956521739,
+            "f1": 0.2826086956521739
+          }
+        },
+        "micro": {
+          "correct": 411,
+          "incorrect": 201,
+          "missed": 234,
+          "precision": 0.6715686274509803,
+          "recall": 0.6372093023255814,
+          "f1": 0.6539379474940334
+        }
+      },
+      "joint": {
+        "per_field": {
+          "invoice_number": {
+            "correct": 124,
+            "incorrect": 15878,
+            "missed": 67,
+            "precision": 0.007749031371078615,
+            "recall": 0.6492146596858639,
+            "f1": 0.01531525968010869
+          },
+          "invoice_date": {
+            "correct": 129,
+            "incorrect": 315,
+            "missed": 66,
+            "precision": 0.2905405405405405,
+            "recall": 0.6615384615384615,
+            "f1": 0.40375586854460094
+          },
+          "total_amount": {
+            "correct": 86,
+            "incorrect": 3855,
+            "missed": 46,
+            "precision": 0.02182187262116214,
+            "recall": 0.6515151515151515,
+            "f1": 0.0422293150012276
+          },
+          "amount_due": {
+            "correct": 56,
+            "incorrect": 6231,
+            "missed": 25,
+            "precision": 0.00890726896771115,
+            "recall": 0.691358024691358,
+            "f1": 0.017587939698492462
+          },
+          "purchase_order_number": {
+            "correct": 20,
+            "incorrect": 2412,
+            "missed": 26,
+            "precision": 0.008223684210526315,
+            "recall": 0.43478260869565216,
+            "f1": 0.016142050040355124
+          }
+        },
+        "micro": {
+          "correct": 415,
+          "incorrect": 28691,
+          "missed": 230,
+          "precision": 0.01425822854394283,
+          "recall": 0.6434108527131783,
+          "f1": 0.027898221908507277
+        }
+      }
+    },
+    "ambiguous": {
+      "value": {
+        "per_field": {
+          "invoice_number": {
+            "correct": 0,
+            "incorrect": 0,
+            "missed": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          "invoice_date": {
+            "correct": 30,
+            "incorrect": 12,
+            "missed": 21,
+            "precision": 0.7142857142857143,
+            "recall": 0.5882352941176471,
+            "f1": 0.6451612903225806
+          },
+          "total_amount": {
+            "correct": 0,
+            "incorrect": 0,
+            "missed": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          "amount_due": {
+            "correct": 0,
+            "incorrect": 0,
+            "missed": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          "purchase_order_number": {
+            "correct": 0,
+            "incorrect": 0,
+            "missed": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          }
+        },
+        "micro": {
+          "correct": 30,
+          "incorrect": 12,
+          "missed": 21,
+          "precision": 0.7142857142857143,
+          "recall": 0.5882352941176471,
+          "f1": 0.6451612903225806
+        }
+      },
+      "joint": {
+        "per_field": {
+          "invoice_number": {
+            "correct": 0,
+            "incorrect": 0,
+            "missed": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          "invoice_date": {
+            "correct": 28,
+            "incorrect": 99,
+            "missed": 23,
+            "precision": 0.2204724409448819,
+            "recall": 0.5490196078431373,
+            "f1": 0.3146067415730337
+          },
+          "total_amount": {
+            "correct": 0,
+            "incorrect": 0,
+            "missed": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          "amount_due": {
+            "correct": 0,
+            "incorrect": 0,
+            "missed": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          "purchase_order_number": {
+            "correct": 0,
+            "incorrect": 0,
+            "missed": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          }
+        },
+        "micro": {
+          "correct": 28,
+          "incorrect": 99,
+          "missed": 23,
+          "precision": 0.2204724409448819,
+          "recall": 0.5490196078431373,
+          "f1": 0.3146067415730337
+        }
+      }
+    },
+    "unparseable": {
+      "value": {
+        "per_field": {
+          "invoice_number": {
+            "correct": 0,
+            "incorrect": 0,
+            "missed": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          "invoice_date": {
+            "correct": 0,
+            "incorrect": 0,
+            "missed": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          "total_amount": {
+            "correct": 0,
+            "incorrect": 0,
+            "missed": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          "amount_due": {
+            "correct": 0,
+            "incorrect": 0,
+            "missed": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          "purchase_order_number": {
+            "correct": 0,
+            "incorrect": 0,
+            "missed": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          }
+        },
+        "micro": {
+          "correct": 0,
+          "incorrect": 0,
+          "missed": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        }
+      },
+      "joint": {
+        "per_field": {
+          "invoice_number": {
+            "correct": 0,
+            "incorrect": 0,
+            "missed": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          "invoice_date": {
+            "correct": 0,
+            "incorrect": 0,
+            "missed": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          "total_amount": {
+            "correct": 0,
+            "incorrect": 0,
+            "missed": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          "amount_due": {
+            "correct": 0,
+            "incorrect": 0,
+            "missed": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          "purchase_order_number": {
+            "correct": 0,
+            "incorrect": 0,
+            "missed": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          }
+        },
+        "micro": {
+          "correct": 0,
+          "incorrect": 0,
+          "missed": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        }
+      }
+    },
+    "multipage": {
+      "value": {
+        "per_field": {
+          "invoice_number": {
+            "correct": 25,
+            "incorrect": 16,
+            "missed": 16,
+            "precision": 0.6097560975609756,
+            "recall": 0.6097560975609756,
+            "f1": 0.6097560975609756
+          },
+          "invoice_date": {
+            "correct": 32,
+            "incorrect": 8,
+            "missed": 10,
+            "precision": 0.8,
+            "recall": 0.7619047619047619,
+            "f1": 0.7804878048780488
+          },
+          "total_amount": {
+            "correct": 23,
+            "incorrect": 9,
+            "missed": 9,
+            "precision": 0.71875,
+            "recall": 0.71875,
+            "f1": 0.71875
+          },
+          "amount_due": {
+            "correct": 7,
+            "incorrect": 2,
+            "missed": 2,
+            "precision": 0.7777777777777778,
+            "recall": 0.7777777777777778,
+            "f1": 0.7777777777777778
+          },
+          "purchase_order_number": {
+            "correct": 3,
+            "incorrect": 5,
+            "missed": 5,
+            "precision": 0.375,
+            "recall": 0.375,
+            "f1": 0.375
+          }
+        },
+        "micro": {
+          "correct": 90,
+          "incorrect": 40,
+          "missed": 42,
+          "precision": 0.6923076923076923,
+          "recall": 0.6818181818181818,
+          "f1": 0.6870229007633588
+        }
+      },
+      "joint": {
+        "per_field": {
+          "invoice_number": {
+            "correct": 25,
+            "incorrect": 11148,
+            "missed": 16,
+            "precision": 0.0022375369193591696,
+            "recall": 0.6097560975609756,
+            "f1": 0.004458712323880863
+          },
+          "invoice_date": {
+            "correct": 29,
+            "incorrect": 209,
+            "missed": 13,
+            "precision": 0.12184873949579832,
+            "recall": 0.6904761904761905,
+            "f1": 0.20714285714285716
+          },
+          "total_amount": {
+            "correct": 21,
+            "incorrect": 2004,
+            "missed": 11,
+            "precision": 0.01037037037037037,
+            "recall": 0.65625,
+            "f1": 0.020418084589207585
+          },
+          "amount_due": {
+            "correct": 6,
+            "incorrect": 5061,
+            "missed": 3,
+            "precision": 0.0011841326228537595,
+            "recall": 0.6666666666666666,
+            "f1": 0.002364066193853428
+          },
+          "purchase_order_number": {
+            "correct": 5,
+            "incorrect": 1139,
+            "missed": 3,
+            "precision": 0.004370629370629371,
+            "recall": 0.625,
+            "f1": 0.008680555555555556
+          }
+        },
+        "micro": {
+          "correct": 86,
+          "incorrect": 19561,
+          "missed": 46,
+          "precision": 0.0043772586145467505,
+          "recall": 0.6515151515151515,
+          "f1": 0.008696091814550786
+        }
+      }
+    }
+  },
+  "split": {
+    "manifest_sha256": "b32f838d63f9b1d2304616afabe761c064ef02561e62364948f0a5983cebbcf6",
+    "manifest_commit": "b22a82df1f9a360f19d63612f59dcc8f8ce28f58",
+    "partition": "dev"
+  }
+}
