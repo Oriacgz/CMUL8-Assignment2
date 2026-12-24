@@ -109,3 +109,9 @@ Split frozen at 2026-12-23T11:16:34+05:30. First extraction experiment not start
 - At 2026-12-23T23:35:18+05:30 ran `uv run python -m invoice.baseline`. Extraction took 0.3238 seconds. Verified 200 complete PDF records and 1,159 unique proposals. No failures.
 - Ran `uv run python -m invoice.score --proposals artifacts/dev/baseline/proposals.jsonl --extractions artifacts/dev/baseline/extractions.jsonl --output reports/dev/baseline` once. All 200 documents scored. Of 647 reference occurrences, 331 matched the selected values and 245 matched joint proposals. Micro F1 was 0.5890 for values and 0.3161 for joint matches. The scorer excluded 354 unknown document-field combinations. See [per-field results](reports/dev/baseline/results.json).
 - Kept this run unchanged after scoring. No tuning or rerun.
+
+## Day 3 | Baseline error analysis
+
+- 2026-12-24T12:41:27+05:30 Recorded the DEV analysis in notebooks/01_baseline.py and reports/dev/error_analysis/. Of 415 affected reference occurrences, 90 were likely OCR misreads, 196 lacked a matching proposal, 30 had the wrong candidate selected, and 99 had a wrong box or page.
+- B1 covered 109 values found on the reference page in saved OCR but missing from proposals. Of these, 90 matched one word and 19 required merging words. B2 covered 87 values with no normalized match found on any OCR page.
+- Prioritize candidate generation first. All 27 B1 amount_due values were already present as single OCR words.

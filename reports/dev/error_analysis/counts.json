@@ -1,0 +1,211 @@
+{
+  "distinct_reference_errors": {
+    "invoice_number": {
+      "B1_present_on_reference_page": 15,
+      "B2_absent_from_ocr": 19,
+      "misread_text": 37,
+      "wrong_box_or_page": 34,
+      "wrong_candidate": 8
+    },
+    "invoice_date": {
+      "B1_present_on_reference_page": 24,
+      "B2_absent_from_ocr": 28,
+      "misread_text": 28,
+      "wrong_box_or_page": 25,
+      "wrong_candidate": 8
+    },
+    "total_amount": {
+      "B1_present_on_reference_page": 34,
+      "B2_absent_from_ocr": 13,
+      "misread_text": 9,
+      "wrong_box_or_page": 29,
+      "wrong_candidate": 13
+    },
+    "amount_due": {
+      "B1_present_on_reference_page": 27,
+      "B2_absent_from_ocr": 9,
+      "misread_text": 9,
+      "wrong_box_or_page": 8,
+      "wrong_candidate": 0
+    },
+    "purchase_order_number": {
+      "B1_present_on_reference_page": 9,
+      "B2_absent_from_ocr": 18,
+      "misread_text": 7,
+      "wrong_box_or_page": 3,
+      "wrong_candidate": 1
+    }
+  },
+  "category_b_word_form": {
+    "invoice_number": {
+      "absent": 19,
+      "merged": 4,
+      "single": 11
+    },
+    "invoice_date": {
+      "absent": 28,
+      "merged": 12,
+      "single": 12
+    },
+    "total_amount": {
+      "absent": 13,
+      "merged": 2,
+      "single": 32
+    },
+    "amount_due": {
+      "absent": 9,
+      "merged": 0,
+      "single": 27
+    },
+    "purchase_order_number": {
+      "absent": 18,
+      "merged": 1,
+      "single": 8
+    }
+  },
+  "value_missed": {
+    "invoice_number": {
+      "B1_present_on_reference_page": 15,
+      "B2_absent_from_ocr": 19,
+      "misread_text": 37,
+      "wrong_candidate": 8
+    },
+    "invoice_date": {
+      "B1_present_on_reference_page": 24,
+      "B2_absent_from_ocr": 28,
+      "misread_text": 28,
+      "wrong_candidate": 8
+    },
+    "total_amount": {
+      "B1_present_on_reference_page": 34,
+      "B2_absent_from_ocr": 13,
+      "misread_text": 9,
+      "wrong_candidate": 13
+    },
+    "amount_due": {
+      "B1_present_on_reference_page": 27,
+      "B2_absent_from_ocr": 9,
+      "misread_text": 9,
+      "wrong_candidate": 0
+    },
+    "purchase_order_number": {
+      "B1_present_on_reference_page": 9,
+      "B2_absent_from_ocr": 18,
+      "misread_text": 7,
+      "wrong_candidate": 1
+    }
+  },
+  "value_incorrect": {
+    "invoice_number": {
+      "B1_present_on_reference_page": 7,
+      "B2_absent_from_ocr": 11,
+      "misread_text": 32,
+      "wrong_candidate": 8
+    },
+    "invoice_date": {
+      "B1_present_on_reference_page": 8,
+      "B2_absent_from_ocr": 6,
+      "misread_text": 11,
+      "wrong_candidate": 8
+    },
+    "total_amount": {
+      "B1_present_on_reference_page": 7,
+      "B2_absent_from_ocr": 4,
+      "misread_text": 2,
+      "wrong_candidate": 13
+    },
+    "amount_due": {
+      "B1_present_on_reference_page": 1,
+      "B2_absent_from_ocr": 1,
+      "misread_text": 2,
+      "wrong_candidate": 0
+    },
+    "purchase_order_number": {
+      "B1_present_on_reference_page": 4,
+      "B2_absent_from_ocr": 14,
+      "misread_text": 6,
+      "wrong_candidate": 1
+    }
+  },
+  "joint_missed": {
+    "invoice_number": {
+      "B1_present_on_reference_page": 15,
+      "B2_absent_from_ocr": 19,
+      "misread_text": 37,
+      "wrong_box_or_page": 38
+    },
+    "invoice_date": {
+      "B1_present_on_reference_page": 24,
+      "B2_absent_from_ocr": 28,
+      "misread_text": 28,
+      "wrong_box_or_page": 28
+    },
+    "total_amount": {
+      "B1_present_on_reference_page": 34,
+      "B2_absent_from_ocr": 13,
+      "misread_text": 9,
+      "wrong_box_or_page": 38
+    },
+    "amount_due": {
+      "B1_present_on_reference_page": 27,
+      "B2_absent_from_ocr": 9,
+      "misread_text": 9,
+      "wrong_box_or_page": 8
+    },
+    "purchase_order_number": {
+      "B1_present_on_reference_page": 9,
+      "B2_absent_from_ocr": 18,
+      "misread_text": 7,
+      "wrong_box_or_page": 4
+    }
+  },
+  "joint_location": {
+    "invoice_number": {
+      "box": 34,
+      "page": 4
+    },
+    "invoice_date": {
+      "box": 26,
+      "page": 2
+    },
+    "total_amount": {
+      "box": 35,
+      "page": 3
+    },
+    "amount_due": {
+      "box": 8,
+      "page": 0
+    },
+    "purchase_order_number": {
+      "box": 3,
+      "page": 1
+    }
+  },
+  "joint_incorrect": {
+    "invoice_number": {
+      "different_value": 239,
+      "low_iou": 39,
+      "wrong_page": 27
+    },
+    "invoice_date": {
+      "different_value": 82,
+      "low_iou": 31,
+      "wrong_page": 27
+    },
+    "total_amount": {
+      "different_value": 67,
+      "low_iou": 39,
+      "wrong_page": 9
+    },
+    "amount_due": {
+      "different_value": 9,
+      "low_iou": 11,
+      "wrong_page": 0
+    },
+    "purchase_order_number": {
+      "different_value": 72,
+      "low_iou": 4,
+      "wrong_page": 2
+    }
+  }
+}
