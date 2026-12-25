@@ -154,3 +154,42 @@ count, quality and reference comparisons. A missing case requires a reference
 on an imported page and no field proposal anywhere in the PDF. Low IoU requires
 the right normalized value and page but overlap below 0.50. These comparisons
 guide selection only. They are not reviewer actions.
+
+## Submitted Label Studio changes
+
+Run `uv run python -m invoice.review_changes` from the repository root.
+Compare [original tasks](artifacts/dev/label_studio/tasks.json) with the
+[reviewed export](artifacts/dev/label_studio/reviewed_export.json).
+Only submitted annotations on matching frozen DEV tasks participate. Ignore
+drafts, canceled annotations and ground-truth entries. An unreviewed task
+generates no rejections. Compare each submission independently.
+
+[changes.jsonl](artifacts/dev/label_studio/changes.jsonl) has one row per
+original occurrence or manual addition per submission. The stable change ID
+combines the page task key, numeric annotation ID and region ID. The numeric
+Label Studio task ID is separate. Link rectangle and text by region ID, then
+link to the original via meta.proposal_id. Ambiguous or missing prediction
+links halt generation before writing. Never guess from nearby coordinates.
+
+Compare exact exported text and integer pixel corners using the inverse
+conversion above. Unchanged pairs are accepted. Changes to text, geometry
+or both give value_corrected, box_corrected or value_and_box_corrected.
+An omitted original is rejected with null after fields. A new manual region
+without a proposal ID is added with null proposal_id and before fields.
+Deletion and redraw remain separate events. Acceptance describes an unchanged
+region in a submission and does not establish agreement with the reference.
+
+The [reference comparison](reports/dev/label_studio/reference_comparison.json)
+uses shared normalization and page-specific IoU ≥ 0.50. Null comparison states
+mean the region is absent on that side or no same-page reference exists.
+See [review findings](reports/dev/label_studio/review_findings.md).
+
+### Verbatim submitted change examples
+
+```jsonl
+{"change_id": "qzmg0129_p1:1:improved-v2-qzmg0129-p1-15", "task_id": "qzmg0129_p1", "document_id": "qzmg0129", "page": 1, "field": "invoice_date", "proposal_id": "improved-v2-qzmg0129-p1-15", "label_studio_task_id": 149, "annotation_id": 1, "region_id": "improved-v2-qzmg0129-p1-15", "action": "accepted", "before_value": "November 14, 1983", "before_box": [239, 422, 535, 462], "after_value": "November 14, 1983", "after_box": [239, 422, 535, 462]}
+{"change_id": "jhnk0189_p1:2:improved-v2-jhnk0189-p1-196", "task_id": "jhnk0189_p1", "document_id": "jhnk0189", "page": 1, "field": "amount_due", "proposal_id": "improved-v2-jhnk0189-p1-196", "label_studio_task_id": 57, "annotation_id": 2, "region_id": "improved-v2-jhnk0189-p1-196", "action": "rejected", "before_value": "$181.00", "before_box": [757, 1209, 849, 1230], "after_value": null, "after_box": null}
+{"change_id": "qzmg0129_p1:1:improved-v2-qzmg0129-p1-35", "task_id": "qzmg0129_p1", "document_id": "qzmg0129", "page": 1, "field": "purchase_order_number", "proposal_id": "improved-v2-qzmg0129-p1-35", "label_studio_task_id": 149, "annotation_id": 1, "region_id": "improved-v2-qzmg0129-p1-35", "action": "value_corrected", "before_value": "276A", "before_box": [764, 821, 839, 856], "after_value": "216A", "after_box": [764, 821, 839, 856]}
+{"change_id": "jhnk0189_p1:2:improved-v2-jhnk0189-p1-205", "task_id": "jhnk0189_p1", "document_id": "jhnk0189", "page": 1, "field": "total_amount", "proposal_id": "improved-v2-jhnk0189-p1-205", "label_studio_task_id": 57, "annotation_id": 2, "region_id": "improved-v2-jhnk0189-p1-205", "action": "box_corrected", "before_value": "80000.00", "before_box": [1339, 1318, 1432, 1338], "after_value": "80000.00", "after_box": [1339, 1516, 1432, 1546]}
+{"change_id": "qzmg0129_p1:1:wy8juWVJVF", "task_id": "qzmg0129_p1", "document_id": "qzmg0129", "page": 1, "field": "invoice_number", "proposal_id": null, "label_studio_task_id": 149, "annotation_id": 1, "region_id": "wy8juWVJVF", "action": "added", "before_value": null, "before_box": null, "after_value": "1543-1", "after_box": [442, 888, 548, 920]}
+```

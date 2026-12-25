@@ -1,0 +1,458 @@
+{
+  "split": {
+    "manifest_sha256": "b32f838d63f9b1d2304616afabe761c064ef02561e62364948f0a5983cebbcf6",
+    "manifest_commit": "b22a82df1f9a360f19d63612f59dcc8f8ce28f58",
+    "partition": "dev"
+  },
+  "summary": {
+    "tasks_reviewed": 7,
+    "annotations": 7,
+    "actions": {
+      "accepted": 10,
+      "rejected": 3,
+      "value_corrected": 1,
+      "box_corrected": 2,
+      "value_and_box_corrected": 0,
+      "added": 13
+    },
+    "unlinked_proposals": [],
+    "final_labeled": 22,
+    "matching_values": 17,
+    "matching_joint": 13,
+    "final_unknown": 4
+  },
+  "missing_fields": [
+    {
+      "task_id": "hfhv0061_p1",
+      "annotation_id": 7,
+      "field": "purchase_order_number",
+      "reference": "98020228"
+    }
+  ],
+  "comparisons": [
+    {
+      "change_id": "fhhh0144_p1:6:improved-v2-fhhh0144-p1-49",
+      "field": "invoice_number",
+      "action": "accepted",
+      "references": [
+        "#808448"
+      ],
+      "before": {
+        "value_match": true,
+        "box_match": true,
+        "joint_match": true
+      },
+      "after": {
+        "value_match": true,
+        "box_match": true,
+        "joint_match": true
+      }
+    },
+    {
+      "change_id": "fhhh0144_p1:6:improved-v2-fhhh0144-p1-36",
+      "field": "invoice_date",
+      "action": "rejected",
+      "references": [
+        "August 10, 1984"
+      ],
+      "before": {
+        "value_match": false,
+        "box_match": false,
+        "joint_match": false
+      },
+      "after": null
+    },
+    {
+      "change_id": "fhhh0144_p1:6:improved-v2-fhhh0144-p1-61",
+      "field": "total_amount",
+      "action": "accepted",
+      "references": [
+        "$1,250.00"
+      ],
+      "before": {
+        "value_match": true,
+        "box_match": false,
+        "joint_match": false
+      },
+      "after": {
+        "value_match": true,
+        "box_match": false,
+        "joint_match": false
+      }
+    },
+    {
+      "change_id": "fhhh0144_p1:6:improved-v2-fhhh0144-p1-62",
+      "field": "amount_due",
+      "action": "accepted",
+      "references": [],
+      "before": null,
+      "after": null
+    },
+    {
+      "change_id": "fhhh0144_p1:6:9wgXuAO4co",
+      "field": "invoice_date",
+      "action": "added",
+      "references": [
+        "August 10, 1984"
+      ],
+      "before": null,
+      "after": {
+        "value_match": false,
+        "box_match": true,
+        "joint_match": false
+      }
+    },
+    {
+      "change_id": "hfhv0061_p1:7:improved-v2-hfhv0061-p1-1",
+      "field": "invoice_number",
+      "action": "accepted",
+      "references": [
+        "SEA007628"
+      ],
+      "before": {
+        "value_match": true,
+        "box_match": true,
+        "joint_match": true
+      },
+      "after": {
+        "value_match": true,
+        "box_match": true,
+        "joint_match": true
+      }
+    },
+    {
+      "change_id": "hfhv0061_p1:7:improved-v2-hfhv0061-p1-6",
+      "field": "invoice_date",
+      "action": "rejected",
+      "references": [
+        "02/09/98"
+      ],
+      "before": {
+        "value_match": false,
+        "box_match": false,
+        "joint_match": false
+      },
+      "after": null
+    },
+    {
+      "change_id": "hfhv0061_p1:7:_NChhcGQzj",
+      "field": "invoice_date",
+      "action": "added",
+      "references": [
+        "02/09/98"
+      ],
+      "before": null,
+      "after": {
+        "value_match": true,
+        "box_match": true,
+        "joint_match": true
+      }
+    },
+    {
+      "change_id": "hfhv0061_p1:7:keIckp5cDv",
+      "field": "total_amount",
+      "action": "added",
+      "references": [
+        "1414.4"
+      ],
+      "before": null,
+      "after": {
+        "value_match": true,
+        "box_match": true,
+        "joint_match": true
+      }
+    },
+    {
+      "change_id": "hfhv0061_p1:7:y73YY4oiDM",
+      "field": "amount_due",
+      "action": "added",
+      "references": [],
+      "before": null,
+      "after": null
+    },
+    {
+      "change_id": "jhnk0189_p1:2:improved-v2-jhnk0189-p1-205",
+      "field": "total_amount",
+      "action": "box_corrected",
+      "references": [
+        "80000.00"
+      ],
+      "before": {
+        "value_match": true,
+        "box_match": false,
+        "joint_match": false
+      },
+      "after": {
+        "value_match": true,
+        "box_match": true,
+        "joint_match": true
+      }
+    },
+    {
+      "change_id": "jhnk0189_p1:2:improved-v2-jhnk0189-p1-196",
+      "field": "amount_due",
+      "action": "rejected",
+      "references": [],
+      "before": null,
+      "after": null
+    },
+    {
+      "change_id": "jhnk0189_p1:2:fAoe3A-gLK",
+      "field": "invoice_date",
+      "action": "added",
+      "references": [
+        "21/09/2000"
+      ],
+      "before": null,
+      "after": {
+        "value_match": true,
+        "box_match": false,
+        "joint_match": false
+      }
+    },
+    {
+      "change_id": "jhnk0189_p1:2:qMOk7CDD5G",
+      "field": "invoice_number",
+      "action": "added",
+      "references": [
+        "ATT/0362"
+      ],
+      "before": null,
+      "after": {
+        "value_match": false,
+        "box_match": false,
+        "joint_match": false
+      }
+    },
+    {
+      "change_id": "kfkh0042_p1:5:improved-v2-kfkh0042-p1-17",
+      "field": "invoice_date",
+      "action": "accepted",
+      "references": [
+        "4/16/91"
+      ],
+      "before": {
+        "value_match": true,
+        "box_match": false,
+        "joint_match": false
+      },
+      "after": {
+        "value_match": true,
+        "box_match": false,
+        "joint_match": false
+      }
+    },
+    {
+      "change_id": "kfkh0042_p1:5:Di3upVBmVZ",
+      "field": "invoice_number",
+      "action": "added",
+      "references": [
+        "G6826691"
+      ],
+      "before": null,
+      "after": {
+        "value_match": true,
+        "box_match": true,
+        "joint_match": true
+      }
+    },
+    {
+      "change_id": "kfkh0042_p1:5:pXovmeTEJs",
+      "field": "total_amount",
+      "action": "added",
+      "references": [
+        "$392.99"
+      ],
+      "before": null,
+      "after": {
+        "value_match": true,
+        "box_match": true,
+        "joint_match": true
+      }
+    },
+    {
+      "change_id": "lhxp0073_p1:4:improved-v2-lhxp0073-p1-45",
+      "field": "invoice_number",
+      "action": "box_corrected",
+      "references": [
+        "00341"
+      ],
+      "before": {
+        "value_match": false,
+        "box_match": true,
+        "joint_match": false
+      },
+      "after": {
+        "value_match": false,
+        "box_match": true,
+        "joint_match": false
+      }
+    },
+    {
+      "change_id": "lhxp0073_p1:4:RbNeBRFMgB",
+      "field": "invoice_date",
+      "action": "added",
+      "references": [
+        "11-06-86"
+      ],
+      "before": null,
+      "after": {
+        "value_match": false,
+        "box_match": false,
+        "joint_match": false
+      }
+    },
+    {
+      "change_id": "lhxp0073_p1:4:HNGOzNOZmN",
+      "field": "total_amount",
+      "action": "added",
+      "references": [],
+      "before": null,
+      "after": null
+    },
+    {
+      "change_id": "phfm0045_p1:3:improved-v2-phfm0045-p1-37",
+      "field": "invoice_number",
+      "action": "accepted",
+      "references": [
+        "86237"
+      ],
+      "before": {
+        "value_match": false,
+        "box_match": true,
+        "joint_match": false
+      },
+      "after": {
+        "value_match": false,
+        "box_match": true,
+        "joint_match": false
+      }
+    },
+    {
+      "change_id": "phfm0045_p1:3:improved-v2-phfm0045-p1-39",
+      "field": "invoice_date",
+      "action": "accepted",
+      "references": [
+        "10/15/92"
+      ],
+      "before": {
+        "value_match": true,
+        "box_match": true,
+        "joint_match": true
+      },
+      "after": {
+        "value_match": true,
+        "box_match": true,
+        "joint_match": true
+      }
+    },
+    {
+      "change_id": "phfm0045_p1:3:zeOo0P0X0e",
+      "field": "total_amount",
+      "action": "added",
+      "references": [],
+      "before": null,
+      "after": null
+    },
+    {
+      "change_id": "phfm0045_p1:3:6xZCC1Qx9z",
+      "field": "amount_due",
+      "action": "added",
+      "references": [
+        "740.00"
+      ],
+      "before": null,
+      "after": {
+        "value_match": true,
+        "box_match": true,
+        "joint_match": true
+      }
+    },
+    {
+      "change_id": "qzmg0129_p1:1:improved-v2-qzmg0129-p1-15",
+      "field": "invoice_date",
+      "action": "accepted",
+      "references": [
+        "November 14, 1983"
+      ],
+      "before": {
+        "value_match": true,
+        "box_match": true,
+        "joint_match": true
+      },
+      "after": {
+        "value_match": true,
+        "box_match": true,
+        "joint_match": true
+      }
+    },
+    {
+      "change_id": "qzmg0129_p1:1:improved-v2-qzmg0129-p1-62",
+      "field": "total_amount",
+      "action": "accepted",
+      "references": [
+        "7,950.00"
+      ],
+      "before": {
+        "value_match": true,
+        "box_match": false,
+        "joint_match": false
+      },
+      "after": {
+        "value_match": true,
+        "box_match": false,
+        "joint_match": false
+      }
+    },
+    {
+      "change_id": "qzmg0129_p1:1:improved-v2-qzmg0129-p1-67",
+      "field": "amount_due",
+      "action": "accepted",
+      "references": [
+        "7,180.00"
+      ],
+      "before": {
+        "value_match": true,
+        "box_match": true,
+        "joint_match": true
+      },
+      "after": {
+        "value_match": true,
+        "box_match": true,
+        "joint_match": true
+      }
+    },
+    {
+      "change_id": "qzmg0129_p1:1:improved-v2-qzmg0129-p1-35",
+      "field": "purchase_order_number",
+      "action": "value_corrected",
+      "references": [
+        "216A"
+      ],
+      "before": {
+        "value_match": false,
+        "box_match": true,
+        "joint_match": false
+      },
+      "after": {
+        "value_match": true,
+        "box_match": true,
+        "joint_match": true
+      }
+    },
+    {
+      "change_id": "qzmg0129_p1:1:wy8juWVJVF",
+      "field": "invoice_number",
+      "action": "added",
+      "references": [
+        "1543-1"
+      ],
+      "before": null,
+      "after": {
+        "value_match": true,
+        "box_match": true,
+        "joint_match": true
+      }
+    }
+  ]
+}
