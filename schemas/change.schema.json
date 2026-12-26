@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Change",
+  "type": "object",
+  "properties": {
+    "change_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "document_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "page": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "field": {
+      "enum": [
+        "invoice_number",
+        "invoice_date",
+        "total_amount",
+        "amount_due",
+        "purchase_order_number"
+      ]
+    },
+    "proposal_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "label_studio_task_id": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "annotation_id": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "region_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "action": {
+      "enum": [
+        "accepted",
+        "rejected",
+        "value_corrected",
+        "box_corrected",
+        "value_and_box_corrected",
+        "added"
+      ]
+    },
+    "before_value": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "before_box": {},
+    "after_value": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "after_box": {}
+  },
+  "required": [
+    "change_id",
+    "task_id",
+    "document_id",
+    "page",
+    "field",
+    "proposal_id",
+    "label_studio_task_id",
+    "annotation_id",
+    "region_id",
+    "action",
+    "before_value",
+    "before_box",
+    "after_value",
+    "after_box"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "action": {
+            "const": "added"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "proposal_id": {
+            "type": "null"
+          },
+          "before_value": {
+            "type": "null"
+          },
+          "before_box": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "proposal_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "before_value": {
+            "type": "string"
+          },
+          "before_box": {
+            "$ref": "#/$defs/box"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "action": {
+            "const": "rejected"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "after_value": {
+            "type": "null"
+          },
+          "after_box": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "after_value": {
+            "type": "string"
+          },
+          "after_box": {
+            "$ref": "#/$defs/box"
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "box": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "minItems": 4,
+      "maxItems": 4,
+      "description": "Pixel corners x1, y1, x2, y2. The validator checks ordering and image bounds."
+    }
+  }
+}

@@ -54,3 +54,32 @@ Use `all` for primary results and `excluding_known_bad_references.all` for the s
 [OCR run](artifacts/dev/ocr/run.json) · [Extraction run](artifacts/dev/baseline/run.json) · [Selected values](artifacts/dev/baseline/extractions.jsonl) · [All candidates](artifacts/dev/baseline/proposals.jsonl) · [Results](reports/dev/baseline/results.json) · [Disagreements](reports/dev/baseline/disagreements.jsonl)
 
 To reproduce in a separate checkout with the original PDFs available, run `uv run python -m invoice.ocr --all-dev` then `uv run python -m invoice.baseline`. These commands write to the fixed DEV output paths. The OCR command without the flag processes only the five benchmark PDFs. Use the scoring command above to evaluate saved outputs. See [baseline rules](DATA_CONTRACTS.md#preserved-dev-baseline-baseline-v1) for selection and page precedence.
+
+## Validate saved DEV artifacts
+
+From the repository root, run the [validator](scripts/validate_artifacts.py)
+after `uv sync --locked`. No scans, inference or live Label Studio server are needed.
+
+```sh
+uv run python scripts/validate_artifacts.py --all
+uv run python scripts/validate_artifacts.py extraction artifacts/dev/improved-v2/extractions.jsonl
+uv run python scripts/validate_artifacts.py proposal artifacts/dev/improved-v2/proposals.jsonl
+uv run python scripts/validate_artifacts.py candidate artifacts/dev/improved-v2/candidates_archive.jsonl
+uv run python scripts/validate_artifacts.py reference data/references/dev.jsonl
+uv run python scripts/validate_artifacts.py task artifacts/dev/label_studio/tasks.json
+uv run python scripts/validate_artifacts.py annotation artifacts/dev/label_studio/reviewed_export.json
+uv run python scripts/validate_artifacts.py change artifacts/dev/label_studio/changes.jsonl
+```
+
+Use `uv run python scripts/validate_artifacts.py <kind> <path>` for a DEV
+JSON object, array or JSONL file. For native exports, `annotation` validates
+each nested annotation. Failures return a nonzero exit code and identify
+JSONL lines or JSON array positions. [Schemas](schemas/) use Draft 2020-12.
+See [complete DEV records](DATA_CONTRACTS.md#validated-dev-examples).
+
+Use `--all` for cross-file checks. It covers every file of these kinds across
+baseline-v1, improved-v1 and improved-v2, including selected proposals and the
+candidate archive. It checks frozen DEV coverage, run counts, page geometry,
+chosen fields and links through the review changes. It uses saved OCR page
+dimensions and run summaries as supporting metadata. Diagnostic reports,
+screenshots and runtime logs are outside these record schemas.

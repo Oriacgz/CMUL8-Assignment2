@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reference",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "page_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "field": {
+            "$ref": "#/$defs/field"
+          },
+          "raw_text": {
+            "type": "string"
+          },
+          "normalized_value": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "flags": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "box": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "minItems": 4,
+            "maxItems": 4,
+            "description": "Pixel corners x1, y1, x2, y2. The validator checks ordering and image bounds."
+          },
+          "image_width": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "image_height": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "field",
+          "raw_text",
+          "normalized_value",
+          "flags",
+          "page",
+          "box",
+          "image_width",
+          "image_height"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "unknown": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/field"
+      },
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "id",
+    "page_count",
+    "references",
+    "unknown"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "field": {
+      "enum": [
+        "invoice_number",
+        "invoice_date",
+        "total_amount",
+        "amount_due",
+        "purchase_order_number"
+      ]
+    }
+  }
+}

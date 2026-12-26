@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Candidate",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "document_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "field": {
+      "enum": [
+        "invoice_number",
+        "invoice_date",
+        "total_amount",
+        "amount_due",
+        "purchase_order_number"
+      ]
+    },
+    "value": {
+      "type": "string"
+    },
+    "page": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "box": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "minItems": 4,
+      "maxItems": 4,
+      "description": "Pixel corners x1, y1, x2, y2. The validator checks ordering and image bounds."
+    },
+    "image_width": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "image_height": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "rule_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "model_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "candidate_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ocr_confidence": {
+      "type": "number"
+    },
+    "anchor": {
+      "type": "string",
+      "minLength": 1
+    },
+    "anchor_box": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "minItems": 4,
+      "maxItems": 4,
+      "description": "Pixel corners x1, y1, x2, y2. The validator checks ordering and image bounds."
+    },
+    "distance": {
+      "type": "number",
+      "minimum": 0
+    },
+    "record_type": {
+      "const": "candidate"
+    }
+  },
+  "required": [
+    "field",
+    "value",
+    "page",
+    "box",
+    "image_width",
+    "image_height",
+    "id",
+    "rule_version",
+    "candidate_id",
+    "record_type",
+    "confidence"
+  ],
+  "additionalProperties": false
+}

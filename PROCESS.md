@@ -136,3 +136,8 @@ Split frozen at 2026-12-23T11:16:34+05:30. First extraction experiment not start
 
 - 2026-12-25T17:03:09+05:30 Compared seven submitted DEV annotations on seven tasks with the original improved-v2 import using `uv run python -m invoice.review_changes`. Of 16 proposals, 10 were accepted, 3 rejected, 1 value corrected and 2 boxes corrected. No combined corrections. There were 13 additions and zero unresolved links. Two dates were removed and redrawn with new IDs, so each counts as a rejection and addition.
 - Of 26 final regions, 4 were unlabeled, 17 of the 22 labeled values matched and 13 also passed the box threshold. The five differing values include a date from a different row and an invoice number missing its prefix. One referenced purchase order had no final region. Preserved the original import, export and references. All 42 tests passed with `uv run python -m unittest discover -s tests -v`. See [review findings](reports/dev/label_studio/review_findings.md).
+
+### Day 5 | DEV artifact validation
+
+- 2026-12-26T17:00:41+05:30 Added Draft 2020-12 schemas for the six requested record types plus a separate candidate archive schema. Added real examples from kfkh0042 and synthetic negative tests. The first validation run rejected kgpj0035 because the reference frame is one pixel wider than the OCR image. Corrected the validator to use reference dimensions for reference boxes and OCR dimensions for proposals. No frozen data changed.
+- Ran `uv run python scripts/validate_artifacts.py --all` across 12 DEV record files. Zero errors, including 199 imported tasks, seven reviewed annotations and 29 linked changes. Verified the standalone annotation command and ran `uv run python -m unittest discover -s tests` with 48 passing tests.

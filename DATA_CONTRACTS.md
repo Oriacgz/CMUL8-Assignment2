@@ -193,3 +193,471 @@ See [review findings](reports/dev/label_studio/review_findings.md).
 {"change_id": "jhnk0189_p1:2:improved-v2-jhnk0189-p1-205", "task_id": "jhnk0189_p1", "document_id": "jhnk0189", "page": 1, "field": "total_amount", "proposal_id": "improved-v2-jhnk0189-p1-205", "label_studio_task_id": 57, "annotation_id": 2, "region_id": "improved-v2-jhnk0189-p1-205", "action": "box_corrected", "before_value": "80000.00", "before_box": [1339, 1318, 1432, 1338], "after_value": "80000.00", "after_box": [1339, 1516, 1432, 1546]}
 {"change_id": "qzmg0129_p1:1:wy8juWVJVF", "task_id": "qzmg0129_p1", "document_id": "qzmg0129", "page": 1, "field": "invoice_number", "proposal_id": null, "label_studio_task_id": 149, "annotation_id": 1, "region_id": "wy8juWVJVF", "action": "added", "before_value": null, "before_box": null, "after_value": "1543-1", "after_box": [442, 888, 548, 920]}
 ```
+
+## Validated DEV examples
+
+These complete records come from DEV document `kfkh0042`. Only whitespace
+has been reformatted. JSONL line numbers start at 1 and array indexes at 0.
+Each schema targets one record. The validator unwraps the Label Studio arrays.
+
+The frozen proposal files use `id` as the document identifier. The proposal
+schema also accepts `document_id` and either `rule_version` or `model_version`.
+If both document keys appear, their values must agree. Archived candidates
+have their own schema and carry a candidate ID instead of a proposal ID.
+
+Draft 2020-12 describes types, required keys and coordinate ranges. The Python
+validator also checks strict corner ordering and page bounds. Proposal boxes
+use the OCR page dimensions. Reference boxes use the annotation image size.
+For example, kgpj0035 page 1 has a 1699 × 2194 reference frame and a 1698 × 2194
+OCR frame. The scorer rescales before measuring IoU. No source record is rewritten.
+
+### Extraction
+
+[Source](artifacts/dev/improved-v2/extractions.jsonl), line 66 · [Schema](schemas/extraction.schema.json)
+
+```json
+{
+  "id": "kfkh0042",
+  "filename": "kfkh0042.pdf",
+  "fileurl": "https://www.industrydocuments.ucsf.edu/docs/kfkh0042",
+  "fields": {
+    "invoice_number": null,
+    "invoice_date": "4/16/91",
+    "total_amount": "$892.99",
+    "amount_due": null,
+    "purchase_order_number": null
+  }
+}
+```
+
+### Proposal
+
+[Source](artifacts/dev/improved-v2/proposals.jsonl), line 210 · [Schema](schemas/proposal.schema.json)
+
+```json
+{
+  "id": "kfkh0042",
+  "field": "invoice_date",
+  "value": "4/16/91",
+  "page": 1,
+  "box": [
+    249,
+    189,
+    424,
+    232
+  ],
+  "image_width": 2514,
+  "image_height": 3240,
+  "rule_version": "improved-v2",
+  "proposal_id": "improved-v2-kfkh0042-p1-17",
+  "ocr_confidence": 94.0,
+  "confidence": 0.4227106753278503,
+  "candidate_id": "improved-v1-kfkh0042-p1-17"
+}
+```
+
+### Reference
+
+[Source](data/references/dev.jsonl), line 66 · [Schema](schemas/reference.schema.json)
+
+```json
+{
+  "id": "kfkh0042",
+  "page_count": 2,
+  "references": [
+    {
+      "field": "invoice_date",
+      "raw_text": "4/16/91",
+      "normalized_value": "1991-04-16",
+      "flags": [],
+      "page": 1,
+      "box": [
+        231,
+        167,
+        435,
+        241
+      ],
+      "image_width": 2514,
+      "image_height": 3240
+    },
+    {
+      "field": "invoice_number",
+      "raw_text": "G6826691",
+      "normalized_value": "G6826691",
+      "flags": [],
+      "page": 1,
+      "box": [
+        1668,
+        182,
+        1886,
+        238
+      ],
+      "image_width": 2514,
+      "image_height": 3240
+    },
+    {
+      "field": "total_amount",
+      "raw_text": "$392.99",
+      "normalized_value": "392.99",
+      "flags": [],
+      "page": 1,
+      "box": [
+        2042,
+        345,
+        2238,
+        408
+      ],
+      "image_width": 2514,
+      "image_height": 3240
+    }
+  ],
+  "unknown": [
+    "amount_due",
+    "purchase_order_number"
+  ]
+}
+```
+
+### Task
+
+[Source](artifacts/dev/label_studio/tasks.json), index 63 · [Schema](schemas/task.schema.json)
+
+```json
+{
+  "data": {
+    "task_id": "kfkh0042_p1",
+    "document_id": "kfkh0042",
+    "page": 1,
+    "image": "/data/local-files/?d=pages/kfkh0042_p1.png"
+  },
+  "predictions": [
+    {
+      "model_version": "improved-v2",
+      "result": [
+        {
+          "id": "improved-v2-kfkh0042-p1-17",
+          "to_name": "image",
+          "original_width": 2514,
+          "original_height": 3240,
+          "image_rotation": 0,
+          "meta": {
+            "proposal_id": "improved-v2-kfkh0042-p1-17",
+            "candidate_id": "improved-v1-kfkh0042-p1-17",
+            "confidence": 0.4227106753278503
+          },
+          "from_name": "field",
+          "type": "rectanglelabels",
+          "value": {
+            "x": 9.904534606205251,
+            "y": 5.833333333333333,
+            "width": 6.961018297533811,
+            "height": 1.3271604938271604,
+            "rotation": 0,
+            "rectanglelabels": [
+              "invoice_date"
+            ]
+          }
+        },
+        {
+          "id": "improved-v2-kfkh0042-p1-17",
+          "to_name": "image",
+          "original_width": 2514,
+          "original_height": 3240,
+          "image_rotation": 0,
+          "meta": {
+            "proposal_id": "improved-v2-kfkh0042-p1-17",
+            "candidate_id": "improved-v1-kfkh0042-p1-17",
+            "confidence": 0.4227106753278503
+          },
+          "from_name": "value",
+          "type": "textarea",
+          "value": {
+            "text": [
+              "4/16/91"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+### Annotation
+
+[Source](artifacts/dev/label_studio/reviewed_export.json), index 3, annotations[0] · [Schema](schemas/annotation.schema.json)
+
+```json
+{
+  "id": 5,
+  "completed_by": 1,
+  "result": [
+    {
+      "original_width": 2514,
+      "original_height": 3240,
+      "image_rotation": 0,
+      "value": {
+        "x": 9.904534606205251,
+        "y": 5.833333333333333,
+        "width": 6.961018297533811,
+        "height": 1.3271604938271604,
+        "rotation": 0,
+        "rectanglelabels": [
+          "invoice_date"
+        ]
+      },
+      "meta": {
+        "proposal_id": "improved-v2-kfkh0042-p1-17",
+        "candidate_id": "improved-v1-kfkh0042-p1-17",
+        "confidence": 0.4227106753278503
+      },
+      "id": "improved-v2-kfkh0042-p1-17",
+      "from_name": "field",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "prediction"
+    },
+    {
+      "original_width": 2514,
+      "original_height": 3240,
+      "image_rotation": 0,
+      "value": {
+        "x": 9.904534606205251,
+        "y": 5.833333333333333,
+        "width": 6.961018297533811,
+        "height": 1.3271604938271604,
+        "rotation": 0,
+        "text": [
+          "4/16/91"
+        ]
+      },
+      "meta": {
+        "proposal_id": "improved-v2-kfkh0042-p1-17",
+        "candidate_id": "improved-v1-kfkh0042-p1-17",
+        "confidence": 0.4227106753278503
+      },
+      "id": "improved-v2-kfkh0042-p1-17",
+      "from_name": "value",
+      "to_name": "image",
+      "type": "textarea",
+      "origin": "prediction"
+    },
+    {
+      "original_width": 2514,
+      "original_height": 3240,
+      "image_rotation": 0,
+      "value": {
+        "x": 66.76612887323033,
+        "y": 5.7138496727703245,
+        "width": 7.854838690968279,
+        "height": 1.5236932460720851,
+        "rotation": 0,
+        "rectanglelabels": [
+          "invoice_number"
+        ]
+      },
+      "id": "Di3upVBmVZ",
+      "from_name": "field",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 2514,
+      "original_height": 3240,
+      "image_rotation": 0,
+      "value": {
+        "x": 66.76612887323033,
+        "y": 5.7138496727703245,
+        "width": 7.854838690968279,
+        "height": 1.5236932460720851,
+        "rotation": 0,
+        "text": [
+          "G6826691"
+        ]
+      },
+      "id": "Di3upVBmVZ",
+      "from_name": "value",
+      "to_name": "image",
+      "type": "textarea",
+      "origin": "manual"
+    },
+    {
+      "original_width": 2514,
+      "original_height": 3240,
+      "image_rotation": 0,
+      "value": {
+        "x": 82.7773759549094,
+        "y": 10.595109821794116,
+        "width": 5.940221760044778,
+        "height": 1.4964844381065134,
+        "rotation": 0,
+        "rectanglelabels": [
+          "total_amount"
+        ]
+      },
+      "id": "pXovmeTEJs",
+      "from_name": "field",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 2514,
+      "original_height": 3240,
+      "image_rotation": 0,
+      "value": {
+        "x": 82.7773759549094,
+        "y": 10.595109821794116,
+        "width": 5.940221760044778,
+        "height": 1.4964844381065134,
+        "rotation": 0,
+        "text": [
+          "392.99"
+        ]
+      },
+      "id": "pXovmeTEJs",
+      "from_name": "value",
+      "to_name": "image",
+      "type": "textarea",
+      "origin": "manual"
+    }
+  ],
+  "was_cancelled": false,
+  "ground_truth": false,
+  "created_at": "2026-12-25T11:23:17.056929Z",
+  "updated_at": "2026-12-25T11:23:17.056929Z",
+  "draft_created_at": "2026-12-25T11:21:39.225831Z",
+  "lead_time": 169.038,
+  "prediction": {
+    "id": 462,
+    "result": [
+      {
+        "id": "improved-v2-kfkh0042-p1-17",
+        "to_name": "image",
+        "original_width": 2514,
+        "original_height": 3240,
+        "image_rotation": 0,
+        "meta": {
+          "proposal_id": "improved-v2-kfkh0042-p1-17",
+          "candidate_id": "improved-v1-kfkh0042-p1-17",
+          "confidence": 0.4227106753278503
+        },
+        "from_name": "field",
+        "type": "rectanglelabels",
+        "value": {
+          "x": 9.904534606205251,
+          "y": 5.833333333333333,
+          "width": 6.961018297533811,
+          "height": 1.3271604938271604,
+          "rotation": 0,
+          "rectanglelabels": [
+            "invoice_date"
+          ]
+        }
+      },
+      {
+        "id": "improved-v2-kfkh0042-p1-17",
+        "to_name": "image",
+        "original_width": 2514,
+        "original_height": 3240,
+        "image_rotation": 0,
+        "meta": {
+          "proposal_id": "improved-v2-kfkh0042-p1-17",
+          "candidate_id": "improved-v1-kfkh0042-p1-17",
+          "confidence": 0.4227106753278503
+        },
+        "from_name": "value",
+        "type": "textarea",
+        "value": {
+          "text": [
+            "4/16/91"
+          ]
+        }
+      }
+    ],
+    "model_version": "improved-v2",
+    "created_ago": "59 minutes",
+    "score": null,
+    "cluster": null,
+    "neighbors": null,
+    "mislabeling": 0.0,
+    "created_at": "2026-12-25T10:23:30.807165Z",
+    "updated_at": "2026-12-25T10:23:30.807165Z",
+    "model": null,
+    "model_run": null,
+    "task": 64,
+    "project": 1
+  },
+  "result_count": 3,
+  "unique_id": "d68caf5d-a9e8-401c-86da-a4b62715bb0a",
+  "import_id": null,
+  "last_action": null,
+  "bulk_created": false,
+  "task": 64,
+  "project": 1,
+  "updated_by": 1,
+  "parent_prediction": 462,
+  "parent_annotation": null,
+  "last_created_by": null
+}
+```
+
+### Change
+
+[Source](artifacts/dev/label_studio/changes.jsonl), line 15 · [Schema](schemas/change.schema.json)
+
+```json
+{
+  "change_id": "kfkh0042_p1:5:improved-v2-kfkh0042-p1-17",
+  "task_id": "kfkh0042_p1",
+  "document_id": "kfkh0042",
+  "page": 1,
+  "field": "invoice_date",
+  "proposal_id": "improved-v2-kfkh0042-p1-17",
+  "label_studio_task_id": 64,
+  "annotation_id": 5,
+  "region_id": "improved-v2-kfkh0042-p1-17",
+  "action": "accepted",
+  "before_value": "4/16/91",
+  "before_box": [
+    249,
+    189,
+    424,
+    232
+  ],
+  "after_value": "4/16/91",
+  "after_box": [
+    249,
+    189,
+    424,
+    232
+  ]
+}
+```
+
+### Candidate
+
+[Source](artifacts/dev/improved-v2/candidates_archive.jsonl), line 25541 · [Schema](schemas/candidate.schema.json)
+
+```json
+{
+  "id": "kfkh0042",
+  "field": "total_amount",
+  "value": "1",
+  "page": 1,
+  "box": [
+    1969,
+    22,
+    2002,
+    62
+  ],
+  "image_width": 2514,
+  "image_height": 3240,
+  "rule_version": "improved-v1",
+  "ocr_confidence": 94.0,
+  "confidence": 0.0012402487227142942,
+  "record_type": "candidate",
+  "candidate_id": "improved-v1-kfkh0042-p1-1"
+}
+```

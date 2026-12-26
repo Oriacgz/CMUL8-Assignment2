@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Extraction",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "filename": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fileurl": {
+      "type": "string",
+      "minLength": 1,
+      "format": "uri"
+    },
+    "fields": {
+      "type": "object",
+      "properties": {
+        "invoice_number": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "invoice_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "total_amount": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "amount_due": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "purchase_order_number": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "invoice_number",
+        "invoice_date",
+        "total_amount",
+        "amount_due",
+        "purchase_order_number"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "id",
+    "filename",
+    "fileurl",
+    "fields"
+  ],
+  "additionalProperties": false
+}
