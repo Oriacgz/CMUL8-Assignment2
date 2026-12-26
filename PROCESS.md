@@ -1,5 +1,15 @@
 # Process log
 
+## Split and evaluation timeline
+
+All times are UTC+05:30. Commit times mark when files entered Git.
+
+- 23 Dec 2026, 00:08:15 - Original split (v1) committed in `732a251`. V2 was frozen at 11:16:34 in `b22a82d`, before extraction. Both times appear in the split log below.
+- 26 Dec 2026, 17:13:40 - Solution frozen at `d3a2b89` (`solution-v1-frozen`). Time reconstructed from Git.
+- 26 Dec 2026, 17:15:45 - First TEST inference started. Both prediction sets were saved by 17:24:34, when `ded0aea` committed them (commit time reconstructed from Git).
+- 26 Dec 2026 - The exact first TEST reference access time was not recorded. At 17:24:43 the log still reported references unopened. At 17:29:11 it recorded creation of the first TEST reference file and the start of scoring.
+- After evaluation, only documentation changed. No tuning, reruns or changes to the solution, predictions, references or scores are recorded.
+
 ## Day 1 (Tue 22 Dec)
 - Start Time: 11:41:02 PM
 - Plan: set up uv project, download 350 PDFs, group duplicates, commit split manifest, write loader with checks
@@ -110,6 +120,8 @@ Split frozen at 2026-12-23T11:16:34+05:30. First extraction experiment not start
 - Ran `uv run python -m invoice.score --proposals artifacts/dev/baseline/proposals.jsonl --extractions artifacts/dev/baseline/extractions.jsonl --output reports/dev/baseline` once. All 200 documents scored. Of 647 reference occurrences, 331 matched the selected values and 245 matched joint proposals. Micro F1 was 0.5890 for values and 0.3161 for joint matches. The scorer excluded 354 unknown document-field combinations. See [per-field results](reports/dev/baseline/results.json).
 - Kept this run unchanged after scoring. No tuning or rerun.
 
+## DAY 03 (Thu 24 Dec)
+
 ## Day 3 | Baseline error analysis
 
 - 2026-12-24T12:41:27+05:30 Recorded the DEV analysis in notebooks/01_baseline.py and reports/dev/error_analysis/. Of 415 affected reference occurrences, 90 were likely OCR misreads, 196 lacked a matching proposal, 30 had the wrong candidate selected, and 99 had a wrong box or page.
@@ -132,11 +144,14 @@ Split frozen at 2026-12-23T11:16:34+05:30. First extraction experiment not start
 - 2026-12-24T14:59:42+05:30 The 12 review documents were chosen from DEV predictions and references to cover each review case, so they are not a random sample.
 - 2026-12-24T15:04:15+05:30 While checking the DEV loader options, I found that two layout family names in the DEV feature output were TEST document IDs. Before committing 792002c, I replaced all five family names in that output with aliases layout-1 through layout-5. No TEST annotation values were opened, and the frozen manifest is unchanged.
 
+
+## DAY 04 (Fri 25 Dec)
 ### Day 4 | Label Studio export comparison
 
 - 2026-12-25T17:03:09+05:30 Compared seven submitted DEV annotations on seven tasks with the original improved-v2 import using `uv run python -m invoice.review_changes`. Of 16 proposals, 10 were accepted, 3 rejected, 1 value corrected and 2 boxes corrected. No combined corrections. There were 13 additions and zero unresolved links. Two dates were removed and redrawn with new IDs, so each counts as a rejection and addition.
 - Of 26 final regions, 4 were unlabeled, 17 of the 22 labeled values matched and 13 also passed the box threshold. The five differing values include a date from a different row and an invoice number missing its prefix. One referenced purchase order had no final region. Preserved the original import, export and references. All 42 tests passed with `uv run python -m unittest discover -s tests -v`. See [review findings](reports/dev/label_studio/review_findings.md).
 
+## Day 05 (Sat 26 Dec)
 ### Day 5 | DEV artifact validation
 
 - 2026-12-26T17:00:41+05:30 Added Draft 2020-12 schemas for the six requested record types plus a separate candidate archive schema. Added real examples from kfkh0042 and synthetic negative tests. The first validation run rejected kgpj0035 because the reference frame is one pixel wider than the OCR image. Corrected the validator to use reference dimensions for reference boxes and OCR dimensions for proposals. No frozen data changed.
