@@ -159,3 +159,15 @@ Split frozen at 2026-12-23T11:16:34+05:30. First extraction experiment not start
   sets before held-out scoring. Ran `uv run python -m unittest discover -s tests`
   with 52 passes. Used synthetic held-out fixtures only. No TEST documents,
   annotations or references were opened.
+
+## Solution freeze
+
+2026-12-26T17:13:51+05:30
+
+- Freeze commit `d3a2b8948934172274e618e3e10f0adb0c3953cd` tagged `solution-v1-frozen`.
+- Model SHA-256 `786545ee6d827fe2b538ea8484f3ea447173e1a6c01e100fc0c1b7a1fbe99cbe`
+- Manifest SHA-256 `b32f838d63f9b1d2304616afabe761c064ef02561e62364948f0a5983cebbcf6`
+- Manifest commit `b22a82df1f9a360f19d63612f59dcc8f8ce28f58`
+- Reran baseline-v1 and cross-validated improved-v2 from saved OCR on all 200 DEV documents in temporary directories. Both completed without failures. All four extraction and proposal files matched their committed bytes.
+
+Solution frozen. First test evaluation not started.
