@@ -171,3 +171,4 @@ Split frozen at 2026-12-23T11:16:34+05:30. First extraction experiment not start
 - Reran baseline-v1 and cross-validated improved-v2 from saved OCR on all 200 DEV documents in temporary directories. Both completed without failures. All four extraction and proposal files matched their committed bytes.
 
 Solution frozen. First test evaluation not started.
+2026-12-26T17:15:45+05:30 First test inference started.
