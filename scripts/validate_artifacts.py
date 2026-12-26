@@ -1,4 +1,4 @@
-"""Validate individual invoice contracts or the full frozen DEV record set."""
+"""Validate DEV contracts and the four frozen TEST prediction files."""
 import argparse
 import json
 import sys
@@ -9,10 +9,15 @@ from jsonschema import Draft202012Validator, FormatChecker
 
 from invoice.label_studio_import import PREFIX, TASKS, build, pixels
 from invoice.references import DEV_FILE, FIELDS, ROOT, dev_partition
+from invoice.runtime import partition
 from invoice.review_changes import CHANGES, EXPORT, diff_tasks, regions
 
 KINDS = ("extraction", "proposal", "reference", "task", "annotation", "change", "candidate")
 DEV = ROOT / "artifacts/dev"
+TEST_PREDICTIONS = {
+    ROOT / "artifacts/test" / method / f"{kind}s.jsonl": kind
+    for method in ("baseline", "final") for kind in ("extraction", "proposal")
+}
 KEYS = dict(extraction="id", proposal="proposal_id", reference="id",
             annotation="id", change="change_id", candidate="candidate_id")
 
@@ -127,6 +132,7 @@ class Audit:
         self.split = split
         self.errors = 0
         self.pages = {}
+        self.test_ids = None
 
     def error(self, message):
         self.errors += 1
@@ -134,11 +140,21 @@ class Audit:
 
     def load(self, kind, path, cross=None):
         """JSONL locations are one-based lines. JSON arrays use JSON paths."""
+        original = path.absolute()
         path = path.resolve()
         label = path.relative_to(ROOT) if path.is_relative_to(ROOT) else path
         require(path.suffix.lower() in (".json", ".jsonl"), "Expected JSON or JSONL")
-        require(not any(part.lower() in ("test", "test.jsonl", "test.json", ".label-studio-data")
-                        for part in path.parts), "DEV inputs only")
+        held_out = original in TEST_PREDICTIONS
+        if held_out:
+            require(path == original and TEST_PREDICTIONS[path] == kind,
+                    "Expected unredirected TEST prediction and matching kind")
+            if self.test_ids is None:
+                self.test_ids = set(partition("test")["ids"])
+            ids = self.test_ids
+        else:
+            require(not any(part.lower() in ("test", "test.jsonl", "test.json", ".label-studio-data")
+                            for part in path.parts), "DEV inputs only")
+            ids = self.ids
         before = self.errors
         result = {}
         for loc, item in records(path, self.error):
@@ -162,7 +178,7 @@ class Audit:
                     require(key not in result, f"duplicate {key}")
                     if kind != "annotation":
                         doc = doc_id(row["data"] if kind == "task" else row)
-                        require(doc in self.ids, f"unknown DEV document {doc}")
+                        require(doc in ids, f"unknown {'TEST' if held_out else 'DEV'} document {doc}")
                     if wrapped:
                         require(row["task"] == item["id"], "wrong annotation task")
                     if cross:
@@ -170,6 +186,8 @@ class Audit:
                     result[key] = row
                 except (KeyError, ValueError, TypeError, IndexError) as exc:
                     self.error(f"{place}: {exc}")
+        if held_out and kind == "extraction":
+            self.coverage(str(label), result, ids)
         if not result and self.errors == before:
             self.error(f"{label}: no records")
         print(f"{'PASS' if self.errors == before else 'FAIL'} {label.as_posix()}  {len(result)} {kind}")
@@ -210,6 +228,13 @@ class Audit:
                 print(f"INFO {row['id']} p{n}: reference {size}, OCR {self.pages[row['id']][n]}")
 
     def all(self):
+        self.validate_dev()
+        for path, kind in TEST_PREDICTIONS.items():
+            self.load(kind, path)
+        if not self.errors:
+            print("PASS cross-file coverage, fields, geometry, candidate, task and review links")
+
+    def validate_dev(self):
         self.inventory()
         refs = self.load("reference", DEV_FILE, self.reference)
         self.coverage("references", refs, self.ids)
@@ -291,8 +316,6 @@ class Audit:
 
         saved = self.load("change", CHANGES, change)
         self.coverage("review changes", saved, by_change)
-        if not self.errors:
-            print("PASS cross-file coverage, fields, geometry, candidate, task and review links")
 
 
 def main():

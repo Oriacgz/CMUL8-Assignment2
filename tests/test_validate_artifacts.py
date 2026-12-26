@@ -30,6 +30,29 @@ class SyntheticContracts(unittest.TestCase):
                            proposal_id=None, before_box=None, before_value=None,
                            after_box=[10, 20, 75, 50], after_value="0123")
 
+    def test_all_includes_only_four_test_predictions(self):
+        from scripts.validate_artifacts import ROOT, TEST_PREDICTIONS
+        expected = {ROOT / "artifacts/test" / method / filename: kind
+                    for method in ("baseline", "final")
+                    for filename, kind in (("extractions.jsonl", "extraction"),
+                                           ("proposals.jsonl", "proposal"))}
+        self.assertEqual(TEST_PREDICTIONS, expected)
+        with (patch("scripts.validate_artifacts.dev_partition", return_value={"ids": ["dev"]}),
+              patch("scripts.validate_artifacts.partition", return_value={"ids": ["synthetic"]}) as split,
+              patch.object(Audit, "validate_dev"),
+              patch("scripts.validate_artifacts.records") as records,
+              redirect_stdout(io.StringIO())):
+            records.side_effect = lambda path, error: [(1, self.doc if expected[path] == "extraction" else self.prop)]
+            audit = Audit()
+            audit.all()
+            self.assertEqual(audit.errors, 0)
+            split.assert_called_once_with("test")
+            for kind, path in [("reference", next(iter(expected))),
+                               ("proposal", ROOT / "artifacts/test/other.jsonl")]:
+                with self.assertRaises(ValueError):
+                    audit.load(kind, path)
+            self.assertCountEqual([c.args[0] for c in records.call_args_list], expected)
+
     def test_valid_records(self):
         row = dict(self.prop, id="synthetic", candidate_id="candidate", confidence=.8)
         task, = build([row], render=False)
