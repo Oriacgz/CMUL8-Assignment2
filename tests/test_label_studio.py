@@ -43,6 +43,7 @@ class ImportTests(unittest.TestCase):
         rows = load_proposals(dev_partition())
         expected = {p["proposal_id"]: p for p in rows}
         seen, pages = Counter(), set()
+        image_sizes = {}
         for task in json.loads(TASKS.read_bytes()):
             data = task["data"]
             key = data["document_id"], data["page"]
@@ -51,11 +52,6 @@ class ImportTests(unittest.TestCase):
             stem = f"{key[0]}_p{key[1]}"
             self.assertEqual(data["task_id"], stem)
             self.assertEqual(data["image"], PREFIX + stem + ".png")
-            path = PAGES/(stem + ".png")
-            self.assertTrue(path.is_file(), f"Run uv run python -m invoice.label_studio_import for {path}")
-            with Image.open(path) as im:
-                size = im.size
-                im.verify()
             pred, = task["predictions"]
             self.assertEqual(pred["model_version"], VERSION)
             regions = pred["result"]
@@ -65,7 +61,8 @@ class ImportTests(unittest.TestCase):
                 p = expected[uid]
                 seen[uid] += 1
                 self.assertEqual((p["id"], p["page"]), key)
-                self.assertEqual((p["image_width"], p["image_height"]), size)
+                size = p["image_width"], p["image_height"]
+                self.assertEqual(image_sizes.setdefault(stem, size), size)
                 for entry in (rect, text):
                     self.assertEqual(entry["id"], uid)
                     self.assertEqual(entry["meta"]["proposal_id"], uid)
@@ -79,6 +76,16 @@ class ImportTests(unittest.TestCase):
                 self.assertEqual(pixels(rect["value"], *size), p["box"])
         self.assertEqual(seen, Counter(expected.keys()))
         self.assertEqual(pages, {(p["id"], p["page"]) for p in rows})
+
+        if not PAGES.exists():
+            self.skipTest("page images are not committed; run `uv run python -m invoice.render_pages` "
+                          "or the documented command from README.md to create data/work/pages")
+        for stem, size in image_sizes.items():
+            path = PAGES / (stem + ".png")
+            self.assertTrue(path.is_file(), f"Run uv run python -m invoice.label_studio_import for {path}")
+            with Image.open(path) as im:
+                self.assertEqual(im.size, size)
+                im.verify()
 
     def test_review_coverage(self):
         split = dev_partition()

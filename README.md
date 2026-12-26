@@ -170,6 +170,12 @@ uv run python -m invoice.score --allow-test --predictions-hash d745d3b4a56455b9e
 
 ## Label Studio import and review
 
+On a fresh clone, `uv run python -m unittest discover -s tests -v` gives **52 passed and 1 skipped**
+unless page images have been rendered. Proposal uniqueness is always checked before the image
+check can skip. With the downloaded PDFs in `data/raw/`, run `uv run python -m invoice.label_studio_import`
+to render the DEV pages with proposals at 200 DPI in `data/work/pages/`. This works without a
+Label Studio server.
+
 Follow the [local setup guide](label_studio/README.md) for the separate Label Studio 1.23.2 environment. For a read-only review, start with the [screenshots](evidence/label_studio/), [submitted export](artifacts/dev/label_studio/reviewed_export.json) and [change records](artifacts/dev/label_studio/changes.jsonl).
 
 1. Supply the DEV PDFs. Render proposal pages to `data/work/pages/`, verify the [original tasks](artifacts/dev/label_studio/tasks.json) and prepare the [review subset](artifacts/dev/label_studio/review_manifest.json). Run the integration tests after rendering.

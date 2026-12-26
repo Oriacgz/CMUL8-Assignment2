@@ -12,7 +12,9 @@ The [original import](../artifacts/dev/label_studio/tasks.json) and
 [review manifest](../artifacts/dev/label_studio/review_manifest.json) are already
 prepared. On another checkout, supply the authorized DEV PDFs in data/raw and run
 the following before the image integration test. The converter renders pages
-locally and verifies an existing task file without overwriting it.
+at 200 DPI in `data/work/pages/` and verifies the existing task file without overwriting it.
+Run `uv run python -m invoice.label_studio_import` with downloaded DEV PDFs in `data/raw/`.
+Rendering requires no Label Studio installation or running server.
 
 ```powershell
 uv sync --locked
