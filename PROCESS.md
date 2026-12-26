@@ -172,3 +172,12 @@ Split frozen at 2026-12-23T11:16:34+05:30. First extraction experiment not start
 
 Solution frozen. First test evaluation not started.
 2026-12-26T17:15:45+05:30 First test inference started.
+
+## Test predictions saved
+
+2026-12-26T17:24:43+05:30
+
+Both methods attempted 150 documents, completed 150 and failed on 0. The CPU-only run took 220.36 s.
+Aggregate prediction SHA-256 was `d745d3b4a56455b9ee6f533daa060d2c4f6ff1bae58f570d47e7609e8d42673a`.
+
+Test predictions saved and committed; test references not yet opened.
