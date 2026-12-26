@@ -17,8 +17,7 @@ from sklearn.model_selection import GroupKFold
 
 from .baseline import OCR, candidates, span
 from .normalize import normalize_date, normalize
-from .references import ROOT, FIELDS, DEV_FILE, dev_partition, write_jsonl
-from .score import read_jsonl
+from .runtime import ROOT, FIELDS, dev_partition, write_jsonl
 
 VERSION = "improved-v1"
 FILTERED = "improved-v2"
@@ -227,6 +226,8 @@ def proposals_v2(rows):
 
 
 def main():
+    from .references import DEV_FILE
+    from .score import read_jsonl
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--version", choices=(VERSION, FILTERED), default=VERSION)
     version = parser.parse_args().version

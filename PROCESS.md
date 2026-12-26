@@ -141,3 +141,21 @@ Split frozen at 2026-12-23T11:16:34+05:30. First extraction experiment not start
 
 - 2026-12-26T17:00:41+05:30 Added Draft 2020-12 schemas for the six requested record types plus a separate candidate archive schema. Added real examples from kfkh0042 and synthetic negative tests. The first validation run rejected kgpj0035 because the reference frame is one pixel wider than the OCR image. Corrected the validator to use reference dimensions for reference boxes and OCR dimensions for proposals. No frozen data changed.
 - Ran `uv run python scripts/validate_artifacts.py --all` across 12 DEV record files. Zero errors, including 199 imported tasks, seven reviewed annotations and 29 linked changes. Verified the standalone annotation command and ran `uv run python -m unittest discover -s tests` with 48 passing tests.
+
+## Day 5 | Final ranker and prediction safeguards
+
+2026-12-26T17:09:26+05:30
+
+- Ran `uv run python -m invoice.train_final` on all 200 frozen DEV documents.
+  Generated 55,243 candidates and excluded unknown fields from fitting.
+  Five logistic fits took 0.092 s, 3.104 s including preparation and saving.
+  Model SHA-256 was `786545ee6d827fe2b538ea8484f3ea447173e1a6c01e100fc0c1b7a1fbe99cbe`.
+- Ran `uv run python -m invoice.predict_test --dry-run-dev` with fresh 200 DPI CPU
+  OCR on fflb0108, fflw0037 and ffpm0094 (9 pages, 12.020 s). Both methods
+  wrote 3 extractions without failures, with 26 baseline and 10 final proposals.
+  The recorded commit is the parent HEAD during uncommitted development.
+  This was an in-sample pipeline check with no accuracy estimate.
+- Added strict inventory checks and required an explicit hash of both prediction
+  sets before held-out scoring. Ran `uv run python -m unittest discover -s tests`
+  with 52 passes. Used synthetic held-out fixtures only. No TEST documents,
+  annotations or references were opened.

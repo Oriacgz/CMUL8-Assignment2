@@ -1,4 +1,4 @@
-"""Score saved DEV predictions without opening scans or source annotations."""
+"""Score DEV or explicitly authorized frozen predictions without opening scans or source annotations."""
 import argparse
 import json
 import math
@@ -8,6 +8,8 @@ from pathlib import Path
 from scipy.optimize import linear_sum_assignment
 
 from .normalize import normalize
+from .prediction_bundle import bundle
+from .runtime import ROOT, partition
 from .references import DEV_FILE, FIELDS, dev_partition, write_jsonl
 
 KNOWN_BAD = {
@@ -20,7 +22,7 @@ def dev_reference_path(path):
     """Reject a held-out path before attempting any file read."""
     if path.stem.casefold() == "test":
         raise argparse.ArgumentTypeError(
-            "Refusing test-split references without --allow-test. This scorer is DEV-only."
+            "Refusing test-split references without --allow-test."
         )
     if path.resolve() != DEV_FILE.resolve() or DEV_FILE.is_symlink():
         raise argparse.ArgumentTypeError("Only data/references/dev.jsonl is permitted")
@@ -192,25 +194,48 @@ def read_jsonl(path):
                 yield json.loads(line)
 
 
+def evaluate(docs, proposals, extractions, output, split):
+    result, issues = score(docs, proposals, extractions)
+    result["split"] = split
+    output.mkdir(parents=True, exist_ok=True)
+    (output / "results.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf8")
+    write_jsonl(output / "disagreements.jsonl", issues)
+    print(json.dumps({m: report["micro"] for m, report in result["all"].items()}))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--references", type=lambda p: dev_reference_path(Path(p)),
-                        default=str(DEV_FILE), help="Frozen DEV reference file only")
-    parser.add_argument("--proposals", required=True, type=Path)
+    parser.add_argument("--references", type=lambda p: dev_reference_path(Path(p)))
+    parser.add_argument("--proposals", type=Path)
     parser.add_argument("--extractions", type=Path)
-    parser.add_argument("--output", required=True, type=Path)
+    parser.add_argument("--output", type=Path)
+    parser.add_argument("--allow-test", action="store_true")
+    parser.add_argument("--predictions-hash")
     args = parser.parse_args()
+    if args.allow_test:
+        if not args.predictions_hash or any((args.references, args.proposals, args.extractions, args.output)):
+            parser.error("--allow-test requires --predictions-hash and fixed paths only")
+        split = partition("test")
+        ids = split.pop("ids")
+        digest, sets = bundle(ROOT / "artifacts/test", ids, requested=args.predictions_hash)
+        split["predictions_sha256"] = digest
+        source = ROOT / "data/references/test.jsonl"
+        if source.resolve() != source:
+            parser.error("Refusing redirected references")
+        docs = list(read_jsonl(source))
+        if sorted(d["id"] for d in docs) != sorted(ids):
+            parser.error("TEST reference inventory mismatch")
+        for name, (rows, proposals) in sets.items():
+            evaluate(docs, proposals, rows, ROOT / "reports/test" / name, split)
+        return
+    if args.predictions_hash is not None or not args.proposals or not args.output:
+        parser.error("DEV requires --proposals and --output without --predictions-hash")
     split = dev_partition()
-    docs = list(read_jsonl(args.references))
+    docs = list(read_jsonl(dev_reference_path(args.references or DEV_FILE)))
     if sorted(d["id"] for d in docs) != sorted(split.pop("ids")):
         raise ValueError("References must cover the exact frozen DEV inventory")
     extractions = read_jsonl(args.extractions) if args.extractions else None
-    result, issues = score(docs, read_jsonl(args.proposals), extractions)
-    result["split"] = split
-    args.output.mkdir(parents=True, exist_ok=True)
-    (args.output / "results.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf8")
-    write_jsonl(args.output / "disagreements.jsonl", issues)
-    print(json.dumps({m: report["micro"] for m, report in result["all"].items()}))
+    evaluate(docs, read_jsonl(args.proposals), extractions, args.output, split)
 
 
 if __name__ == "__main__":

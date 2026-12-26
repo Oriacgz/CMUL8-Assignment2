@@ -1,2 +1,7 @@
 data/split.json text eol=lf
 data/split_manifest*.json text eol=lf
+artifacts/final/model.json text eol=lf
+artifacts/dev/dry_run/**/extractions.jsonl text eol=lf
+artifacts/dev/dry_run/**/proposals.jsonl text eol=lf
+artifacts/test/**/extractions.jsonl text eol=lf
+artifacts/test/**/proposals.jsonl text eol=lf

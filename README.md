@@ -83,3 +83,26 @@ candidate archive. It checks frozen DEV coverage, run counts, page geometry,
 chosen fields and links through the review changes. It uses saved OCR page
 dimensions and run summaries as supporting metadata. Diagnostic reports,
 screenshots and runtime logs are outside these record schemas.
+
+## Final ranker and prediction controls
+
+`uv run python -m invoice.train_final` refits improved-v2 on all 200 DEV documents
+and writes the full-precision model and SHA-256 sidecar under `artifacts/final/`.
+`uv run python -m invoice.predict_test --dry-run-dev` uses the first three frozen
+DEV IDs and fresh OCR under `artifacts/dev/dry_run/`. This checks execution and
+file integrity only. These documents participated in fitting.
+
+Reserve the following commands for the authorized held-out run.
+
+1. Run `uv run python -m invoice.predict_test --run-test` once. Both methods share
+   fresh CPU OCR. Inspect `artifacts/test/run.json` and `errors.jsonl`. Failed
+   documents retain an all-null extraction for the affected method. Existing
+   prediction directories block another run.
+2. Record `artifacts/test/predictions.sha256` before accessing references. It hashes
+   compact sorted JSON mapping each relative path (baseline and final, each with
+   extractions.jsonl and proposals.jsonl) to the SHA-256 of its exact bytes.
+3. Only after separate scoring authorization and provision of
+   `data/references/test.jsonl`, run
+   `uv run python -m invoice.score --allow-test --predictions-hash <recorded-sha256>`.
+   The scorer validates both inventories and checks the supplied and saved hashes
+   before reading references. It writes both reports under `reports/test/`.

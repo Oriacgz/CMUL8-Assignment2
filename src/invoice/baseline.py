@@ -5,7 +5,7 @@ import re
 from datetime import datetime
 from time import perf_counter
 
-from .references import FIELDS, ROOT, dev_partition, write_jsonl
+from .runtime import FIELDS, ROOT, dev_partition, write_jsonl
 
 VERSION = "baseline-v1"
 OCR = ROOT / "artifacts/dev/ocr"

@@ -1,27 +1,12 @@
 """Convert first-page DEV annotations without enumerating the source directory."""
 import argparse
 import json
-import subprocess
-import sys
 from pathlib import Path
 
 from .normalize import normalize
+from .runtime import ROOT, LABELS, FIELDS, CHOICES, dev_partition, write_jsonl
 
-ROOT = Path(__file__).resolve().parents[2]
 DEV_FILE = ROOT / "data/references/dev.jsonl"
-CHOICES = json.loads((ROOT / "artifacts/chosen_fields.json").read_text(encoding="utf8"))
-LABELS = {x["dataset_label"]: x["name"] for x in CHOICES["chosen_fields"]}
-FIELDS = tuple(LABELS.values())
-
-
-def dev_partition():
-    output = subprocess.check_output([
-        sys.executable, str(ROOT / "scripts/validate_split.py"), "--partition", "dev"
-    ], cwd=ROOT)
-    split = json.loads(output)
-    if split["partition"] != "dev" or len(set(split["ids"])) != 200 or len(split["ids"]) != 200:
-        raise ValueError("Expected 200 distinct committed DEV IDs")
-    return split
 
 
 def convert(doc_id, annotation, pages):
@@ -45,13 +30,6 @@ def convert(doc_id, annotation, pages):
         known.add(field)
     return dict(id=doc_id, page_count=pages, references=refs,
                 unknown=[field for field in FIELDS if field not in known])
-
-
-def write_jsonl(path, rows):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open("w", encoding="utf8", newline="\n") as stream:
-        for row in rows:
-            print(json.dumps(row, ensure_ascii=False, allow_nan=False), file=stream)
 
 
 def main():
